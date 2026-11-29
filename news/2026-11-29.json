@@ -1,0 +1,268 @@
+{
+ "date": "2026-11-29",
+ "generatedAt": "2026-11-29T06:40:00+01:00",
+ "lede": "Au Sénat, l'examen du budget 2027 a réduit samedi l'effort demandé aux collectivités, de 5,5 à 2,4 milliards d'euros. L'OPEP+ se réunit ce dimanche en pleine guerre en Iran, avec un statu quo attendu sur la production.",
+ "figures": [
+  {
+   "label": "Taux de dépôt BCE (depuis le 10 sept. 2026)",
+   "value": "2,50 %",
+   "note": "Une hausse à 2,75 % est attendue le 17 décembre",
+   "source": "Admiral Markets (sondage Reuters)"
+  },
+  {
+   "label": "Inflation zone euro (octobre 2026)",
+   "value": "4,0 %",
+   "note": "Estimation flash de novembre attendue le 1er décembre",
+   "source": "Admiral Markets"
+  },
+  {
+   "label": "Taux de chômage France (3e trimestre 2026)",
+   "value": "8,2 %",
+   "note": "-0,1 point sur un trimestre, +0,4 point sur un an",
+   "source": "Insee"
+  },
+  {
+   "label": "CAC 40 (clôture du 27 nov.)",
+   "value": "8 156,09 pts",
+   "note": "+2,88 % sur la semaine",
+   "source": "Boursorama / BFM Bourse"
+  },
+  {
+   "label": "Taux d'emprunt France à 10 ans (27 nov.)",
+   "value": "4,74 %",
+   "note": "TEC 10, avant l'avis de S&P",
+   "source": "Économie Matin"
+  },
+  {
+   "label": "Index BT01 du bâtiment (septembre 2026)",
+   "value": "139,1",
+   "note": "-0,2 % sur un mois, +4,4 % sur un an",
+   "source": "Insee via Infobtp"
+  }
+ ],
+ "items": [
+  {
+   "cat": "politique",
+   "title": "Budget 2027 : le Sénat allège l'effort des collectivités",
+   "summary": "Samedi, le Sénat a ramené l'effort demandé aux collectivités à 2,4 milliards d'euros, contre 5,5 milliards prévus par le gouvernement. Il a supprimé la baisse du taux du FCTVA, qui valait environ 2,1 milliards. Il a aussi réduit le nouveau prélèvement sur les recettes locales de 2,5 à 1,5 milliard, par 231 voix contre 112. Ces changements devront encore être acceptés par l'Assemblée.",
+   "why": "Les collectivités portent une grande part de l'investissement public, donc des chantiers de travaux publics. Moins d'effort pour elles, c'est moins de pression sur leurs budgets d'investissement.",
+   "sources": [
+    {
+     "name": "Public Sénat",
+     "url": "https://www.publicsenat.fr/actualites/politique/budget-le-senat-diminue-leffort-budgetaire-des-collectivites-territoriales-a-24-milliards-deuros-au-lieu-de-55-milliards-deuros"
+    },
+    {
+     "name": "Poligraph (scrutin n° 200)",
+     "url": "https://poligraph.fr/parlement/votes/senat-2026-11-28-scrutin-200-sur-l-article-37-du-projet-de-loi-de-finances-pour"
+    }
+   ]
+  },
+  {
+   "cat": "politique",
+   "title": "Budget de la Sécu : pas d'accord, les ordonnances deviennent possibles",
+   "summary": "Jeudi, la commission mixte paritaire entre députés et sénateurs a échoué sur le budget de la Sécurité sociale. Le principal point de blocage est le retour, voulu par le Sénat, sur la suspension de la réforme des retraites. Le délai de 50 jours a expiré vendredi à minuit : le gouvernement peut désormais passer par ordonnances, mais les ministres disent vouloir l'éviter. Le texte revient en commission à l'Assemblée lundi.",
+   "why": "La semaine qui vient dira si le budget de la Sécu passe par un vote, par le 49.3 ou par ordonnances. C'est un test pour le gouvernement Lecornu.",
+   "sources": [
+    {
+     "name": "Public Sénat",
+     "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-de-la-securite-sociale-echec-de-la-tentative-de-compromis-entre-deputes-et-senateurs"
+    }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "OPEP+ : réunion ce dimanche, statu quo attendu",
+   "summary": "L'OPEP+ se réunit en visioconférence ce dimanche. Selon des sources citées par Reuters et Bloomberg, le groupe maintiendrait ses objectifs de production au moins jusqu'au 1er trimestre 2027. Les pays se divisent sur l'évaluation de leurs capacités, comme l'Irak, qui en revendique bien plus que son quota. Plusieurs analystes prévoient un surplus de pétrole en 2027.",
+   "why": "Le prix du pétrole pèse sur le carburant des engins de chantier et sur les index de prix du BTP. La guerre en Iran rend le marché très instable.",
+   "sources": [
+    {
+     "name": "Obliginfos",
+     "url": "https://www.obliginfos.fr/2026/11/27/opep-la-reunion-de-dimanche-sur-les-objectifs-de-production-sous-pression/"
+    },
+    {
+     "name": "Admiral Markets",
+     "url": "https://admiralmarkets.com/analytics/traders-blog/opec-meeting-november-29-2026-preview"
+    }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "BCE : une hausse des taux se profile pour le 17 décembre",
+   "summary": "Le taux de dépôt de la BCE est à 2,50 % depuis septembre. Le compte rendu de la réunion d'octobre, publié jeudi, juge qu'une nouvelle hausse « serait probablement nécessaire ». Les 71 économistes interrogés par Reuters attendent une hausse à 2,75 % le 17 décembre. L'inflation de la zone euro atteignait 4,0 % en octobre.",
+   "why": "Des taux plus hauts rendent le crédit plus cher pour les ménages et les entreprises. Cela freine les achats de logements et les projets d'investissement.",
+   "sources": [
+    {
+     "name": "Admiral Markets",
+     "url": "https://admiralmarkets.com/fr/analyses/actualite-marches/decision-taux-bce-decembre-2026"
+    }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "Iran : Ormuz reste fermé, Téhéran met en garde l'Irak",
+   "summary": "Le chef de l'armée iranienne affirme que le détroit d'Ormuz restera fermé tant que les conditions de l'Iran ne sont pas remplies. Ce dimanche, la marine iranienne dit qu'un pétrolier a pris feu après avoir heurté une mine, sans confirmation indépendante. Téhéran avertit Bagdad de ne pas devenir un « instrument » de Donald Trump, alors que l'Irak ferme des passages frontaliers non officiels. Trump dit qu'il laisse à l'Iran une chance de conclure un accord.",
+   "why": "Une grande partie du pétrole mondial passe par Ormuz. Sa fermeture explique une bonne part de la hausse des prix de l'énergie.",
+   "sources": [
+    {
+     "name": "Al Jazeera (29 nov.)",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues"
+    },
+    {
+     "name": "Al Jazeera (Irak)",
+     "url": "https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/"
+    }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "Ukraine : frappes croisées sur l'énergie, au moins 10 civils tués",
+   "summary": "Samedi, des drones russes ont tué au moins 10 civils en Ukraine, dont 7 à Nijyn. Plus de 700 drones ont visé la région de Zaporijjia en 24 heures. L'Ukraine a frappé une raffinerie et des stations de pompage de pétrole en Russie. Les négociations sous médiation américaine n'ont produit que des échanges de prisonniers.",
+   "why": "Les deux camps visent l'énergie de l'autre à l'approche de l'hiver. Aucune issue diplomatique ne se dessine pour l'instant.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10"
+    }
+   ]
+  },
+  {
+   "cat": "entreprises",
+   "title": "SAP envisagerait plus de 10 000 suppressions de postes",
+   "summary": "Selon Bloomberg, l'éditeur allemand SAP étudie au moins 10 000 suppressions de postes, soit plus de 9 % de ses effectifs. SAP n'a pas confirmé. Les sites hors d'Allemagne seraient les plus exposés, car l'emploi y est garanti jusqu'en 2028. Le groupe a aussi confirmé vendredi une « activité suspecte » dans ses systèmes informatiques.",
+   "why": "SAP fournit les logiciels de gestion de très nombreuses entreprises, dont celles du BTP. Ses choix pèsent sur tout le marché des outils de pilotage.",
+   "sources": [
+    {
+     "name": "Le Monde Informatique",
+     "url": "https://lemondeinformatique.fr/it-direction/sap-prepare-plus-de-10-000-suppressions-de-postes"
+    }
+   ]
+  },
+  {
+   "cat": "entreprises",
+   "title": "Auchan veut céder Chronodrive aux Mousquetaires",
+   "summary": "Auchan est entré en négociations exclusives avec Les Mousquetaires pour leur céder Chronodrive. L'enseigne compte 55 drives et 2 800 salariés. Elle a réalisé 466 millions d'euros de chiffre d'affaires en 2025, avec une perte de 6 millions. Le montant n'est pas connu et la vente serait finalisée en 2027.",
+   "why": "Auchan perd des parts de marché et recentre ses activités. Intermarché renforce encore sa place de leader.",
+   "sources": [
+    {
+     "name": "Divertissons-nous (AFP)",
+     "url": "https://www.divertissonsnous.com/lifestyle/56218-auchan-negocie-la-cession-de-chronodrive-pionnier-des-courses-en-ligne-avec-55-magasins-et-2-800-salaries/"
+    }
+   ]
+  },
+  {
+   "cat": "btp",
+   "title": "Travaux publics : la FNTP prévoit encore -7 % en 2027",
+   "summary": "La Fédération nationale des travaux publics prévoit un nouveau recul d'environ 7 % de l'activité en 2027. En Île-de-France, la baisse atteindrait 5,1 % en 2026 puis 10,1 % en 2027. Le solde d'opinion sur les commandes publiques tombe à -60. La fin du cycle électoral municipal et les contraintes budgétaires pèsent sur les donneurs d'ordre.",
+   "why": "Le secteur de NGE dépend fortement de la commande publique. Ces prévisions comptent pour les budgets et les plans de charge de 2027.",
+   "sources": [
+    {
+     "name": "Infobtp",
+     "url": "https://www.infobtp.fr/actu/travaux-publics-fntp-nouveau-recul-activite-2027/"
+    }
+   ]
+  },
+  {
+   "cat": "btp",
+   "title": "Coûts de construction : l'index BT01 à +4,4 % sur un an",
+   "summary": "L'index BT01 du bâtiment s'établit à 139,1 en septembre, en baisse de 0,2 % sur un mois. Sur un an, il progresse d'environ 4,4 %. L'index du transport monte à cause des carburants, et celui des ossatures métalliques continue de grimper. Les index d'octobre, attendus le 11 décembre, devraient intégrer la flambée du pétrole.",
+   "why": "Ces index servent à réviser les prix des marchés de travaux. En contrôle de gestion, ils jouent directement sur les marges des chantiers.",
+   "sources": [
+    {
+     "name": "Infobtp",
+     "url": "https://www.infobtp.fr/actu/couts-construction-index-bt01-septembre-2026/"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "title": "Nvidia suspend ses serveurs vers quatre pays d'Asie",
+   "summary": "Selon le Financial Times, Nvidia a demandé à ses partenaires de ne plus expédier de serveurs équipés de ses puces vers la Malaisie, Singapour, la Thaïlande et l'Indonésie. De nouvelles règles américaines imposent des licences d'exportation pour ces pays. Le but est d'empêcher le détournement des puces vers la Chine. On ne sait pas si la mesure est temporaire.",
+   "why": "L'Asie du Sud-Est est une zone clé pour les centres de données. La course à l'IA se joue aussi sur le contrôle des exportations.",
+   "sources": [
+    {
+     "name": "Taipei Times",
+     "url": "https://www.taipeitimes.com/News/biz/archives/2026/11/27/2003868455"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "title": "OpenAI : les quotas de GPT-6.2 vont s'épuiser plus vite",
+   "summary": "OpenAI a corrigé une erreur qui sous-comptait l'usage de ses modèles GPT-6.2 Astra et Sol depuis leur lancement. Les abonnés atteindront leurs limites jusqu'à 40 % plus vite sur Astra et 25 % plus vite sur Sol. Au-delà, l'usage payé en crédits coûtera trois fois le tarif standard jusqu'à fin février. Des analystes conseillent de prévoir une marge de 30 à 40 % dans les budgets IA.",
+   "why": "Le coût de l'IA reste difficile à prévoir pour les entreprises. C'est un vrai sujet de contrôle de gestion.",
+   "sources": [
+    {
+     "name": "InfoWorld",
+     "url": "https://www.infoworld.com/article/4253883/openais-gpt%E2%80%916-2-correction-means-you-get-less-ai-for-the-same-fee.html"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "title": "Climat : les tourbières drainées pèsent 2,7 % du réchauffement",
+   "summary": "Une étude du MIT parue dans Nature le 25 novembre a cartographié le drainage des tourbières depuis 1800. Environ 15 % des tourbières du monde ont été drainées, surtout en Asie du Sud-Est et en Europe. Ce drainage expliquerait environ 2,7 % du réchauffement d'origine humaine, car une tourbière drainée émet du CO2 pendant des siècles. Ce sont des estimations issues de modèles, pas des mesures directes.",
+   "why": "Les tourbières stockent beaucoup de carbone. Les remettre en eau pourrait être un levier climatique peu coûteux.",
+   "sources": [
+    {
+     "name": "Nature (flux RSS)",
+     "url": "https://www.nature.com/nature.rss"
+    },
+    {
+     "name": "Nature World News",
+     "url": "https://www.natureworldnews.com/articles/74076/20261126/draining-worlds-peatlands-has-caused-about-27-human-made-warming-nature-study-estimates.htm"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "title": "Inserm : le rein vu comme jamais à l'échographie",
+   "summary": "Une équipe de l'Inserm, de l'ESPCI et du CNRS a réalisé chez l'humain une échographie 3D ultra-résolue de toute la vascularisation d'un rein. La méthode suit des microbulles injectées dans le sang et montre des vaisseaux de moins de 0,1 mm, contre 1 à 2 mm pour l'échographie classique. Les résultats paraissent dans The Lancet Medical Imaging & Theranostics. C'est une première étude de faisabilité : l'intérêt pour le diagnostic reste à démontrer.",
+   "why": "Voir les plus petits vaisseaux sans chirurgie aiderait à repérer tôt des maladies comme l'athérosclérose. Un essai clinique est prévu.",
+   "sources": [
+    {
+     "name": "Inserm (salle de presse)",
+     "url": "https://presse.inserm.fr/le-rein-comme-on-ne-la-jamais-vu-a-lechographie/73606/"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "À combien le Sénat a-t-il ramené l'effort demandé aux collectivités dans le budget 2027 ?",
+   "options": [
+    "1,5 milliard d'euros",
+    "3,2 milliards d'euros",
+    "2,4 milliards d'euros",
+    "5,5 milliards d'euros"
+   ],
+   "answer": 2,
+   "explain": "Le Sénat a ramené l'effort de 5,5 à 2,4 milliards d'euros. L'Assemblée devra encore accepter ces changements."
+  },
+  {
+   "q": "Quel est le taux de dépôt actuel de la BCE ?",
+   "options": [
+    "2,50 %",
+    "2,75 %",
+    "2,25 %",
+    "3,00 %"
+   ],
+   "answer": 0,
+   "explain": "Il est à 2,50 % depuis le 10 septembre 2026. Les économistes attendent une hausse à 2,75 % le 17 décembre."
+  },
+  {
+   "q": "Selon l'étude parue dans Nature, quelle part du réchauffement d'origine humaine vient des tourbières drainées ?",
+   "options": [
+    "Environ 15 %",
+    "Environ 0,5 %",
+    "Environ 7,2 %",
+    "Environ 2,7 %"
+   ],
+   "answer": 3,
+   "explain": "Environ 2,7 %. Les 15 % correspondent à la part des tourbières du monde qui ont été drainées."
+  }
+ ]
+}
