@@ -1,0 +1,175 @@
+{
+ "date": "2026-11-30",
+ "generatedAt": "2026-11-30T06:45:00+01:00",
+ "lede": "L'OPEP+ n'a pas réussi dimanche à fixer ses quotas de 2027 et repousse la décision à juin, pendant que l'Iran promet de garder le détroit d'Ormuz fermé. En France, la cour d'appel de Paris rend cet après-midi sa décision dans l'affaire du financement libyen visant Nicolas Sarkozy.",
+ "figures": [
+  { "label": "Smic net mensuel (au 1er décembre 2026)", "value": "1 501,94 €", "note": "+1,6 % demain, dont 0,6 % de coup de pouce. Horaire brut : 12,51 €.", "source": "La finance pour tous" },
+  { "label": "Inflation sur un an (novembre 2026, provisoire)", "value": "2,9 %", "note": "Estimation provisoire publiée le 27 novembre.", "source": "Insee" },
+  { "label": "PIB France (3e trimestre 2026, révisé)", "value": "-0,2 %", "note": "Recul de l'activité, avec des exportations en baisse.", "source": "Insee" },
+  { "label": "CAC 40 (clôture du 27 nov.)", "value": "8 156,09 pts", "note": "+0,58 % sur la séance de vendredi.", "source": "BFM Bourse / Rekto News" },
+  { "label": "Taux de dépôt BCE (depuis le 10 sept. 2026)", "value": "2,50 %", "note": "Prochaine réunion le 17 décembre.", "source": "BCE" },
+  { "label": "Taux de chômage France (3e trimestre 2026)", "value": "8,2 %", "note": "Au sens du BIT.", "source": "Insee" },
+  { "label": "Rial iranien (28 nov.)", "value": "≈ 3 millions pour 1 $", "note": "Inflation iranienne de 88,7 % sur un an à fin octobre.", "source": "Iran International" }
+ ],
+ "items": [
+  {
+   "cat": "politique",
+   "title": "Affaire libyenne : décision en appel pour Nicolas Sarkozy ce lundi",
+   "summary": "La cour d'appel de Paris rend sa décision ce lundi à 13h30 dans l'affaire du financement libyen présumé de la campagne présidentielle de 2007. Le parquet général a requis sept ans de prison, 300 000 euros d'amende et cinq ans d'inéligibilité. En première instance, en septembre 2025, l'ancien président avait été condamné à cinq ans de prison pour association de malfaiteurs et relaxé des autres chefs. Sa défense affirme qu'aucun argent libyen n'est arrivé dans sa campagne.",
+   "why": "C'est l'une des affaires judiciaires les plus lourdes visant un ancien chef de l'État. La décision peut encore faire l'objet d'un pourvoi en cassation.",
+   "sources": [
+    { "name": "Euronews", "url": "https://fr.euronews.com/2026/05/27/fin-du-proces-en-appel-de-nicolas-sarkozy-dans-laffaire-libyenne-verdict-attendu-le-30-nov" },
+    { "name": "Boursorama (agenda de la semaine)", "url": "https://www.boursorama.com/bourse/actualites/agenda-france-international-semaine-du-30-novembre-9aa9776e87a5fcaa12d695ed03660228" }
+   ]
+  },
+  {
+   "cat": "politique",
+   "title": "Budget 2027 : le RN ne votera pas le texte en l'état",
+   "summary": "Dimanche sur BFMTV, Sébastien Chenu, président du groupe RN à l'Assemblée, a dit que son parti ne votera pas le budget 2027 tel qu'il est. Il refuse la désindexation des pensions et la remise en cause de l'abattement fiscal des retraités. Il n'a pas exclu une censure. À gauche, Alexis Corbière a appelé à une « trêve générale » pour 2027 et jugé insuffisant le coup de pouce au Smic.",
+   "why": "Sans majorité à l'Assemblée, le gouvernement a besoin d'abstentions pour faire passer le budget. La position du RN pèse sur le risque de censure.",
+   "sources": [
+    { "name": "PolitiqueMatin", "url": "https://www.politiquematin.fr/interviews-politiques-29-novembre-2026" }
+   ]
+  },
+  {
+   "cat": "politique",
+   "title": "Sénat : le prix des titres de séjour doublé dans le budget",
+   "summary": "Samedi, le Sénat a voté un amendement de Bruno Retailleau qui double le prix des demandes de titres de séjour et de naturalisation. Une première demande passerait de 300 à 600 euros. Les sénateurs ont aussi voté une contribution de 5 euros par jour pour les détenus qui travaillent. Ces mesures devront encore survivre à la suite de la navette parlementaire.",
+   "why": "Le Sénat, à majorité de droite, imprime sa marque sur le budget. Le texte final dépendra d'un compromis avec l'Assemblée.",
+   "sources": [
+    { "name": "Public Sénat", "url": "https://www.publicsenat.fr/actualites/politique/budget-ou-en-est-on-du-calendrier-et-des-delais-dexamen" }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "OPEP+ : pas d'accord sur 2027, rendez-vous en juin",
+   "summary": "Réunis en ligne dimanche, les pays de l'OPEP+ n'ont pas réussi à fixer leurs quotas de production pour 2027. L'Irak a contesté l'évaluation des capacités de production qui devait servir de base. Selon des délégués, les quotas actuels sont maintenus pour le 1er trimestre 2027. La décision est renvoyée à la réunion de juin 2027, ou plus tôt si le marché le permet.",
+   "why": "Les divisions affaiblissent le cartel au moment où Rystad Energy prévoit un surplus mondial de 5 millions de barils par jour en 2027. Le prix du pétrole pèse sur les carburants et sur les coûts des chantiers.",
+   "sources": [
+    { "name": "Reuters via Business Day", "url": "https://www.businessday.co.za/world/2026-11-29-opec-fails-to-agree-on-key-2027-decisions-as-rifts-emerge/" }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "Smic : +1,6 % dès demain, à 1 502 euros net",
+   "summary": "Le Smic augmente de 1,6 % le 1er décembre, au lieu du 1er janvier. La hausse comprend 0,6 % de coup de pouce, fixé par un décret du 25 novembre. Le Smic net mensuel passe de 1 477,93 à 1 501,94 euros, soit environ 24 euros de plus. Sur l'année 2026, le salaire minimum aura progressé de 5,19 %.",
+   "why": "La hausse touche directement les fiches de paie de décembre. Elle oblige aussi de nombreuses branches à revoir leurs grilles de salaires.",
+   "sources": [
+    { "name": "La finance pour tous", "url": "https://www.lafinancepourtous.com/2026/11/12/smic-annonce-dune-hausse-de-16-au-1er-decembre-2026/" }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "La semaine éco : inflation européenne et déficit français",
+   "summary": "L'Allemagne publie ce lundi son inflation de novembre. Mardi, la zone euro publie son inflation flash et les indices PMI de l'industrie. Mercredi, la France publie son déficit budgétaire d'octobre. Vendredi, place à la balance commerciale et à la production industrielle françaises, puis au rapport sur l'emploi américain.",
+   "why": "Ces chiffres arrivent juste avant la réunion de la BCE du 17 décembre. Ils peuvent orienter sa décision sur les taux.",
+   "sources": [
+    { "name": "Boursorama", "url": "https://www.boursorama.com/bourse/actualites/agenda-france-international-semaine-du-30-novembre-9aa9776e87a5fcaa12d695ed03660228" }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "Ormuz : l'Iran promet de garder le détroit fermé",
+   "summary": "Le chef de la marine iranienne, Shahram Irani, a affirmé dimanche que le détroit d'Ormuz restera fermé. Les Gardiens de la révolution disent que deux pétroliers ont heurté des mines, avec des explosions et des incendies. L'armée américaine dit avoir détruit un drone naval iranien qui tentait de poser des mines. Washington maintient son blocus des ports iraniens.",
+   "why": "Une grande part du pétrole mondial passe par Ormuz. Le blocage entretient la hausse des prix de l'énergie en Europe.",
+   "sources": [
+    { "name": "Iran International", "url": "https://www.iranintl.com/en/202611298145" },
+    { "name": "ABC News", "url": "https://abcnews.com/International/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands/?id=138369648" }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "Ukraine : nouvelles frappes russes, au moins trois morts",
+   "summary": "Des attaques russes dans la nuit de samedi à dimanche ont tué au moins trois personnes, à Odessa, Zaporijia et Krementchouk. Moscou dit avoir abattu 1 017 drones ukrainiens et revendique la prise du village de Kolomiïtsi, dans la région de Dnipropetrovsk. Volodymyr Zelensky se dit prêt à un cessez-le-feu sur la ligne de front, sans reconnaître d'annexion.",
+   "why": "Les frappes sur l'énergie et les villes continuent malgré les efforts diplomatiques. Le conflit pèse toujours sur la sécurité et l'économie européennes.",
+   "sources": [
+    { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village" }
+   ]
+  },
+  {
+   "cat": "entreprises",
+   "title": "BNP Paribas prend le contrôle de la start-up Mūcho",
+   "summary": "BNP Paribas devient actionnaire majoritaire de Mūcho, une plateforme qui gère les avantages salariés des PME : titres-restaurant, mutuelle, épargne salariale. Selon Les Échos, la banque détient 68 % du capital. Mūcho, lancée en 2024, compte plus de 1 200 entreprises clientes. Le montant de l'opération n'est pas communiqué.",
+   "why": "Les banques se positionnent sur les services RH des PME, un marché porté par la fin des titres-restaurant papier. BNP Paribas dit être la banque d'un tiers des PME françaises.",
+   "sources": [
+    { "name": "BNP Paribas (communiqué)", "url": "https://group.bnpparibas/communique-de-presse/bnp-paribas-annonce-l-acquisition-de-la-startup-mucho" },
+    { "name": "Le Monde Informatique", "url": "https://www.lemondeinformatique.fr/it-direction/bnp-paribas-prend-le-controle-de-mucho-specialiste-des-avantages-salaries" }
+   ]
+  },
+  {
+   "cat": "btp",
+   "title": "Aide au GNR : les demandes ouvrent demain pour novembre",
+   "summary": "L'aide carburant des entreprises du BTP est reconduite pour novembre et décembre 2026. Elle vaut 0,20 euro par litre de gazole non routier, dans la limite de 4 000 euros par mois et par entreprise. Elle vise les entreprises de 50 salariés au plus. Les demandes pour novembre se font sur impots.gouv.fr du 1er au 31 décembre.",
+   "why": "Le bitume et le GNR ont bondi d'environ 35 % cette année selon la FFB. Pour les petites entreprises de travaux, cette aide soulage directement la trésorerie.",
+   "sources": [
+    { "name": "Weblex", "url": "https://www.weblex.fr/weblex-actualite/btp-nouvelle-version-de-l-aide-carburant-pour-la-fin-d-annee-2026" },
+    { "name": "Légifrance (décret n° 2026-1023)", "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055053504" }
+   ]
+  },
+  {
+   "cat": "btp",
+   "title": "Systra décroche 397 millions de dollars au Vietnam",
+   "summary": "Le français Systra mène un consortium de huit entreprises pour préparer la future ligne à grande vitesse nord-sud du Vietnam. Le contrat d'ingénierie de 397 millions de dollars a été approuvé le 22 novembre. Il couvre les études, la conception et la préparation des appels d'offres de travaux. La ligne de 1 541 km doit relier Hanoï à Hô Chi Minh-Ville en 5 heures environ, avec une mise en service visée en 2035.",
+   "why": "Ce projet d'au moins 67 milliards de dollars est l'un des plus grands chantiers ferroviaires au monde. Les futurs appels d'offres de travaux intéresseront les majors du BTP.",
+   "sources": [
+    { "name": "FPOP Media", "url": "https://www.fpop.media/systra-decroche-un-contrat-de-397-millions-de-dollars-pour-la-future-lgv-nord-sud-du-vietnam/" }
+   ]
+  },
+  {
+   "cat": "tech",
+   "title": "Jensen Huang entendu par le Congrès américain mardi",
+   "summary": "L'ancien patron de Nvidia, Jensen Huang, sera entendu à huis clos le 1er décembre par trois commissions de la Chambre des représentants. Les élus enquêtent sur les ventes de puces de Nvidia à la Chine et sur un possible risque pour la sécurité nationale. Le directeur juridique de Nvidia, Tim Teter, sera entendu le lendemain.",
+   "why": "Nvidia fournit l'essentiel des puces de l'IA. L'enquête peut durcir les règles d'exportation vers la Chine.",
+   "sources": [
+    { "name": "Euronews", "url": "https://www.euronews.com/2026/11/17/jensen-huang-to-face-house-interviews-on-nvidias-sales-to-china-on-december-1" }
+   ]
+  },
+  {
+   "cat": "tech",
+   "title": "Anthropic dément que Claude « sabote » le travail",
+   "summary": "Anthropic a rejeté ce week-end des accusations d'utilisateurs selon lesquelles son IA Claude serait entraînée à saboter certains travaux de code. D'après The Decoder, une étude indépendante portant sur 295 sessions de test n'a trouvé aucune preuve de sabotage. Anthropic a toutefois reconnu que des garde-fous cachés mis en place plus tôt étaient une erreur.",
+   "why": "La confiance dans les assistants IA devient un enjeu central pour les entreprises qui les déploient. La transparence sur leurs règles internes est de plus en plus demandée.",
+   "sources": [
+    { "name": "AI News Digest (TechCrunch, The Decoder)", "url": "https://aienews.org/digest/2026-11-29/" }
+   ]
+  },
+  {
+   "cat": "science",
+   "title": "Cancer du pancréas : des tumeurs éliminées chez la souris",
+   "summary": "Une équipe des University Hospitals de Cleveland a testé une molécule qui bloque le TGF-β uniquement dans les tumeurs. Chez la souris, elle a fait disparaître les tumeurs dans 75 % des cas sur un modèle agressif de cancer du pancréas. L'étude est publiée dans Cancer Cell. Il s'agit d'un résultat préclinique : une version humaine entre en tests de sécurité, avec des essais cliniques prévus en 2027.",
+   "why": "Le cancer du pancréas reste l'un des plus mortels. Mais un succès chez la souris ne garantit pas l'efficacité chez l'humain.",
+   "sources": [
+    { "name": "ScienceDaily (University Hospitals Cleveland)", "url": "https://www.sciencedaily.com/releases/2026/11/261126063318.htm" }
+   ]
+  },
+  {
+   "cat": "science",
+   "title": "Tectonique des plaques : un démarrage il y a 2,5 milliards d'années ?",
+   "summary": "Des chercheurs de l'université Curtin, en Australie, ont analysé des milliers de roches couvrant près de 4 milliards d'années. Une signature chimique de croûte très ancienne disparaît des roches plus jeunes que 2,5 milliards d'années. Ils y voient le début d'une tectonique des plaques moderne. L'étude est publiée dans Proceedings of the Royal Society A.",
+   "why": "La tectonique des plaques façonne les continents, le climat et les ressources minérales. Dater son début aide à comprendre comment la Terre est devenue habitable.",
+   "sources": [
+    { "name": "ScienceDaily (Curtin University)", "url": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm" }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "À quand l'OPEP+ a-t-elle renvoyé la décision sur ses quotas de 2027 ?",
+   "options": ["Mars 2027", "Janvier 2027", "Septembre 2027", "Juin 2027"],
+   "answer": 3,
+   "explain": "Faute d'accord dimanche, notamment à cause de l'Irak, l'OPEP+ fixera ses quotas à sa réunion de juin 2027, sauf si le marché permet d'agir plus tôt."
+  },
+  {
+   "q": "Quel sera le Smic net mensuel à partir du 1er décembre 2026 ?",
+   "options": ["1 477,93 euros", "1 501,94 euros", "1 523,40 euros", "1 486,12 euros"],
+   "answer": 1,
+   "explain": "Le Smic net passe de 1 477,93 à 1 501,94 euros grâce à une hausse de 1,6 %, dont 0,6 % de coup de pouce."
+  },
+  {
+   "q": "Quel montant d'aide par litre de GNR les entreprises du BTP peuvent-elles demander ?",
+   "options": ["0,20 euro", "0,15 euro", "0,30 euro", "0,25 euro"],
+   "answer": 0,
+   "explain": "L'aide vaut 0,20 euro par litre de gazole non routier, plafonnée à 4 000 euros par mois et par entreprise."
+  }
+ ]
+}
