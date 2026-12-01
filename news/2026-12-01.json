@@ -1,0 +1,290 @@
+{
+ "date": "2026-12-01",
+ "generatedAt": "2026-12-01T06:33:51+01:00",
+ "lede": "Nicolas Sarkozy a été condamné en appel à cinq ans de prison ferme dans l'affaire du financement libyen, et il se pourvoit en cassation. Au Sénat, le budget 2027 entre dans sa phase des dépenses avec un déficit prévu à 5,1 % du PIB, pendant que l'Iran propose de rouvrir le détroit d'Ormuz sous conditions.",
+ "figures": [
+  {
+   "label": "CAC 40 (clôture du 30 nov. 2026)",
+   "value": "8 150,11 pts",
+   "note": "-0,07 % sur la séance, environ +2,3 % sur le mois de novembre.",
+   "source": "ABC Bourse / BFM Bourse"
+  },
+  {
+   "label": "Brent, contrat de février (30 nov. 2026)",
+   "value": "91,70 $",
+   "note": "+0,7 % après le report des quotas 2027 de l'OPEP+.",
+   "source": "BFM Bourse"
+  },
+  {
+   "label": "Euro / dollar (30 nov. 2026)",
+   "value": "1,0869 $",
+   "note": "Cours en fin de séance européenne.",
+   "source": "BFM Bourse"
+  },
+  {
+   "label": "Déficit public 2027 prévu (vote du Sénat, 29 nov.)",
+   "value": "5,1 % du PIB",
+   "note": "Contre 5 % dans le projet du gouvernement.",
+   "source": "Sénat via Upside / NosParlementaires"
+  },
+  {
+   "label": "Dette publique prévue fin 2027 (PLF 2027)",
+   "value": "121,7 % du PIB",
+   "note": "Après 119,3 % en 2026. Intérêts : 91,2 milliards d'euros.",
+   "source": "Upside"
+  },
+  {
+   "label": "Inflation en Allemagne (novembre 2026, provisoire)",
+   "value": "2,6 %",
+   "note": "Sur un an. Chiffre de la zone euro publié ce mardi à 11 h.",
+   "source": "Moneyvox"
+  },
+  {
+   "label": "Taux moyen du crédit immobilier sur 20 ans (baromètre de décembre 2026)",
+   "value": "3,80 %",
+   "note": "3,59 % sur 15 ans et 3,91 % sur 25 ans. Hausse attendue jusqu'au début 2027.",
+   "source": "Pretto via Batinews"
+  }
+ ],
+ "items": [
+  {
+   "cat": "politique",
+   "title": "Affaire libyenne : Sarkozy condamné à cinq ans ferme en appel",
+   "summary": "La cour d'appel de Paris a condamné lundi Nicolas Sarkozy à cinq ans de prison ferme pour association de malfaiteurs, la même peine qu'en première instance. Le parquet général avait requis sept ans. Claude Guéant et Brice Hortefeux sont aussi reconnus coupables. L'ancien président a annoncé un pourvoi en cassation, qui suspend l'exécution de la peine de prison.",
+   "why": "C'est la première fois qu'un ancien président voit une peine de prison ferme confirmée en appel pour ce type de faits. Le dernier mot reviendra à la Cour de cassation, en général plus d'un an plus tard.",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/france/20261130-financement-libyen-cour-appel-rend-decision-nicolas-sarkozy-joue-sa-liberte-justice-france-presidentielle-prison-kadhafi"
+    },
+    {
+     "name": "Stéphane Larue",
+     "url": "https://stephanelarue.com/nicolas-sarkozy-ecope-de-cinq-ans-en-appel-les-peines-de-gueant-hortefeux-et-woerth/"
+    }
+   ]
+  },
+  {
+   "cat": "politique",
+   "title": "Budget 2027 : le Sénat attaque les dépenses, déficit à 5,1 %",
+   "summary": "Le Sénat a adopté dimanche la partie recettes du budget 2027 par 194 voix contre 119. Il a plafonné à 1 000 euros par foyer l'abattement de 10 % sur les retraites et rétabli la demi-part des parents isolés. Le déficit public prévu passe à 5,1 % du PIB, contre 5 % dans le projet. Les sénateurs examinent les dépenses jusqu'au vote final du 9 décembre.",
+   "why": "Le Parlement a jusqu'au 17 décembre pour finir. Au-delà, le gouvernement pourrait passer par ordonnance, une voie jamais utilisée sous la Ve République.",
+   "sources": [
+    {
+     "name": "Upside",
+     "url": "https://www.upside24.com/articles/budget-2027-senat-recettes-deficit-remonte"
+    },
+    {
+     "name": "NosParlementaires",
+     "url": "https://nosparlementaires.fr/actualites/budget-2027-calendrier-assemblee-cinq-semaines"
+    },
+    {
+     "name": "Echos Plus",
+     "url": "https://echosplus.com/2026/11/30/budget-2027-ce-que-le-senat-a-vote-sur-les-retraites-les-impots-et-les-collectivites/"
+    }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "Bourse : le CAC 40 finit novembre en hausse d'environ 2,3 %",
+   "summary": "Le CAC 40 a terminé lundi quasi stable, à 8 150,11 points (-0,07 %). Sur le mois de novembre, l'indice gagne environ 2,3 %. STMicroelectronics a mené la hausse, tandis qu'Hermès a encore reculé, à environ -40 % depuis janvier. Le Brent de février a gagné 0,7 %, à 91,70 dollars.",
+   "why": "Le marché reste prudent avant les chiffres d'inflation de la zone euro et les décisions des banques centrales en décembre.",
+   "sources": [
+    {
+     "name": "ABC Bourse",
+     "url": "https://www.abcbourse.com/marches/cac-40-la-bourse-de-paris-debute-la-semaine-en-leger-repli-dbv-technologies-a_706855"
+    },
+    {
+     "name": "BFM Bourse (via Shango)",
+     "url": "https://www.shango.media/bfm-bourse-cac-40-lundi-sans-relief-pour-le-cac-40-qui-gagne-cependant-pres-de-23-en-novembre-12102697"
+    },
+    {
+     "name": "Moneyvox",
+     "url": "https://www.moneyvox.fr/bourse/actualites/111492/cac-40-hermes-inflation-sous-jacente-le-journal-de-la-bourse-du-lundi-30-novembre-2026"
+    }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "Inflation : l'Allemagne ralentit, la zone euro publie ce mardi",
+   "summary": "L'inflation allemande a ralenti à 2,6 % sur un an en novembre. Eurostat publie ce mardi à 11 h l'estimation pour la zone euro. Aux États-Unis, l'inflation est à 3,8 %. Ces chiffres arrivent avant la réunion de la BCE du 17 décembre.",
+   "why": "Une inflation encore élevée pousse la BCE à durcir sa politique. Cela renchérit le crédit pour les ménages et les entreprises, y compris dans le BTP.",
+   "sources": [
+    {
+     "name": "Moneyvox",
+     "url": "https://www.moneyvox.fr/bourse/actualites/111492/cac-40-hermes-inflation-sous-jacente-le-journal-de-la-bourse-du-lundi-30-novembre-2026"
+    }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "Ormuz : l'Iran propose une réouverture en 48 heures, sous conditions",
+   "summary": "Le ministre iranien des Affaires étrangères Abbas Araghchi maintient son offre de rouvrir le détroit d'Ormuz en 48 heures. En échange, Téhéran demande la levée du blocus maritime américain, un allègement des sanctions et le dégel d'avoirs. Dimanche, l'armée américaine (CENTCOM) a détruit un drone naval iranien qui tentait de poser des mines. Donald Trump juge toujours les propositions iraniennes insuffisantes.",
+   "why": "Environ 20 % du pétrole mondial passe par Ormuz. Une réouverture ferait baisser les prix de l'énergie, et donc les coûts du carburant et des chantiers.",
+   "sources": [
+    {
+     "name": "Le Jeune Indépendant",
+     "url": "https://www.jeune-independant.net/iran-teheran-propose-de-rouvrir-ormuz-en-48-heures-sous-conditions/"
+    },
+    {
+     "name": "CiberCuba",
+     "url": "https://fr.cibercuba.com/noticias/2026-11-30-u1-e207888-s27061-nid347021-fuerzas-centcom-destruyen-dron-naval-irani-intentaba"
+    },
+    {
+     "name": "The American Legion",
+     "url": "https://www.legion.org/information-center/news/security/2026/november/five-things-to-know-nov-30-2026"
+    }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "L'Estonie ferme ses passages routiers avec la Russie",
+   "summary": "Depuis ce mardi, l'Estonie ferme ses points de passage routiers et piétons avec la Russie. Le fret ferroviaire reste ouvert et la mesure sera réévaluée en juin 2027. Tallinn invoque une série d'attaques russes, dont une tentative d'incendie contre un fabricant estonien de drones. Moscou dénonce une mesure hostile.",
+   "why": "Les tensions montent sur le flanc est de l'Union européenne et de l'Otan, alors que la guerre en Ukraine continue.",
+   "sources": [
+    {
+     "name": "Critical Threats (ISW)",
+     "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-november-30-2026-6b0e22d9cad15"
+    }
+   ]
+  },
+  {
+   "cat": "entreprises",
+   "title": "Guerbet bondit de 23 % après un accord sur sa dette",
+   "summary": "Le spécialiste des produits de contraste pour l'imagerie médicale a annoncé un accord sur environ 400 millions d'euros de dettes. Il a aussi fixé de nouveaux objectifs pour 2027 et 2030. L'action a gagné plus de 23 % lundi, à 7,84 euros.",
+   "why": "Une restructuration de dette réussie évite le pire à une entreprise fragilisée. C'est un cas concret de gestion du risque financier.",
+   "sources": [
+    {
+     "name": "Moneyvox",
+     "url": "https://www.moneyvox.fr/bourse/actualites/111492/cac-40-hermes-inflation-sous-jacente-le-journal-de-la-bourse-du-lundi-30-novembre-2026"
+    },
+    {
+     "name": "BFM Bourse (via Shango)",
+     "url": "https://www.shango.media/bfm-bourse-cac-40-lundi-sans-relief-pour-le-cac-40-qui-gagne-cependant-pres-de-23-en-novembre-12102697"
+    }
+   ]
+  },
+  {
+   "cat": "entreprises",
+   "title": "DBV Technologies chute de 17 % après un revers à la FDA",
+   "summary": "La biotech française a perdu 17,2 % lundi. L'agence américaine du médicament (FDA) n'a pas accordé d'examen prioritaire à sa demande pour Viaskin Peanut, un patch contre l'allergie à l'arachide destiné aux enfants de 4 à 7 ans. Le calendrier d'une éventuelle autorisation s'allonge donc.",
+   "why": "Pour une biotech, chaque mois de retard pèse sur la trésorerie. Le marché sanctionne vite ce type d'incertitude.",
+   "sources": [
+    {
+     "name": "ABC Bourse",
+     "url": "https://www.abcbourse.com/marches/cac-40-la-bourse-de-paris-debute-la-semaine-en-leger-repli-dbv-technologies-a_706855"
+    }
+   ]
+  },
+  {
+   "cat": "btp",
+   "title": "Autoroutes : le Sénat vote une taxe plus lourde sur les concessions",
+   "summary": "Dans le budget 2027, le Sénat a voté une hausse de la taxe sur les concessions autoroutières les plus rentables. Le rendement supplémentaire attendu est de 800 millions d'euros. La mesure doit encore être confirmée dans la loi de finances définitive.",
+   "why": "Les concessionnaires d'autoroutes sont souvent des filiales des majors du BTP. Une taxe plus lourde peut peser sur leurs résultats et sur l'investissement dans le réseau.",
+   "sources": [
+    {
+     "name": "Batinews",
+     "url": "https://batinews.fr/read/54f26c5f-902e-5137-995b-a745a4627626"
+    }
+   ]
+  },
+  {
+   "cat": "btp",
+   "title": "Tour Montparnasse : feu vert à une rénovation de 400 millions",
+   "summary": "Les copropriétaires de la tour Montparnasse ont validé à 84 % une feuille de route de rénovation, sans extension ni hôtel. Le budget des travaux est estimé à 400 millions d'euros hors honoraires et aléas. La livraison est prévue en 2031.",
+   "why": "C'est l'un des plus gros chantiers de réhabilitation de Paris. Il illustre le poids croissant de la rénovation face au neuf dans le bâtiment.",
+   "sources": [
+    {
+     "name": "Batinews",
+     "url": "https://batinews.fr/read/5e41054b-ecb3-54f6-b7ec-d884745b0812"
+    },
+    {
+     "name": "Batinews",
+     "url": "https://batinews.fr/read/29ee7b4d-e410-5652-a798-e93ee21f57d3"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "title": "IA : Anthropic plaide pour un délai obligatoire entre deux modèles",
+   "summary": "Dans un billet publié en fin de semaine, Dario Amodei, patron d'Anthropic, propose que le Congrès américain impose une attente de 60 à 90 jours avant d'utiliser un modèle plus puissant pour concevoir le suivant. L'entreprise applique déjà volontairement un délai de 14 jours. Elle propose aussi des tests de risque obligatoires et des évaluateurs publics dans les laboratoires.",
+   "why": "Le débat sur la régulation de l'IA passe des principes à des règles concrètes. Ces règles pourraient ralentir la course entre les grands laboratoires.",
+   "sources": [
+    {
+     "name": "AI Frontier Daily",
+     "url": "https://kellyabbott1.substack.com/p/ai-frontier-daily-2026-11-30"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "title": "Belgique : Google doit stopper un centre de données presque fini",
+   "summary": "La Wallonie a ordonné à Google d'arrêter un centre de données presque terminé, après la révocation de son permis modifié. Le parquet doit recevoir un rapport sur le dossier. L'information date du 28 novembre.",
+   "why": "Les centres de données pour l'IA se heurtent de plus en plus aux règles d'urbanisme et d'environnement en Europe. C'est aussi un sujet pour les entreprises de BTP qui les construisent.",
+   "sources": [
+    {
+     "name": "The Boston Report",
+     "url": "https://thebostonreport.com/2026/11/30/ai-news-tech-news-weekly-roundup-nov-30"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "title": "Nerfs blessés : une protéine freine la réparation",
+   "summary": "Des chercheurs de l'école de médecine Mount Sinai (New York) montrent dans Nature que la protéine AHR oriente les neurones blessés vers la défense contre le stress plutôt que vers la repousse. Chez la souris, bloquer AHR a amélioré la régénération des fibres nerveuses et la récupération du mouvement. Le résultat reste préliminaire : il n'a pas été testé chez l'humain.",
+   "why": "Des inhibiteurs d'AHR sont déjà en essais cliniques pour d'autres maladies. Ils pourraient un jour servir contre les lésions de la moelle épinière.",
+   "sources": [
+    {
+     "name": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261128005831.htm"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "title": "Paléontologie : le fossile « Lizzie » n'était pas un reptile",
+   "summary": "Westlothiana lizziae, fossile écossais de 345 millions d'années, passait pour l'un des premiers reptiles. Des scanners au synchrotron ESRF de Grenoble révèlent des branchies internes et une bouche de poisson. Selon l'étude publiée dans Nature, c'était un animal aquatique ou amphibie, proche des ancêtres des vertébrés terrestres.",
+   "why": "La sortie de l'eau des vertébrés est plus progressive qu'on le pensait. Des traits « reptiliens » existaient déjà chez des animaux encore liés à l'eau.",
+   "sources": [
+    {
+     "name": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261125045307.htm"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Quelle peine la cour d'appel de Paris a-t-elle prononcée contre Nicolas Sarkozy ?",
+   "options": [
+    "Trois ans de prison ferme",
+    "Cinq ans de prison ferme",
+    "Sept ans de prison ferme",
+    "Quatre ans de prison ferme"
+   ],
+   "answer": 1,
+   "explain": "Il a été condamné à cinq ans ferme pour association de malfaiteurs, comme en première instance. Il se pourvoit en cassation, ce qui suspend la prison."
+  },
+  {
+   "q": "Quel déficit public pour 2027 ressort du vote des recettes au Sénat ?",
+   "options": [
+    "4,8 % du PIB",
+    "5,4 % du PIB",
+    "5,1 % du PIB",
+    "4,6 % du PIB"
+   ],
+   "answer": 2,
+   "explain": "Le déficit prévu passe à 5,1 % du PIB, contre 5 % dans le projet du gouvernement."
+  },
+  {
+   "q": "Quel pays ferme ses passages routiers avec la Russie depuis le 1er décembre ?",
+   "options": [
+    "La Lettonie",
+    "La Finlande",
+    "La Lituanie",
+    "L'Estonie"
+   ],
+   "answer": 3,
+   "explain": "L'Estonie ferme ses passages routiers et piétons, mais garde le fret ferroviaire. La mesure sera revue en juin 2027."
+  }
+ ]
+}
