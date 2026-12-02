@@ -1,0 +1,278 @@
+{
+ "date": "2026-12-02",
+ "generatedAt": "2026-12-02T06:39:19+01:00",
+ "lede": "L'inflation de la zone euro ralentit à 3,7 % en novembre, et le Smic augmente de 1,6 % depuis le 1er décembre. Au Sénat, le budget 2027 avance avec le vote du non-remplacement d'un fonctionnaire sur deux, pendant que des pétroliers prennent feu à Ormuz.",
+ "figures": [
+  {
+   "label": "Inflation zone euro (novembre 2026, estimation rapide)",
+   "value": "3,7 %",
+   "note": "Contre 4,0 % en octobre. Hors énergie, alimentation, alcool et tabac : 2,4 %.",
+   "source": "Eurostat"
+  },
+  {
+   "label": "Inflation en France, IPC (novembre 2026, provisoire)",
+   "value": "2,9 %",
+   "note": "Contre 3,4 % en octobre. Indice harmonisé (IPCH) : 3,2 %. Chiffres définitifs le 11 décembre.",
+   "source": "Insee via France Épargne"
+  },
+  {
+   "label": "CAC 40 (clôture du 1er déc. 2026)",
+   "value": "8 217,69 pts",
+   "note": "+0,83 % sur la séance, 34 valeurs sur 40 en hausse.",
+   "source": "Idéal Investisseur"
+  },
+  {
+   "label": "Brent, contrat de février (1er déc. 2026, matin)",
+   "value": "92,08 $",
+   "note": "+1,81 %. L'OPEP+ a reporté ses décisions de quotas.",
+   "source": "Prixdubaril.com"
+  },
+  {
+   "label": "Smic horaire brut (depuis le 1er déc. 2026)",
+   "value": "12,51 €",
+   "note": "+1,6 %. Soit 1 897,35 € brut par mois pour 35 heures.",
+   "source": "Service-public.fr"
+  },
+  {
+   "label": "Prix repère du gaz de la CRE (décembre 2026)",
+   "value": "206,26 €/MWh TTC",
+   "note": "+5,8 % sur un mois. Les offres à prix fixe ne bougent pas.",
+   "source": "Selectra"
+  },
+  {
+   "label": "Voitures neuves immatriculées en France (novembre 2026)",
+   "value": "150 184",
+   "note": "+13 % sur un an, +7,3 % à nombre de jours ouvrés égal.",
+   "source": "Auto Infos (PFA)"
+  }
+ ],
+ "items": [
+  {
+   "cat": "politique",
+   "title": "Présidentielle 2027 : Macron demande à Trump de ne pas s'en mêler",
+   "summary": "Dans un entretien à Politico publié lundi, Emmanuel Macron demande à Donald Trump de ne pas s'ingérer dans la présidentielle française. Il dit qu'il « vaut mieux ne pas s'ingérer dans les élections des autres ». Donald Trump a plusieurs fois affiché sa sympathie pour Marine Le Pen, candidate du RN.",
+   "why": "Le scrutin d'avril 2027 approche et la question des ingérences étrangères devient un sujet de campagne.",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://fr.euronews.com/2026/12/01/2027-emmanuel-macron-appelle-donald-trump-a-ne-pas-singerer-dans-lelection-presidentielle-"
+    }
+   ]
+  },
+  {
+   "cat": "politique",
+   "title": "Budget 2027 : le Sénat vote le non-remplacement d'un fonctionnaire sur deux",
+   "summary": "Mardi, le Sénat a adopté un amendement LR qui ne remplace qu'un départ à la retraite sur deux dans la fonction publique d'État. Armées, Justice, Intérieur et Éducation nationale sont épargnés. La commission des finances estime l'économie à 700 millions d'euros par an. Le ministre des Comptes publics, David Amiel, juge la mesure « inopérante ».",
+   "why": "La mesure doit encore survivre au texte final, mais elle montre la ligne du Sénat pour réduire les dépenses de l'État.",
+   "sources": [
+    {
+     "name": "Public Sénat",
+     "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-le-senat-vote-le-non-remplacement-dun-fonctionnaire-sur-deux"
+    }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "Zone euro : l'inflation ralentit à 3,7 % en novembre",
+   "summary": "Selon l'estimation rapide d'Eurostat, les prix ont augmenté de 3,7 % sur un an en novembre, après 4,0 % en octobre. L'énergie reste chère, à +18,1 %, mais ralentit. L'inflation sous-jacente recule à 2,4 %. En France, l'indice harmonisé est à 3,2 %.",
+   "why": "La BCE regarde ces chiffres pour décider de ses taux, qui pèsent sur le coût du crédit des ménages et des entreprises.",
+   "sources": [
+    {
+     "name": "Eurostat",
+     "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap"
+    }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "Smic en hausse de 1,6 %, gaz plus cher au 1er décembre",
+   "summary": "Le Smic horaire brut passe de 12,31 € à 12,51 €, soit 1 897,35 € brut par mois pour 35 heures. Cette hausse anticipe la revalorisation habituelle du 1er janvier. Le même jour, le prix repère du gaz de la CRE augmente de 5,8 %, à 206,26 € TTC le MWh.",
+   "why": "En paie, il faut mettre à jour les bulletins dès décembre et vérifier les minima conventionnels proches du Smic.",
+   "sources": [
+    {
+     "name": "Service-public.fr",
+     "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17008"
+    },
+    {
+     "name": "Selectra",
+     "url": "https://selectra.info/finance/actualites/marche/ce-qui-change-1er-decembre-2026-argent-smic"
+    }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "Ormuz : des pétroliers en feu après avoir heurté des mines",
+   "summary": "Les Gardiens de la révolution iraniens disent que des pétroliers ont touché des mines mardi en quittant le détroit d'Ormuz, près de la péninsule omanaise de Musandam. L'agence Anadolu parle de deux navires, d'autres sources de trois. Téhéran juge cette route « non autorisée ». Washington n'avait pas réagi à la publication.",
+   "why": "Ormuz voit passer une grande part du pétrole mondial, et chaque incident pèse sur le prix du baril et des carburants.",
+   "sources": [
+    {
+     "name": "Anadolu (AA)",
+     "url": "https://www.aa.com.tr/fr/monde/d%C3%A9troit-dormuz-deux-p%C3%A9troliers-ont-pris-feu-apr%C3%A8s-avoir-heurt%C3%A9-des-mines/4143601"
+    },
+    {
+     "name": "Just Security",
+     "url": "https://www.justsecurity.org/166351/early-edition-december-1-2026/"
+    }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "Ukraine : les émissaires de Trump questionnés au Sénat américain",
+   "summary": "Steve Witkoff et Jared Kushner ont présenté mardi leurs efforts de paix à huis clos aux sénateurs américains. Des élus des deux camps ont critiqué leur démarche. Kushner dit que des propositions seront transmises à la Russie « très bientôt ». Des frappes russes ont fait au moins cinq morts en Ukraine.",
+   "why": "L'issue des négociations conditionne la sécurité européenne et les futurs chantiers de reconstruction en Ukraine.",
+   "sources": [
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://kyivindependent.com/trumps-ukraine-negotiators-face-bipartisan-pushback-during-closed-door-senate-briefing/"
+    },
+    {
+     "name": "Just Security",
+     "url": "https://www.justsecurity.org/166351/early-edition-december-1-2026/"
+    }
+   ]
+  },
+  {
+   "cat": "entreprises",
+   "title": "Automobile : le marché bondit de 13 %, Renault recule",
+   "summary": "Environ 150 000 voitures neuves ont été immatriculées en France en novembre, soit 13 % de plus qu'il y a un an. Tesla et les marques chinoises, BYD en tête, tirent la hausse. Renault, Stellantis et Volkswagen ne pèsent plus que 57,85 % du marché, contre 66,88 % un an plus tôt. L'action Renault a perdu 3,04 % mardi.",
+   "why": "Les constructeurs historiques perdent des parts face aux nouveaux venus, ce qui touche toute la filière en France.",
+   "sources": [
+    {
+     "name": "Auto Infos",
+     "url": "https://www.auto-infos.fr/article/le-marche-automobile-francais-bondit-de-13-en-novembre-porte-par-tesla-et-les-marques-chinoises.294627"
+    },
+    {
+     "name": "Idéal Investisseur",
+     "url": "https://www.ideal-investisseur.fr/bourse-cryptos/le-cac-40-commence-decembre-en-force-a-8-217-points-porte-par-la-vague-ia-et-les-puces-34135.html"
+    }
+   ]
+  },
+  {
+   "cat": "entreprises",
+   "title": "Air Liquide boucle le rachat du brésilien Lumiar",
+   "summary": "Air Liquide a finalisé mardi l'acquisition de Lumiar Healthcare, après le feu vert de l'autorité brésilienne de la concurrence. Cette entreprise familiale soigne à domicile des patients sous ventilation ou oxygène, au Brésil et en Uruguay. Elle compte environ 650 salariés. Le prix n'a pas été dévoilé.",
+   "why": "Le groupe fait de la santé un moteur de croissance et mise sur le vieillissement de la population brésilienne.",
+   "sources": [
+    {
+     "name": "Idéal Investisseur",
+     "url": "https://www.ideal-investisseur.fr/actions-b/air-liquide-finalise-le-rachat-de-lumiar-healthcare-specialiste-bresilien-du-soin-a-domicile/30629.html"
+    }
+   ]
+  },
+  {
+   "cat": "btp",
+   "title": "Logement : le Sénat ouvre le dossier des APL et de MaPrimeRénov'",
+   "summary": "Mardi soir, le Sénat a commencé l'examen des crédits « Cohésion des territoires » du budget 2027. Le texte prévoit un gel du barème des APL en 2027 et une réforme des APL étudiantes, que la commission veut rendre dégressives pour les familles aisées. Côté rénovation, les crédits de l'Anah baissent d'environ 217 millions d'euros dans le projet du gouvernement.",
+   "why": "Ces arbitrages pèsent sur la demande de logements et sur le carnet de commandes des artisans de la rénovation.",
+   "sources": [
+    {
+     "name": "Capital via Shango Media",
+     "url": "https://www.shango.media/capital-apl-etudiant-vers-une-aide-degressive-selon-les-revenus-des-parents-12105982"
+    },
+    {
+     "name": "Infobtp",
+     "url": "https://www.infobtp.fr/actu/budget-2027-senat-credits-maprimerenov-logement/"
+    }
+   ]
+  },
+  {
+   "cat": "btp",
+   "title": "RER métropolitains et électricité : deux feuilles de route publiées ce mercredi",
+   "summary": "La Société des grands projets publie ce midi le premier « Atlas » des services express régionaux métropolitains (SERM). Le matin, RTE présente la mise à jour de ses « Futurs énergétiques 2050 ». Selon Montel et GreenUnivers, le scénario médian table sur une consommation de 810 TWh d'électricité en 2050.",
+   "why": "Ces deux documents dessinent des années de chantiers ferroviaires et de réseaux électriques pour les travaux publics.",
+   "sources": [
+    {
+     "name": "AFP via TradingView (agenda)",
+     "url": "https://fr.tradingview.com/news/afp:5daa1a3b90f9e:0/"
+    },
+    {
+     "name": "GreenUnivers",
+     "url": "https://www.greenunivers.com/2026/11/electricite-de-premieres-informations-sur-les-futurs-scenarios-de-demande-de-rte-439486/"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "title": "Apple paie une vingtaine de médias pour nourrir Siri AI",
+   "summary": "Apple a annoncé lundi des accords avec une vingtaine d'éditeurs, dont AP, la BBC, CNN, The Guardian et le Washington Post. Siri AI pourra répondre aux questions d'actualité à partir de leurs articles, avec un lien vers la source. Aucun média français ne figure dans cette première vague. Siri AI reste indisponible sur iPhone dans l'Union européenne.",
+   "why": "La rémunération de la presse par les géants de l'IA devient un modèle économique à part entière.",
+   "sources": [
+    {
+     "name": "Selectronic",
+     "url": "https://www.selectronic.fr/telephonie/siri-ai-editeurs-presse/"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "title": "Google laisse refuser l'entraînement de son IA sans perdre son historique",
+   "summary": "Google a annoncé lundi une nouvelle option. Les utilisateurs pourront garder leur historique de recherche, Maps et Shopping tout en refusant qu'il serve à entraîner son IA générative. Jusqu'ici, il fallait couper tout l'historique. Le déploiement se fera dans le monde dans les prochains mois, sans date pour la France.",
+   "why": "Le recul fait suite aux critiques d'associations de consommateurs sur l'usage des données personnelles par l'IA.",
+   "sources": [
+    {
+     "name": "Selectronic",
+     "url": "https://www.selectronic.fr/web/google-historique-entrainement-ia/"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "title": "Aliments ultra-transformés : huit risques de santé sur 8,8 millions de personnes",
+   "summary": "Une méta-analyse de 51 études, publiée dans Family Medicine and Community Health (groupe BMJ), porte sur 8,8 millions de participants. Une forte consommation d'ultra-transformés est associée à plus de maladies digestives (+31 %), de dépression et d'anxiété (+27 %) et d'accidents cardiovasculaires (+24 %). Les auteurs précisent qu'un lien de cause à effet n'est pas prouvé, car l'alimentation était déclarée par les participants.",
+   "why": "C'est l'une des plus grandes synthèses sur le sujet, utile pour orienter les politiques de santé publique.",
+   "sources": [
+    {
+     "name": "ScienceDaily (BMJ Group)",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261129014728.htm"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "title": "Audition : une théorie récompensée par un Nobel nuancée",
+   "summary": "Des chercheurs de l'université de santé de l'Oregon ont observé que les sons graves font vibrer plusieurs zones éloignées de la cochlée en même temps. Selon la théorie de Békésy, Nobel 1961, chaque fréquence active plutôt un endroit précis. Les résultats, parus dans Science Advances, ont été obtenus chez le cobaye et restent à confirmer chez l'humain.",
+   "why": "Mieux comprendre l'audition des sons graves pourrait un jour améliorer les implants cochléaires.",
+   "sources": [
+    {
+     "name": "ScienceDaily (OHSU)",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261130004227.htm"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Quel est le taux d'inflation de la zone euro en novembre 2026, selon Eurostat ?",
+   "options": [
+    "4,0 %",
+    "2,9 %",
+    "3,7 %",
+    "3,2 %"
+   ],
+   "answer": 2,
+   "explain": "Eurostat estime l'inflation à 3,7 % en novembre, après 4,0 % en octobre. 2,9 % est l'IPC français et 3,2 % l'IPCH français."
+  },
+  {
+   "q": "Combien vaut le Smic horaire brut depuis le 1er décembre 2026 ?",
+   "options": [
+    "12,31 €",
+    "12,51 €",
+    "12,71 €",
+    "12,15 €"
+   ],
+   "answer": 1,
+   "explain": "Le Smic passe de 12,31 € à 12,51 € brut de l'heure, soit une hausse de 1,6 %."
+  },
+  {
+   "q": "Quelle règle le Sénat a-t-il votée pour les fonctionnaires de l'État ?",
+   "options": [
+    "Un départ en retraite sur trois non remplacé",
+    "Un départ en retraite sur quatre non remplacé",
+    "Aucun départ en retraite non remplacé",
+    "Un départ en retraite sur deux non remplacé"
+   ],
+   "answer": 3,
+   "explain": "L'amendement LR prévoit de ne remplacer qu'un départ à la retraite sur deux, hors Armées, Justice, Intérieur et Éducation nationale."
+  }
+ ]
+}
