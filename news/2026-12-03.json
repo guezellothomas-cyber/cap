@@ -1,0 +1,199 @@
+{
+ "date": "2026-12-03",
+ "generatedAt": "2026-12-03T07:05:00+01:00",
+ "lede": "Le gouvernement prépare le terrain pour un 49.3 sur les budgets 2027, avec le risque d'une censure. À l'Otan, Marco Rubio alerte sur un risque d'extension de la guerre en Ukraine, et la finance salue la mémoire de Warren Buffett, mort à 96 ans.",
+ "figures": [
+  {
+   "label": "CAC 40 (clôture du 2 déc. 2026)",
+   "value": "8 359,09 pts",
+   "note": "+1,7 % sur la séance, tiré par Airbus (+6,4 %).",
+   "source": "ABC Bourse"
+  },
+  {
+   "label": "Brent, contrat de février (2 déc. 2026)",
+   "value": "plus de 95 $",
+   "note": "+0,6 %, deuxième séance de hausse après des pétroliers touchés par des mines à Ormuz.",
+   "source": "Reuters via Nation Thailand"
+  },
+  {
+   "label": "Taux à 10 ans américain (2 déc. 2026)",
+   "value": "plus de 5 %",
+   "note": "Certains investisseurs envisagent une hausse de 0,5 point des taux de la Fed le 9 décembre.",
+   "source": "MoneyVox"
+  },
+  {
+   "label": "Inflation zone euro (novembre 2026, estimation rapide)",
+   "value": "3,7 %",
+   "note": "Contre 4,0 % en octobre. Hors énergie, alimentation, alcool et tabac : 2,4 %.",
+   "source": "Eurostat"
+  },
+  {
+   "label": "Inflation en France, IPC (novembre 2026, provisoire)",
+   "value": "2,9 %",
+   "note": "Contre 3,4 % en octobre. Chiffres définitifs le 11 décembre.",
+   "source": "Insee"
+  },
+  {
+   "label": "Taux de chômage en France (3e trimestre 2026)",
+   "value": "8,2 %",
+   "note": "-0,1 point sur le trimestre, +0,4 point sur un an. 2,6 millions de chômeurs.",
+   "source": "Insee"
+  }
+ ],
+ "items": [
+  {
+   "cat": "politique",
+   "title": "Budget 2027 : le gouvernement ouvre la porte au 49.3",
+   "summary": "Le Conseil des ministres de mercredi a délibéré sur un recours possible au 49.3 pour faire adopter le budget de l'État et celui de la Sécurité sociale. Le porte-parole Mathieu Lefèvre a exclu un usage rapide de cet outil. Sébastien Lecornu poursuit cette semaine ses discussions avec les groupes de l'Assemblée et du Sénat. Le point le plus sensible reste le gel des pensions au-dessus de 1 260 € par mois, que le RN qualifie de « ligne rouge ».",
+   "why": "Un 49.3 expose le gouvernement à une motion de censure. Le gouvernement Barnier était tombé ainsi le 4 décembre 2024.",
+   "sources": [
+    { "name": "Acteurs publics", "url": "https://acteurspublics.fr/articles/le-compte-rendu-du-conseil-des-ministres-du-2-decembre-2/" },
+    { "name": "La Clé publique", "url": "https://laclepublique.fr/national/articles/2026/2026-12-02-budget-deliberation-49-3/" }
+   ]
+  },
+  {
+   "cat": "politique",
+   "title": "Présidentielle 2027 : David Lisnard devant Édouard Philippe dans un sondage",
+   "summary": "Un sondage Ifop-Fiducial pour LCI, Le Figaro et Sud Radio, réalisé du 27 au 30 novembre, teste plusieurs scénarios. Si David Lisnard est le seul candidat de la droite et du centre, il obtient 22 %, contre 34 % pour Marine Le Pen et 20 % pour Jean-Luc Mélenchon. Si Lisnard et Philippe se présentent tous les deux, Lisnard fait 16,5 % et Philippe 10 %. Au second tour, Marine Le Pen l'emporterait à 53 % contre 47 % pour Lisnard.",
+   "why": "La droite et le centre n'ont pas encore de méthode pour désigner un candidat commun. Ce type de sondage pèse sur ce choix.",
+   "sources": [
+    { "name": "Nice Mag", "url": "https://www.nicemag.fr/article/8320/presidentielle-2027-david-lisnard-a-22-dans-un-sondage-un-duel-avec-marine-le-pen-egalement-teste" }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "Bourse de Paris : le CAC 40 gagne 1,7 %, porté par Airbus",
+   "summary": "Le CAC 40 a fini mercredi à 8 359,09 points, en hausse de 1,7 %. Airbus a bondi de 6,4 % : le groupe aurait livré environ 90 avions en novembre, plus que prévu. Son objectif annuel est d'environ 870 livraisons. Le marché profite aussi du ralentissement de l'inflation en zone euro, publié mardi.",
+   "why": "Airbus pèse lourd dans l'indice parisien, et ses livraisons de fin d'année décident de ses résultats annuels.",
+   "sources": [
+    { "name": "ABC Bourse", "url": "https://www.abcbourse.com/marches/cac-40-la-bourse-de-paris-finit-en-nette-hausse-l-avionneur-airbus-s-est-disti_707022" },
+    { "name": "MoneyVox", "url": "https://www.moneyvox.fr/bourse/actualites/111537/le-cac-40-rebondit-deces-de-warren-buffett-le-journal-de-la-bourse-du-mercredi-2-decembre-2026" }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "Taux américains au-dessus de 5 %, la Fed sous surveillance",
+   "summary": "Le rendement de l'obligation américaine à 10 ans dépasse 5 %. Certains investisseurs envisagent une hausse de 0,5 point des taux de la Fed lors de sa réunion du 9 décembre. Les créations d'emplois privés ont atteint 76 000 en novembre aux États-Unis. Le rapport officiel sur l'emploi est attendu vendredi.",
+   "why": "Des taux longs élevés renchérissent le crédit partout, y compris pour les États et les entreprises européennes.",
+   "sources": [
+    { "name": "MoneyVox", "url": "https://www.moneyvox.fr/bourse/actualites/111537/le-cac-40-rebondit-deces-de-warren-buffett-le-journal-de-la-bourse-du-mercredi-2-decembre-2026" }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "Otan : Rubio alerte sur une extension de la guerre en Ukraine",
+   "summary": "Les ministres des Affaires étrangères de l'Otan se sont réunis mercredi à Bruxelles. Marco Rubio a jugé que le risque de voir le conflit « se métastaser » a augmenté. Mark Rutte a constaté qu'il n'y a pas de consensus pour abattre des missiles russes au-dessus de l'Ukraine, comme le propose la Pologne. Trois missiles russes étaient tombés sur le sol polonais le mois dernier.",
+   "why": "Abattre des missiles au-dessus de l'Ukraine pourrait entraîner l'Alliance dans une confrontation directe avec Moscou.",
+   "sources": [
+    { "name": "Boursorama (AFP)", "url": "https://www.boursorama.com/actualite-economique/actualites/rubio-met-en-garde-contre-le-risque-d-extension-de-la-guerre-en-ukraine-a-d-autres-pays-016e94d248e14ed3a08b413d7fe5174a" },
+    { "name": "Euronews", "url": "https://fr.euronews.com/2026/12/02/otan-a-bruxelles-divisions-sur-lukraine-accord-ue-sur-les-reseaux-et-feu-vert-a-chypre-sch" }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "Ukraine : six morts à Kharkiv, un drone tombe près de l'ambassade d'Allemagne",
+   "summary": "Selon le maire de Kharkiv, six personnes ont été tuées mercredi dans une frappe russe sur la gare routière centrale. À Kiev, un drone russe s'est écrasé devant l'ambassade d'Allemagne, qui a subi de légers dégâts. Plusieurs vitres ont été brisées selon des témoins.",
+   "why": "Ces frappes sur des villes et près de sites diplomatiques pèsent sur les discussions en cours pour mettre fin à la guerre.",
+   "sources": [
+    { "name": "Euronews", "url": "https://fr.euronews.com/2026/12/02/guerre-en-ukraine-un-drone-russe-secrase-pres-de-lambassade-dallemagne-a-kyiv" }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "Iran : Trump dit ne plus avoir besoin d'un accord",
+   "summary": "Donald Trump affirme que les États-Unis ne cherchent plus d'accord pour mettre fin à la guerre avec l'Iran, qui dure depuis neuf mois. Il assure que le blocus naval des ports iraniens continuera « aussi longtemps que nécessaire ». Le président du Parlement iranien répond que le détroit d'Ormuz ne rouvrira pas tant que le blocus n'est pas levé.",
+   "why": "Le blocage d'Ormuz maintient le pétrole au-dessus de 95 $, ce qui pèse sur l'inflation et les carburants en Europe.",
+   "sources": [
+    { "name": "CBS News", "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/" },
+    { "name": "Nation Thailand (Reuters)", "url": "https://www.nationthailand.com/news/world/40074201" }
+   ]
+  },
+  {
+   "cat": "entreprises",
+   "title": "Warren Buffett, l'« oracle d'Omaha », est mort à 96 ans",
+   "summary": "Berkshire Hathaway a annoncé mardi la mort de Warren Buffett, à 96 ans. Il a dirigé le groupe pendant plus de soixante ans et en a fait un conglomérat valant environ 1 000 milliards de dollars. Entre 1964 et 2025, l'action Berkshire a gagné 19,7 % par an en moyenne, contre 10,5 % pour le S&P 500. Greg Abel dirige le groupe depuis le 1er janvier 2026.",
+   "why": "Sa méthode d'investissement à long terme, centrée sur la valeur des entreprises, est enseignée dans toutes les écoles de finance.",
+   "sources": [
+    { "name": "Euronews", "url": "https://fr.euronews.com/2026/12/02/warren-buffett-geant-de-linvestissement-et-philanthrope-est-mort-a-96-ans" },
+    { "name": "MoneyVox", "url": "https://www.moneyvox.fr/bourse/actualites/111537/le-cac-40-rebondit-deces-de-warren-buffett-le-journal-de-la-bourse-du-mercredi-2-decembre-2026" }
+   ]
+  },
+  {
+   "cat": "entreprises",
+   "title": "Défense : Safran négocie le rachat de 70 % du grec Theon",
+   "summary": "Safran négocie le rachat de 70,1 % de Theon International à 47 € par action, soit une prime de 61 %. L'action Theon a bondi de plus de 40 % à Amsterdam. Exosens, dont Theon est actionnaire, a pris 16 % : Bernstein évoque un possible rachat par Safran. Safran a gagné 1,4 %.",
+   "why": "Safran renforce sa position dans l'optronique de défense, un marché porté par la hausse des budgets militaires en Europe.",
+   "sources": [
+    { "name": "MoneyVox", "url": "https://www.moneyvox.fr/bourse/actualites/111537/le-cac-40-rebondit-deces-de-warren-buffett-le-journal-de-la-bourse-du-mercredi-2-decembre-2026" }
+   ]
+  },
+  {
+   "cat": "btp",
+   "title": "Engins de chantier électriques : l'aide E-Trans relancée en janvier",
+   "summary": "Le gouvernement a annoncé mercredi une deuxième phase du programme E-Trans en janvier 2027. Cette aide, financée par les certificats d'économies d'énergie et pilotée par l'Ademe, couvre 30 à 50 % du surcoût d'un engin électrique par rapport à un engin thermique. La première phase, dotée de 10 M€, a financé plus de 80 engins. Le délai d'instruction est désormais limité à un mois.",
+   "why": "Les engins non routiers ont émis 6 millions de tonnes de CO₂ en 2021. Les entreprises de TP sont en première ligne pour les électrifier.",
+   "sources": [
+    { "name": "Mines & Carrières", "url": "https://www.minesetcarrieres.fr/2026/12/02/engins-electriques-une-deuxieme-phase-pour-e-trans-en-janvier-2027/" },
+    { "name": "TPE Actu", "url": "https://tpeactu.fr/2026/12/02/aide-engins-chantier-electriques-2027/" }
+   ]
+  },
+  {
+   "cat": "tech",
+   "title": "IA : huit géants industriels européens s'allient à l'Élysée",
+   "summary": "Au sommet Tech Creators, mercredi à Paris, Emmanuel Macron et le Premier ministre néerlandais Rob Jetten ont réuni Airbus, ASML, BMW, Ericsson, Mistral AI, Nokia, SAP et Siemens. Ces groupes s'engagent sur des projets communs : calcul pour l'IA, conception de puces, simulation de véhicules et d'avions. L'Élysée estime que ces projets pourraient ajouter jusqu'à 150 milliards d'euros de PIB européen par an d'ici 2030-2035. Ce chiffre est un plafond, pas un résultat mesuré.",
+   "why": "L'Europe ne détient qu'environ 5 % de la puissance de calcul mondiale et cherche à réduire son retard sur les États-Unis et la Chine.",
+   "sources": [
+    { "name": "Pollar News", "url": "https://pollar.news/en/event/macron-rallies-eight-ai-champions" },
+    { "name": "Nouvelles du Monde", "url": "https://www.nouvelles-du-monde.com/macron-et-jetten-unissent-huit-geants-europeens-pour-lia/" }
+   ]
+  },
+  {
+   "cat": "tech",
+   "title": "AI Act : fin du délai de grâce pour marquer les contenus d'IA",
+   "summary": "Depuis le 2 décembre, les IA génératives mises sur le marché avant le 2 août 2026 doivent elles aussi marquer leurs contenus de façon lisible par une machine. Cette règle vient de l'article 50 du règlement européen sur l'IA. Les images, sons et vidéos générés par IA doivent aussi être signalés comme tels.",
+   "why": "Le but est de repérer plus facilement les contenus artificiels, par exemple les fausses vidéos, et de mieux informer le public.",
+   "sources": [
+    { "name": "Banque des Territoires (Localtis)", "url": "https://www.banquedesterritoires.fr/contenus-generes-par-ia-les-obligations-de-transparence-sont-entrees-en-vigueur" },
+    { "name": "ActuIA", "url": "https://www.actuia.com/veille/2026-12-02/" }
+   ]
+  },
+  {
+   "cat": "science",
+   "title": "Tendon d'Achille : des injections pas plus efficaces qu'un placebo",
+   "summary": "Un essai randomisé publié dans The BMJ a suivi 192 adultes souffrant d'une tendinopathie d'Achille à Melbourne. Les injections de grand volume autour du tendon, avec ou sans corticoïde, n'ont pas fait mieux qu'une fausse intervention à 12 mois. Le corticoïde a apporté un petit gain à six semaines, mais ces patients allaient moins bien à 26 semaines.",
+   "why": "Ce traitement est courant. L'étude invite à privilégier les exercices de rééducation plutôt que les injections.",
+   "sources": [
+    { "name": "ScienceDaily (The BMJ)", "url": "https://www.sciencedaily.com/releases/2026/11/261128193131.htm" }
+   ]
+  },
+  {
+   "cat": "science",
+   "title": "Astronomie : des « perles » de gaz dans les restes d'une supernova de 1181",
+   "summary": "Des astronomes du Harvard-Smithsonian et de l'ISTA ont observé la nébuleuse Pa 30 avec le télescope Gemini Nord. Ses filaments sont en fait des chaînes de nœuds de gaz, chacun plus de dix fois plus large que l'orbite de Neptune. L'étoile « zombie » qui a survécu à l'explosion est presque au centre, ce qui suggère une explosion très symétrique. L'étude est publiée dans The Astrophysical Journal, mais elle repose sur un seul objet connu de ce type.",
+   "why": "Pa 30 est le seul exemple connu dans la Voie lactée de ce type rare de supernova. Elle aide à comprendre comment certaines étoiles explosent.",
+   "sources": [
+    { "name": "ScienceDaily", "url": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm" }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "À quel niveau le CAC 40 a-t-il clôturé le 2 décembre 2026 ?",
+   "options": ["8 359 points", "8 217 points", "8 412 points", "8 125 points"],
+   "answer": 0,
+   "explain": "Le CAC 40 a fini à 8 359,09 points, en hausse de 1,7 %, porté par Airbus. 8 217 points était la clôture du 1er décembre."
+  },
+  {
+   "q": "Quelle part de Theon International Safran négocie-t-il de racheter ?",
+   "options": ["40,2 %", "55,0 %", "80,5 %", "70,1 %"],
+   "answer": 3,
+   "explain": "Safran négocie le rachat de 70,1 % de Theon à 47 € par action, soit une prime de 61 %."
+  },
+  {
+   "q": "Quelle part du surcoût d'un engin électrique l'aide E-Trans peut-elle couvrir ?",
+   "options": ["10 à 20 %", "30 à 50 %", "60 à 80 %", "50 à 70 %"],
+   "answer": 1,
+   "explain": "E-Trans couvre 30 à 50 % de l'écart de prix entre un engin électrique et un engin thermique équivalent. Une deuxième phase ouvre en janvier 2027."
+  }
+ ]
+}
