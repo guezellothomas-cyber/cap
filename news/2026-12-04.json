@@ -1,0 +1,274 @@
+{
+ "date": "2026-12-04",
+ "generatedAt": "2026-12-04T06:50:00+01:00",
+ "lede": "Le bitcoin a chuté jeudi après une alerte américaine sur la sécurité du chiffrement, pendant que la Bourse de Paris restait stable. En France, l'échec de la loi logement et un remaniement envisagé en janvier occupent la scène politique.",
+ "figures": [
+  {
+   "label": "CAC 40 (clôture du 3 déc. 2026)",
+   "value": "8 365,59 pts",
+   "note": "+0,1 % sur la séance. STMicroelectronics +5,5 %, Stellantis -6 %.",
+   "source": "Zonebourse (Dow Jones/Agefi)"
+  },
+  {
+   "label": "Brent (clôture du 3 déc. 2026)",
+   "value": "92,94 $",
+   "note": "-2,5 % sur la séance, avec une production record aux États-Unis.",
+   "source": "Reuters via Nation Thailand"
+  },
+  {
+   "label": "Bitcoin (3 déc. 2026)",
+   "value": "environ 51 600 $",
+   "note": "Recul d'environ 9 % sur la journée, avec un plus bas vers 50 800 $.",
+   "source": "CoinDesk"
+  },
+  {
+   "label": "PMI composite France (novembre 2026, final)",
+   "value": "47,1",
+   "note": "Contre 46,6 en octobre. Sous 50, l'activité privée se contracte.",
+   "source": "ABC Bourse"
+  },
+  {
+   "label": "Taux de dépôt de la BCE (depuis le 16 sept. 2026)",
+   "value": "2,50 %",
+   "note": "Prochaine décision le 17 décembre 2026.",
+   "source": "Rankia"
+  },
+  {
+   "label": "Inflation en France, IPC (novembre 2026, provisoire)",
+   "value": "2,9 %",
+   "note": "Contre 3,4 % en octobre. Chiffres définitifs le 11 décembre.",
+   "source": "Insee"
+  },
+  {
+   "label": "Taux de chômage en France (3e trimestre 2026)",
+   "value": "8,2 %",
+   "note": "-0,1 point sur le trimestre, +0,4 point sur un an.",
+   "source": "Insee"
+  }
+ ],
+ "items": [
+  {
+   "cat": "politique",
+   "title": "Lecornu envisage un remaniement en janvier",
+   "summary": "Sébastien Lecornu envisagerait de remanier son gouvernement début janvier. L'idée serait un gouvernement resserré, pour faire des économies. L'information, confirmée à l'AFP par des sources concordantes, a été évoquée à Matignon devant les directeurs de cabinet des ministres.",
+   "why": "Un remaniement juste après le vote du budget changerait l'équipe qui pilote l'action de l'État jusqu'à la présidentielle de 2027.",
+   "sources": [
+    {
+     "name": "Imaz Press (AFP)",
+     "url": "https://imazpress.com/toute-l-actu/-retenir-ce-soir-395"
+    }
+   ]
+  },
+  {
+   "cat": "politique",
+   "title": "À Dijon, les Régions haussent le ton contre l'État",
+   "summary": "Le 22e congrès de Régions de France s'est tenu jeudi à Dijon. Les présidents de région demandent de ramener de 1 milliard à 500 millions d'euros la baisse de leurs dotations prévue dans le budget 2027. Ils refusent tout redécoupage des régions et réclament une nouvelle étape de décentralisation avec un « appel de Dijon ».",
+   "why": "Les Régions financent les lycées, les transports et la formation. Moins de moyens peut retarder des investissements, dont des chantiers.",
+   "sources": [
+    {
+     "name": "Hebdo 39",
+     "url": "https://hebdo39.net/region-face-aux-desengagements-de-letat-la-moutarde-monte-au-nez-des-regions/"
+    },
+    {
+     "name": "Public Sénat",
+     "url": "https://pro.publicsenat.fr/actualites/le-congres-des-regions-a-suivre-en-exclusivite-et-en-direct-sur-public-senat-jeudi-3-decembre-2026-697d6-02e48.html"
+    }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "Le bitcoin chute après une alerte sur le chiffrement",
+   "summary": "Le bitcoin est tombé jeudi vers 50 800 dollars, son plus bas depuis août 2024 selon CoinDesk. La veille, la NSA et d'autres agences américaines avaient appelé à passer plus vite à un chiffrement résistant aux ordinateurs quantiques. Aucune preuve ne montre que le réseau bitcoin a été piraté. Coinbase a perdu 7,2 % et Strategy 12 %.",
+   "why": "Le choc montre à quel point les cryptomonnaies dépendent de la confiance dans leur sécurité technique.",
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk"
+    },
+    {
+     "name": "MoneyVox",
+     "url": "https://www.moneyvox.fr/bourse/actualites/111556/crypto-krach-le-cac-40-en-equilibre-journal-de-la-bourse-du-jeudi-3-decembre-2026"
+    }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "Le secteur privé français reste en contraction",
+   "summary": "L'indice PMI composite de la France ressort à 47,1 en novembre, contre 46,6 en octobre. C'est mieux que la première estimation (46,2), mais toujours sous le seuil de 50. Les tensions sociales et l'incertitude politique pèsent sur la demande.",
+   "why": "Le PMI interroge les directeurs d'achat. C'est un signal avancé de la croissance, surveillé par les entreprises pour leurs prévisions.",
+   "sources": [
+    {
+     "name": "ABC Bourse",
+     "url": "https://www.abcbourse.com/marches/cac-40-la-bourse-de-paris-cloture-en-legere-progression-air-france-klm-change_707113"
+    }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "Le pétrole recule, l'offre américaine bat un record",
+   "summary": "Le Brent a perdu 2,5 % jeudi, à 92,94 dollars le baril. La production américaine a atteint 14,09 millions de barils par jour, un record pour la sixième semaine d'affilée. Les stocks américains ont aussi augmenté. Les incidents de pétroliers à Ormuz n'ont pas suffi à soutenir les prix.",
+   "why": "Le prix du pétrole pèse sur le gazole, le bitume et le coût des engins. Il compte donc dans les budgets des chantiers.",
+   "sources": [
+    {
+     "name": "Nation Thailand (Reuters)",
+     "url": "https://www.nationthailand.com/news/world/40074244"
+    }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "Ukraine : un centre commercial de Kyiv frappé en pleine journée",
+   "summary": "Pour le troisième jour d'affilée, la Russie a frappé Kyiv de jour. Un centre commercial a été touché, avec 4 morts et 12 blessés. Selon l'AP, au moins 33 civils sont morts en trois jours. Des drones ont aussi endommagé des locaux diplomatiques allemands et britanniques.",
+   "why": "Ces frappes visent surtout le réseau électrique avant l'hiver, alors que les pourparlers menés par les États-Unis n'avancent pas.",
+   "sources": [
+    {
+     "name": "KSAT (Associated Press)",
+     "url": "https://ksat.com/business/2026/12/03/a-third-straight-day-of-russian-daylight-strikes-kills-4-at-kyiv-shopping-mall"
+    }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "Gaza : 500 soldats pourraient arriver d'ici 60 jours",
+   "summary": "Le général américain Jasper Jeffers, qui dirige la force internationale de stabilisation, estime qu'environ 500 soldats pourraient être déployés à Gaza d'ici 60 jours. Des accords ont été conclus avec le Maroc, le Kosovo et l'Albanie. À Riyad, les débris d'un missile houthi intercepté ont blessé quatre personnes.",
+   "why": "Cette force est une pièce centrale du plan de paix américain pour Gaza, dans une région toujours sous tension.",
+   "sources": [
+    {
+     "name": "PBS NewsHour (AP)",
+     "url": "https://www.pbs.org/newshour/world/u-s-general-says-500-troops-could-deploy-to-gaza-within-60-days-and-other-middle-east-news"
+    }
+   ]
+  },
+  {
+   "cat": "entreprises",
+   "title": "Air France-KLM va s'appeler Aravel Group",
+   "summary": "Le groupe Air France-KLM a annoncé qu'il prendra le nom d'Aravel Group. Le nom évoque l'art du voyage et la Caravelle, premier avion à réaction court-courrier. L'action a gagné 2,4 % jeudi.",
+   "why": "Un nom de groupe sans « Air France » ni « KLM » prépare un ensemble plus large, avec le rachat de SAS.",
+   "sources": [
+    {
+     "name": "Zonebourse (Dow Jones/Agefi)",
+     "url": "https://www.zonebourse.com/actualite-bourse/cac-40-la-bourse-de-paris-cloture-en-legere-progression-air-france-klm-change-de-nom-ce7851dddf81f525"
+    },
+    {
+     "name": "ABC Bourse",
+     "url": "https://www.abcbourse.com/marches/cac-40-la-bourse-de-paris-cloture-en-legere-progression-air-france-klm-change_707113"
+    }
+   ]
+  },
+  {
+   "cat": "entreprises",
+   "title": "Stellantis chute de 6 %, ST s'envole",
+   "summary": "Stellantis a perdu 6 % jeudi, à 3,20 euros. UBS est passé de « neutre » à « vendre » et a baissé son objectif de 4,50 à 2,80 euros. À l'inverse, STMicroelectronics a gagné 5,5 % après l'accord pour racheter le portugais PICadvanced.",
+   "why": "Une note d'analyste peut faire bouger fortement un cours. Cela pèse sur la valeur de l'entreprise et sa capacité à se financer.",
+   "sources": [
+    {
+     "name": "Zonebourse (Dow Jones/Agefi)",
+     "url": "https://www.zonebourse.com/actualite-bourse/cac-40-la-bourse-de-paris-cloture-en-legere-progression-air-france-klm-change-de-nom-ce7851dddf81f525"
+    }
+   ]
+  },
+  {
+   "cat": "btp",
+   "title": "Loi logement : pas d'accord entre députés et sénateurs",
+   "summary": "La commission mixte paritaire sur le projet de loi logement a échoué mercredi soir, à 7 voix contre 7. Le blocage porte sur un droit de veto des maires dans l'attribution des logements sociaux. Le texte prévoyait de relancer la construction, l'Anru 3 et la reconstruction après les incendies en Gironde et dans les Landes. Le gouvernement annonce une nouvelle lecture après le budget.",
+   "why": "Le secteur attendait ce texte pour relancer la construction. Action Logement parle d'un « coup grave, sinon fatal ».",
+   "sources": [
+    {
+     "name": "Boursorama (AFP)",
+     "url": "https://boursorama.com/immobilier/actualites/le-secteur-du-logement-depite-apres-l-absence-de-compromis-sur-la-loi-logement-fafa5198fc68553f08a328a201d2300d"
+    },
+    {
+     "name": "Actu-Environnement",
+     "url": "https://actu-environnement.com/ae/news/echec-cmp-projet-loi-logement-48885.php4"
+    }
+   ]
+  },
+  {
+   "cat": "btp",
+   "title": "Ciment : un procédé électrique qui cuit en 20 secondes",
+   "summary": "Des chercheurs de Berkeley publient dans Nature un procédé qui chauffe calcaire et argile par plasma, vers 2 400 °C. Le clinker se forme en une vingtaine de secondes, contre une heure dans un four classique. Avec du béton recyclé et de l'électricité renouvelable, les émissions de CO2 baisseraient d'environ 90 %. C'est encore un résultat de laboratoire, plus cher que le ciment actuel.",
+   "why": "Le ciment est une grosse source de CO2. Un clinker bas carbone changerait le bilan carbone des ouvrages.",
+   "sources": [
+    {
+     "name": "Berkeley Engineering",
+     "url": "https://engineering.berkeley.edu/news/2026/11/researchers-develop-faster-more-sustainable-way-to-make-cement/"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "title": "Chiffrement : la NSA et huit géants pressent le pas",
+   "summary": "Le 2 décembre, la NSA, la CISA et la Maison-Blanche ont appelé à accélérer le passage à une cryptographie « post-quantique ». Elles évoquent des découvertes d'entreprises d'IA qui pourraient affecter certains systèmes actuels, sans dire lesquels. Amazon, Apple, Google, Microsoft, OpenAI, Anthropic, Cloudflare et Oracle soutiennent cet appel.",
+   "why": "Banques, ERP et échanges de données reposent sur le chiffrement. Les entreprises vont devoir planifier cette migration.",
+   "sources": [
+    {
+     "name": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000"
+    },
+    {
+     "name": "AI News digest",
+     "url": "https://aienews.org/digest/2026-12-03/"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "title": "Mistral lance Crashtral, une IA pour simuler les crashs",
+   "summary": "Mistral AI présente Crashtral, son premier modèle consacré à la physique. Il prédit en quelques secondes la déformation d'une voiture lors d'un choc frontal, contre plusieurs heures pour une simulation classique. Il a été entraîné sur plus de 40 000 simulations. Stellantis le teste, mais l'accès reste limité à quelques partenaires.",
+   "why": "La start-up française vise l'industrie, où l'IA peut réduire le temps et le coût des études.",
+   "sources": [
+    {
+     "name": "The Decoder",
+     "url": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "title": "Astéroïde Bennu : une chimie du vivant sans vie",
+   "summary": "Une étude publiée dans Nature a détecté deux phosphoesters dans les roches de Bennu rapportées par la sonde OSIRIS-REx de la NASA. Ces liaisons sont celles de l'ADN et de l'ATP. C'est la première fois qu'on en trouve dans un matériau naturel sans origine vivante. Les quantités sont infimes, et le mécanisme proposé reste plausible mais pas prouvé.",
+   "why": "Cela renforce l'idée que des briques de la vie ont pu se former dans l'espace avant d'arriver sur Terre.",
+   "sources": [
+    {
+     "name": "Space Economy (Canada)",
+     "url": "https://newspaceeconomy.ca/2026/12/03/bennu-asteroid-samples-reveal-some-of-lifes-essential-chemistry-without-life/"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Quel sera le nouveau nom du groupe Air France-KLM ?",
+   "options": [
+    "Caravel Group",
+    "Aravel Group",
+    "Avelia Group",
+    "Altavel Group"
+   ],
+   "answer": 1,
+   "explain": "Le groupe s'appellera Aravel Group, un nom qui évoque l'art du voyage et la Caravelle."
+  },
+  {
+   "q": "Combien de soldats pourraient être déployés à Gaza d'ici 60 jours, selon le général Jeffers ?",
+   "options": [
+    "Environ 5 000",
+    "Environ 1 500",
+    "Environ 500",
+    "Environ 2 500"
+   ],
+   "answer": 2,
+   "explain": "Le général américain Jasper Jeffers parle d'environ 500 soldats pour la force de stabilisation."
+  },
+  {
+   "q": "Quel est l'indice PMI composite de la France pour novembre 2026 ?",
+   "options": [
+    "50,3",
+    "52,6",
+    "44,8",
+    "47,1"
+   ],
+   "answer": 3,
+   "explain": "Il ressort à 47,1, contre 46,6 en octobre. Sous 50, l'activité se contracte."
+  }
+ ]
+}
