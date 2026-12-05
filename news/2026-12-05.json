@@ -1,0 +1,286 @@
+{
+ "date": "2026-12-05",
+ "generatedAt": "2026-12-05T06:43:09+01:00",
+ "lede": "Les doutes sur l'intelligence artificielle ont fait chuter Wall Street vendredi, avec un Nvidia en recul de 7,5 %, tandis que Paris a limité la casse. En France, Sébastien Lecornu promet des annonces pour les lycéens et les étudiants lundi, et Emmanuel Macron s'apprête à lancer huit nouveaux réacteurs EPR2.",
+ "figures": [
+  {
+   "label": "CAC 40 (clôture du 4 déc. 2026)",
+   "value": "8 347,40 pts",
+   "note": "-0,22 % sur la séance, mais +2,35 % sur la semaine.",
+   "source": "Reuters via Boursorama"
+  },
+  {
+   "label": "Brent (4 déc. 2026, fin de séance européenne)",
+   "value": "91,43 $",
+   "note": "-1,6 % : les stocks américains de brut et de carburants ont augmenté.",
+   "source": "Reuters via Boursorama"
+  },
+  {
+   "label": "OAT française à 10 ans (4 déc. 2026)",
+   "value": "4,54 %",
+   "note": "-6,9 points de base sur la journée.",
+   "source": "Reuters via Boursorama"
+  },
+  {
+   "label": "Production industrielle en France (octobre 2026)",
+   "value": "+1,7 %",
+   "note": "Sur un mois. Manufacturier +2,2 %, construction -0,8 %.",
+   "source": "Insee"
+  },
+  {
+   "label": "Bitcoin (4 déc. 2026)",
+   "value": "environ 50 700 $",
+   "note": "-5 % sur la journée, plus bas depuis deux ans.",
+   "source": "Reuters via Boursorama"
+  },
+  {
+   "label": "Taux de dépôt de la BCE (depuis le 16 sept. 2026)",
+   "value": "2,50 %",
+   "note": "Une hausse est attendue à la réunion du 17 décembre.",
+   "source": "BCE / Reuters"
+  },
+  {
+   "label": "Inflation en France, IPC (novembre 2026, provisoire)",
+   "value": "2,9 %",
+   "note": "Contre 3,4 % en octobre. Chiffres définitifs le 11 décembre.",
+   "source": "Insee"
+  }
+ ],
+ "items": [
+  {
+   "cat": "politique",
+   "title": "Lycéens et étudiants : Lecornu promet des annonces lundi",
+   "summary": "Le Premier ministre tiendra une conférence de presse le lundi 7 décembre. Il promet des « annonces importantes » pour les lycéens et les étudiants. Matignon précise qu'elles seront intégrées au budget 2027. Fin octobre, le gouvernement avait déjà annoncé 15 000 places en plus dans le supérieur et le remplacement de Parcoursup.",
+   "why": "Le mouvement a perturbé plus de 1 000 lycées en octobre selon le gouvernement. Ces annonces font partie des concessions pour faire passer le budget, peut-être avec le 49.3.",
+   "sources": [
+    {
+     "name": "Journal du Net",
+     "url": "https://www.journaldunet.com/business/action-publique/1559729-sebastien-lecornu-promet-des-annonces-pour-les-lyceens-et-les-etudiants/"
+    },
+    {
+     "name": "Sortiraparis",
+     "url": "https://www.sortiraparis.com/actualites/a-paris/articles/360324-crise-lyceenne-et-etudiante-sebastien-lecornu-prend-la-parole-ce-lundi-7-decembre"
+    }
+   ]
+  },
+  {
+   "cat": "politique",
+   "title": "Budget 2027 : le Sénat coupe 400 millions dans l'AME",
+   "summary": "Les sénateurs ont voté une baisse d'environ 400 millions d'euros des crédits de l'aide médicale d'État, qui passeraient de 1,2 milliard à 800 millions. Le vote a été acquis par 196 voix contre 130, avec la droite, le centre et le RN. La ministre de la Santé Stéphanie Rist s'y est opposée. La gauche dénonce une « vieille lubie » de la droite sénatoriale.",
+   "why": "L'AME finance les soins des étrangers sans papiers et revient à chaque budget. La mesure n'est pas définitive : tout dépend de la suite de l'examen du budget.",
+   "sources": [
+    {
+     "name": "Echos Plus",
+     "url": "https://echosplus.com/2026/12/04/budget-2027-le-senat-vote-une-baisse-de-400-millions-deuros-des-credits-de-lame/"
+    }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "L'industrie française rebondit de 1,7 % en octobre",
+   "summary": "La production industrielle a progressé de 1,7 % en octobre sur un mois, bien plus que prévu, selon l'Insee. Le manufacturier gagne 2,2 %, porté par les matériels de transport (+12,7 %), surtout l'aéronautique. Le raffinage chute de 19,7 %. Sur trois mois, l'industrie reste quasi stable sur un an (-0,1 %).",
+   "why": "Ce rebond soutient la croissance du 4e trimestre après un 3e trimestre difficile. Mais il repose beaucoup sur un seul secteur, l'aéronautique.",
+   "sources": [
+    {
+     "name": "Insee",
+     "url": "https://www.insee.fr/fr/statistiques/9180144"
+    }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "Doutes sur l'IA : Wall Street chute, Paris résiste",
+   "summary": "Le Nasdaq a perdu 2,37 % et le S&P 500 1,47 % vendredi. Nvidia a chuté de 7,5 %, soit 270 milliards de dollars de valeur effacés. Le CAC 40 n'a reculé que de 0,22 % et gagne 2,35 % sur la semaine. Côté emploi, les États-Unis ont perdu 6 000 postes en novembre, alors qu'on attendait des créations, mais le chômage recule à 4 %.",
+   "why": "Les marchés doutent de la rentabilité des énormes investissements dans l'IA. Les investisseurs attendent aussi une hausse des taux de la Fed la semaine prochaine, puis de la BCE le 17 décembre.",
+   "sources": [
+    {
+     "name": "Reuters via Boursorama (Wall Street)",
+     "url": "https://www.boursorama.com/bourse/actualites/wall-street-termine-en-nette-baisse-nvidia-inquiete-a-nouveau-8693d83112e318093dd933d1724b8c49"
+    },
+    {
+     "name": "Reuters via Boursorama (Europe)",
+     "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-sans-direction-nouvelle-vague-de-ventes-a-new-york-bfa910455f4965f0dcd1664f5a10e4e1"
+    },
+    {
+     "name": "BFM Bourse",
+     "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-vendredi-sans-relief-pour-le-cac-40-qui-s-adjuge-neanmoins-235-sur-l-ensemble-de-la-semaine-1175021.html"
+    }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "Ukraine : Européens et Otan pressent Moscou de négocier",
+   "summary": "Les conseillers à la sécurité de l'Allemagne, de la France, de l'Italie, de la Pologne et du Royaume-Uni, avec l'UE, l'Otan et l'Ukraine, demandent à la Russie de fixer une date de négociation « sans plus tarder ». Ils s'étaient entretenus avec les émissaires américains Steve Witkoff et Jared Kushner. Le même jour, Moscou a convoqué les ambassadeurs français et britannique à propos d'un prétendu échange entre Emmanuel Macron et le Premier ministre britannique. Paris parle d'un « faux grossier ».",
+   "why": "Kiev subit ses frappes les plus intenses depuis 2022 selon l'ONU. Les positions restent bloquées sur les territoires et le cessez-le-feu.",
+   "sources": [
+    {
+     "name": "La Libre (AFP)",
+     "url": "https://www.lalibre.be/dernieres-depeches/2026/12/04/invasion-de-lukraine-lue-le-royaume-uni-et-lotan-appellent-la-russie-a-engager-des-negociations-sans-tarder-RQFWYDUTPRFTTDIK7UV6TADASM/"
+    },
+    {
+     "name": "Le Quotidien",
+     "url": "https://www.lequotidien.lu/monde/frappes-russes-en-plein-jour-moscou-hausse-le-ton-avec-paris-et-londres/1682264"
+    }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "Venezuela : l'opposant González Urrutia rentre d'exil",
+   "summary": "Edmundo González Urrutia est rentré jeudi soir à Caracas après plus de deux ans en Espagne. María Corina Machado l'a accueilli à l'aéroport. Il avait fui en 2024 sous le coup d'un mandat d'arrêt, après une présidentielle remportée par Nicolás Maduro selon les autorités et contestée par l'opposition. Le pays est aujourd'hui dirigé par Delcy Rodríguez, et le ministre de l'Intérieur a lancé « qu'il vienne ».",
+   "why": "Ce retour sans arrestation montre un changement de ton du pouvoir chaviste depuis la capture de Maduro par les États-Unis en janvier.",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/03/venezuelas-interior-minister-says-let-him-come-as-opposition-leader-gonzalez-prepares-to-r"
+    },
+    {
+     "name": "Libnanews",
+     "url": "https://libnanews.com/lessentiel-en-5-minutes-4-decembre-2026-12-h/"
+    }
+   ]
+  },
+  {
+   "cat": "entreprises",
+   "title": "OpenAI sous ses objectifs de ventes, selon le WSJ",
+   "summary": "Selon le Wall Street Journal, OpenAI a fini novembre avec environ 50 milliards de dollars de chiffre d'affaires annualisé. C'est environ 20 % de moins que sa prévision interne pour le trimestre. Le journal attribue ce coup de frein au lancement décevant de son modèle GPT-6.2. OpenAI n'a pas commenté.",
+   "why": "OpenAI est au cœur des investissements dans l'IA. Ses difficultés ont fait chuter Oracle, CoreWeave et d'autres valeurs du secteur.",
+   "sources": [
+    {
+     "name": "Reuters via Zonebourse",
+     "url": "https://www.zonebourse.com/actualite-bourse/openai-en-deca-de-ses-objectifs-internes-de-chiffre-da-affaires-au-quatrieme-trimestre-selon-le-ws-ce7851d2d98dfe23"
+    }
+   ]
+  },
+  {
+   "cat": "entreprises",
+   "title": "Derichebourg bondit grâce au recycleur Scholz",
+   "summary": "Le spécialiste du recyclage des métaux a publié un Ebitda courant en hausse de 27,1 %. Il prévoit entre 445 et 470 millions d'euros pour l'exercice 2026-2027. Le recycleur allemand Scholz, racheté en mai, contribue plus que prévu. L'action a gagné 5,1 % vendredi.",
+   "why": "Le mécanisme carbone aux frontières de l'UE et les quotas sur l'acier importé favorisent le recyclage européen des métaux.",
+   "sources": [
+    {
+     "name": "Reuters via Boursorama",
+     "url": "https://www.boursorama.com/bourse/actualites/derichebourg-grimpe-les-resultats-et-perspectives-battent-les-attentes-e23dc9533b2bae2aa9be4b9ba8fa1339"
+    }
+   ]
+  },
+  {
+   "cat": "btp",
+   "title": "Nucléaire : Macron annonce huit EPR2 de plus",
+   "summary": "Emmanuel Macron a annoncé jeudi à l'Élysée qu'il lancerait « la semaine prochaine » huit nouveaux réacteurs EPR2. Ils s'ajouteraient aux six prévus à Penly, Gravelines et au Bugey, soit 14 au total. Le lancement doit passer par le Conseil de politique nucléaire du 8 décembre. La décision finale d'investissement d'EDF sur les six premiers est attendue le 15 décembre, sous réserve du feu vert de Bruxelles.",
+   "why": "C'est le plus gros chantier du BTP français. Le génie civil des six premiers réacteurs, environ 14 milliards d'euros, se négocie avec Bouygues, Eiffage et Vinci, avec NGE et Fayat associés.",
+   "sources": [
+    {
+     "name": "France Épargne",
+     "url": "https://www.france-epargne.fr/news/nucleaire-macron-lancera-huit-nouveaux-epr2-le-8-decembre-en-plus-des-six-prevus"
+    },
+    {
+     "name": "Connaissance des Énergies (AFP)",
+     "url": "https://www.connaissancedesenergies.org/afp/macron-va-lancer-le-nouveau-programme-nucleaire-francais-soumis-au-feu-vert-de-bruxelles-261202"
+    },
+    {
+     "name": "ABC Bourse",
+     "url": "https://www.abcbourse.com/marches/newsContent/706251"
+    }
+   ]
+  },
+  {
+   "cat": "btp",
+   "title": "Construction : la production recule encore, le génie civil plonge",
+   "summary": "Selon l'Insee, la production dans la construction a baissé de 0,8 % en octobre, après -0,2 % en septembre. Le génie civil recule de 2,2 % sur le mois et le bâtiment de 0,7 %. Sur trois mois, la construction est 4,2 % sous son niveau d'un an plus tôt.",
+   "why": "Le génie civil, cœur de métier des travaux publics comme NGE, reste le segment le plus en difficulté, alors que l'industrie rebondit.",
+   "sources": [
+    {
+     "name": "Insee",
+     "url": "https://www.insee.fr/fr/statistiques/9180144"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "title": "Arnaques en ligne : Bruxelles épingle Meta",
+   "summary": "La Commission européenne estime, à titre préliminaire, que Meta enfreint le règlement sur les services numériques (DSA). Elle reproche au groupe de mal protéger les utilisateurs de Facebook et d'Instagram contre les publicités frauduleuses. Selon l'enquête, des millions de ces publicités ont généré des milliards d'impressions dans l'UE. Meta conteste et dit avoir retiré plus de 159 millions de publicités frauduleuses en un an.",
+   "why": "Si l'infraction est confirmée, l'amende peut atteindre 6 % du chiffre d'affaires mondial. C'est un test majeur pour le DSA.",
+   "sources": [
+    {
+     "name": "Commission européenne",
+     "url": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and"
+    },
+    {
+     "name": "s2pmag",
+     "url": "https://s2pmag.ch/actualite-high-tech-du-4-decembre-2026-deepseek-google-amazon-leo-meta-et-cybersecurite/"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "title": "Chiffrement : l'Anssi maintient son cap post-quantique",
+   "summary": "Après l'alerte américaine sur les effets de l'IA sur la cryptographie, l'Anssi a donné sa position le 4 décembre. Elle garde sa recommandation d'un chiffrement hybride, classique et post-quantique. Elle conseille de migrer les systèmes sensibles d'ici fin 2030. Ses exigences de qualification incluront des critères post-quantiques dès 2027 pour les produits les plus critiques.",
+   "why": "Les données chiffrées volées aujourd'hui pourraient être déchiffrées plus tard. Les entreprises doivent donc recenser dès maintenant leurs usages du chiffrement.",
+   "sources": [
+    {
+     "name": "DPO Partage",
+     "url": "https://www.dpo-partage.fr/ia-chiffrement-alerte-anssi-decembre-2026/"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "title": "Glucosamine : un lien possible avec Alzheimer",
+   "summary": "Une étude de l'université de Floride, parue dans Nature Metabolism, associe la glucosamine, un complément populaire pour les articulations, à une progression plus rapide vers la démence. Chez les patients avec des troubles cognitifs légers, le risque est supérieur de 25 %. Chez la souris, la molécule aggrave la mémoire en ajoutant des sucres sur les protéines. Les résultats sont préliminaires : il s'agit d'une association, dans un seul centre, pas d'une preuve de cause.",
+   "why": "Ce complément est très répandu chez les seniors. Les auteurs demandent des essais cliniques contrôlés avant toute conclusion.",
+   "sources": [
+    {
+     "name": "ScienceDaily (UF Health)",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "title": "Antibiotiques : les guerres accélèrent les bactéries résistantes",
+   "summary": "Une revue de la littérature parue le 4 décembre dans The Lancet Infectious Diseases, menée au centre médical Radboud (Pays-Bas), montre que les conflits favorisent les bactéries multirésistantes. En cause : l'afflux de blessés, le manque de tests et de médicaments, les antibiotiques à large spectre donnés trop longtemps et les abris surpeuplés. Les auteurs recommandent de miser sur la prévention des infections et l'hygiène des mains.",
+   "why": "Ces bactéries ne restent pas sur le front : elles voyagent avec les blessés et les réfugiés. C'est un enjeu de santé publique mondial.",
+   "sources": [
+    {
+     "name": "Brightsurf (Radboud UMC)",
+     "url": "https://www.brightsurf.com/news/LMJY69RL/conflicts-accelerate-the-rise-of-multidrug-resistant-pathogens.html"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Combien de nouveaux réacteurs EPR2 Emmanuel Macron veut-il lancer en plus des six prévus ?",
+   "options": [
+    "Quatre",
+    "Six",
+    "Huit",
+    "Dix"
+   ],
+   "answer": 2,
+   "explain": "Huit nouveaux EPR2 s'ajouteraient aux six de Penly, Gravelines et du Bugey, soit 14 au total."
+  },
+  {
+   "q": "De combien la production industrielle française a-t-elle progressé en octobre ?",
+   "options": [
+    "+1,7 %",
+    "+0,7 %",
+    "+2,7 %",
+    "+3,7 %"
+   ],
+   "answer": 0,
+   "explain": "L'Insee mesure +1,7 % sur un mois, porté par l'aéronautique. La construction recule, elle, de 0,8 %."
+  },
+  {
+   "q": "Qu'a voté le Sénat sur l'aide médicale d'État ?",
+   "options": [
+    "Une hausse de 400 millions",
+    "Sa suppression totale",
+    "Un gel des crédits",
+    "Une baisse de 400 millions"
+   ],
+   "answer": 3,
+   "explain": "Les sénateurs ont réduit les crédits de l'AME d'environ 400 millions d'euros, à 800 millions."
+  }
+ ]
+}
