@@ -1,0 +1,278 @@
+{
+ "date": "2026-12-06",
+ "generatedAt": "2026-12-06T06:47:48+01:00",
+ "lede": "Marine Le Pen assure qu'elle ne se représentera plus si elle perd la présidentielle, pendant que Mélenchon et Glucksmann multiplient les meetings. Aux États-Unis, l'économie a perdu 6 000 emplois en novembre, et en Ukraine de nouvelles frappes russes ont fait au moins huit morts.",
+ "figures": [
+  {
+   "label": "CAC 40 (clôture du 4 déc. 2026)",
+   "value": "8 347,40 pts",
+   "note": "-0,22 % sur la séance, +2,9 % sur la semaine",
+   "source": "ABC Bourse"
+  },
+  {
+   "label": "Emplois aux États-Unis (novembre 2026)",
+   "value": "-6 000",
+   "note": "Les économistes attendaient environ +86 000 postes",
+   "source": "Stateline / ABC Bourse"
+  },
+  {
+   "label": "Chômage aux États-Unis (novembre 2026)",
+   "value": "4,0 %",
+   "note": "Contre 4,5 % un an plus tôt",
+   "source": "Stateline"
+  },
+  {
+   "label": "Chômage en France (3e trimestre 2026)",
+   "value": "8,2 %",
+   "note": "+0,4 point sur un an, au sens du BIT",
+   "source": "Insee"
+  },
+  {
+   "label": "Brent (4 déc. 2026, vers 11 h)",
+   "value": "91,06 $",
+   "note": "-2,02 % en matinée, sur fond de craintes de surplus",
+   "source": "AWP / Allnews"
+  },
+  {
+   "label": "Mises en chantier de logements (nov. 2025 à oct. 2026)",
+   "value": "environ 320 000",
+   "note": "4,3 % sous la moyenne des cinq années précédentes",
+   "source": "SDES, cité par Économie Matin"
+  },
+  {
+   "label": "Téléthon (promesses au 6 déc. 2026)",
+   "value": "83,8 M€",
+   "note": "Contre 83,5 M€ à la fin du week-end en 2025",
+   "source": "AFM-Téléthon, via La Gazette France"
+  }
+ ],
+ "items": [
+  {
+   "cat": "politique",
+   "title": "Le Pen ne se représentera plus si elle perd en 2027",
+   "summary": "Sur LCI samedi soir, Marine Le Pen a répondu « oui » quand on lui a demandé si cette campagne serait sa dernière en cas de défaite. C'est sa quatrième candidature. Elle a aussi critiqué Emmanuel Macron, qui a dit au magazine Time qu'il la battrait « sans aucun doute » s'il pouvait se représenter. Elle est attendue ce dimanche à Rome, invitée du parti de Giorgia Meloni.",
+   "why": "La candidate en tête des sondages fixe un horizon clair à sa carrière, à quatre mois du premier tour prévu le 18 avril.",
+   "sources": [
+    {
+     "name": "La Gazette France",
+     "url": "https://www.lagazettefrance.fr/article/presidentielle-le-pen-ne-se-representera-plus-si-elle-est-battue-au-printemps"
+    },
+    {
+     "name": "DH / AFP",
+     "url": "https://www.dhnet.be/dernieres-depeches/2026/12/04/marine-le-pen-sera-linvitee-vedette-du-parti-de-giorgia-meloni-dimanche-a-rome-WDH2SRCAPVEEJEKLCQW3OXLGX4/"
+    }
+   ]
+  },
+  {
+   "cat": "politique",
+   "title": "À gauche, le week-end des meetings",
+   "summary": "Au Havre samedi, Jean-Luc Mélenchon a appelé LFI à « impérativement élargir » sa base électorale. Il juge sa place au second tour menacée par la montée de David Lisnard. La salle était pleine et LFI revendique 10 000 personnes. Ce dimanche, Raphaël Glucksmann tient son premier grand meeting à Paris, avec l'objectif de 10 000 participants.",
+   "why": "Les sondages placent Mélenchon entre 17 et 22 % et Glucksmann entre 10 et 12 %. La bataille pour le leadership à gauche se joue maintenant.",
+   "sources": [
+    {
+     "name": "La Gazette France",
+     "url": "https://www.lagazettefrance.fr/article/presidentielle-lfi-doit-imperativement-elargir-sa-base-electorale-lance-melenchon-en-meeting"
+    },
+    {
+     "name": "La Gazette France",
+     "url": "https://www.lagazettefrance.fr/article/a-paris-raphael-glucksmann-joue-gros-pour-son-premier-meeting"
+    }
+   ]
+  },
+  {
+   "cat": "societe",
+   "title": "Vie chère : la mobilisation s'essouffle au 8e samedi",
+   "summary": "À Caen, le défilé contre la vie chère a réuni moins de 400 personnes, deux fois moins que la semaine précédente. Plusieurs préfectures (Lyon, Montpellier, Dijon, Besançon, Bouches-du-Rhône) avaient interdit les rassemblements non déclarés. À Angers, des heurts ont eu lieu dans le centre-ville. Dans plusieurs villes, les organisateurs misent plutôt sur le 19 décembre.",
+   "why": "Le mouvement, parti à 550 000 manifestants le 17 octobre selon l'Intérieur, perd de l'ampleur mais reste suivi de près par le gouvernement.",
+   "sources": [
+    {
+     "name": "Stéphane Larue / Ouest-France",
+     "url": "https://stephanelarue.com/caen-calvados-la-marche-contre-la-vie-chere-passe-sous-400-manifestants-au-8e-samedi/"
+    },
+    {
+     "name": "Ma vigilance",
+     "url": "https://mavigilance.fr/jour/2026-12-05"
+    },
+    {
+     "name": "Angers Infos",
+     "url": "https://angers-infos.fr/angers-manifestation-contre-la-vie-chere-les-crs-chassent-les-manifestants-du-centre-ville-a-coups-de-gaz-lacrymogenes/"
+    }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "États-Unis : 6 000 emplois perdus en novembre",
+   "summary": "L'économie américaine a détruit 6 000 postes en novembre, alors que les économistes attendaient environ 86 000 créations. Septembre et octobre ont été révisés en baisse de 78 000 postes au total. Le taux de chômage recule pourtant à 4,0 %. La santé et l'industrie embauchent, mais l'hôtellerie-restauration perd 31 000 postes.",
+   "why": "C'est la troisième baisse mensuelle de l'année. Un marché du travail qui cale pèse sur les décisions de la Fed et sur les marchés mondiaux.",
+   "sources": [
+    {
+     "name": "Stateline",
+     "url": "https://stateline.org/2026/12/04/repub/jobs-shed-nationwide-last-month-government-report-shows/"
+    },
+    {
+     "name": "ABC Bourse",
+     "url": "https://www.abcbourse.com/marches/cac-40-la-bourse-de-paris-cloture-en-baisse-vendredi-mais-gagne-2-9-sur-la-sem_707178"
+    }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "L'aéroport de Vatry va fermer, victime de la taxe colis",
+   "summary": "Le conseil départemental de la Marne a voté à l'unanimité l'arrêt progressif de l'activité commerciale de l'aéroport de Paris-Vatry. Le site garde 15 mois d'activité, et les vols Ryanair pourront continuer jusqu'en mars 2028. Selon le département, la taxe de 2 euros sur les petits colis, en place depuis mars 2026, a fait fuir le fret vers Liège.",
+   "why": "C'est un exemple concret des effets d'une taxe sur un territoire. Les deux zones d'activités voisines, près de 1 400 emplois, ne sont pas touchées.",
+   "sources": [
+    {
+     "name": "DH / AFP",
+     "url": "https://www.dhnet.be/dernieres-depeches/2026/12/04/laeroport-de-vatry-va-cesser-ses-activites-plombe-par-la-taxe-sur-les-petits-colis-DA4SBDETUVD7TC2ML2Z6BZSOHQ/"
+    },
+    {
+     "name": "Presse Évasion",
+     "url": "https://www.presse-evasion.fr/article/revue-presse-05-12-2026"
+    }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "Ukraine : au moins huit morts dans des frappes russes",
+   "summary": "Dans la nuit de vendredi à samedi, la Russie a lancé 123 drones et 25 missiles sur l'Ukraine, selon Volodymyr Zelensky. Les missiles balistiques n'ont pas pu être interceptés. Au total, au moins huit personnes ont été tuées, dont quatre à Zaporijjia. Zelensky réclame davantage de systèmes Patriot.",
+   "why": "Ces frappes surviennent alors que la France, le Royaume-Uni, l'UE et l'Otan pressent Moscou de négocier, sans issue diplomatique en vue.",
+   "sources": [
+    {
+     "name": "DH / AFP",
+     "url": "https://www.dhnet.be/dernieres-depeches/2026/12/05/ukraine-au-moins-huit-morts-dans-des-frappes-russes-OTJUUDUSLFD75F452SZUUKYYWU/"
+    }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "Russie : Paris va réduire de moitié les visas touristiques",
+   "summary": "En visite à Narva, à la frontière russo-estonienne, Jean-Noël Barrot a annoncé que la France délivrera deux fois moins de visas touristiques aux Russes en 2027 qu'en 2025. Les diplomates russes en poste dans l'espace Schengen devront aussi obtenir une autorisation française pour circuler. « La sécurité de l'Estonie, c'est la sécurité de la France », a-t-il déclaré.",
+   "why": "Paris durcit le ton face à Moscou sur le flanc est de l'Europe, après une tentative d'incendie d'une usine de drones attribuée à la Russie par l'Estonie.",
+   "sources": [
+    {
+     "name": "La Gazette France",
+     "url": "https://www.lagazettefrance.fr/article/en-estonie-le-chef-de-la-diplomatie-francaise-durcit-le-ton-face-a-moscou"
+    }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "Pakistan : attaque meurtrière contre une mine de Barrick",
+   "summary": "Des séparatistes ont attaqué le site minier de Reko Diq, exploité par le canadien Barrick au Baloutchistan. Huit civils ont été tués, dont un Australien et deux Sud-Africains, ainsi qu'un soldat, selon les autorités. Sept assaillants ont été tués et plus de 1 000 employés évacués.",
+   "why": "Reko Diq est l'un des plus grands gisements de cuivre et d'or inexploités au monde. L'attaque fragilise les efforts du Pakistan pour attirer des investisseurs étrangers.",
+   "sources": [
+    {
+     "name": "DH / AFP",
+     "url": "https://www.dhnet.be/dernieres-depeches/2026/12/05/trois-ressortissants-etrangers-parmi-huit-civils-tues-dans-une-attaque-au-pakistan-D77ZLBX6NZFANPU7N7PEYCUTVQ/"
+    },
+    {
+     "name": "The Star / Reuters",
+     "url": "https://www.thestar.com.my/news/world/2026/12/05/militants-attack-barrick039s-reko-diq-project-in-pakistan-take-hostages"
+    }
+   ]
+  },
+  {
+   "cat": "entreprises",
+   "title": "Nvidia rate une échéance de la SEC",
+   "summary": "Nvidia n'a pas déposé à temps son rapport trimestriel auprès du gendarme boursier américain. Le groupe signale des « faiblesses importantes » dans son contrôle interne. En cause : des relations personnelles non déclarées de dirigeants, dont le PDG Jensen Huang, sur lesquelles un cabinet d'avocats enquête pour le conseil d'administration.",
+   "why": "Pour un contrôleur de gestion, c'est un cas d'école : le contrôle interne dépend aussi de l'exemple donné au sommet de l'entreprise.",
+   "sources": [
+    {
+     "name": "AJC / AP",
+     "url": "https://www.ajc.com/news/2026/12/nvidia-misses-an-sec-deadline-for-a-quarterly-report-as-it-investigates-jensen-huangs-affairs/"
+    },
+    {
+     "name": "Stock Analysis",
+     "url": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses"
+    }
+   ]
+  },
+  {
+   "cat": "btp",
+   "title": "Aide GNR : le guichet de novembre est ouvert",
+   "summary": "Les entreprises du BTP de 50 salariés au plus peuvent demander jusqu'au 31 décembre l'aide sur le gazole non routier acheté en novembre. L'aide est de 20 centimes par litre, plafonnée à 4 000 euros par mois. La demande se fait sur impots.gouv.fr, avec les factures de GNR. Pour décembre, le dépôt ira du 4 au 31 janvier 2027.",
+   "why": "Le GNR pèse lourd dans les coûts de chantier. Attention : l'aide est à rembourser si l'EBE de l'exercice reste au niveau de l'an passé.",
+   "sources": [
+    {
+     "name": "Rydge",
+     "url": "https://www.rydge.fr/articles-analyses/aide-gnr-btp-prolongation-novembre-decembre-2026"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "title": "IA : la patronne du MI6 appelle à agir vite",
+   "summary": "Au Forum de Doha, Blaise Metreweli, cheffe du renseignement extérieur britannique, a jugé « bien réels » les dangers de l'IA détournée par des États ou des acteurs malveillants. Elle demande que des évaluateurs indépendants testent les modèles avant leur lancement. Le Royaume-Uni fera de l'IA une priorité de sa présidence du G20 l'an prochain.",
+   "why": "Les services de renseignement entrent dans le débat sur l'encadrement mondial de l'IA, au-delà des seuls régulateurs.",
+   "sources": [
+    {
+     "name": "DH / AFP",
+     "url": "https://dhnet.be/dernieres-depeches/2026/12/05/la-cheffe-du-mi6-appelle-a-laction-face-au-danger-reel-de-lia-FC7DFBL72BGAFP22W73ZF644YE"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "title": "Coquille d'œuf : le secret d'un matériau solide mais cassable",
+   "summary": "Une étude publiée dans Nature explique comment la coquille résiste au poids du parent tout en laissant sortir le poussin. La membrane interne absorbe les chocs et de petits cônes calcaires guident les fissures. Les chercheurs de Princeton et de l'université de Pennsylvanie ont comparé plus de 60 espèces d'oiseaux.",
+   "why": "Ce modèle pourrait inspirer des matériaux qui résistent de l'extérieur mais cèdent de l'intérieur, comme certains vitrages ou capsules de médicaments.",
+   "sources": [
+    {
+     "name": "Princeton University",
+     "url": "https://www.princeton.edu/news/2026/12/02/princeton-research-reveals-marvels-strong-breakable-birds-egg"
+    },
+    {
+     "name": "Nature",
+     "url": "https://www.nature.com/nature/volumes/660/issues/8143"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "title": "Cancer du rein : une IA repère tous les cas d'un dépistage",
+   "summary": "Un outil d'IA de l'université de Cambridge, RADAR, a détecté les 13 cancers du rein confirmés parmi près de 4 000 participants d'un essai de dépistage au Royaume-Uni. Il analyse des scanners sans produit de contraste. Le résultat, publié dans Nature Health, reste préliminaire : l'échantillon de cancers est petit et l'outil rate des lésions de moins de 18 mm.",
+   "why": "Selon des simulations, l'IA pourrait réduire d'environ 44 % le coût du dépistage. Une validation plus large est nécessaire.",
+   "sources": [
+    {
+     "name": "News-Medical",
+     "url": "https://news-medical.net/news/20261202/AI-tool-detects-all-confirmed-kidney-cancers-in-real-world-UK-cancer-screening-trial.aspx"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Combien d'emplois l'économie américaine a-t-elle perdus en novembre 2026 ?",
+   "options": [
+    "16 000",
+    "86 000",
+    "6 000",
+    "60 000"
+   ],
+   "answer": 2,
+   "explain": "Les États-Unis ont perdu 6 000 emplois en novembre, alors que les économistes attendaient environ 86 000 créations."
+  },
+  {
+   "q": "Qu'a annoncé Marine Le Pen samedi soir sur LCI ?",
+   "options": [
+    "Elle ne se représentera plus si elle perd",
+    "Elle soutiendra Lisnard au second tour",
+    "Elle fera campagne avec Giorgia Meloni",
+    "Elle retirera sa candidature en janvier"
+   ],
+   "answer": 0,
+   "explain": "Elle a répondu « oui » à la question de savoir si cette campagne serait sa dernière en cas de défaite au printemps."
+  },
+  {
+   "q": "Selon l'étude publiée dans Nature, quelle partie de la coquille d'œuf joue un rôle clé ?",
+   "options": [
+    "La cuticule externe",
+    "La chambre à air",
+    "Le blanc de l'œuf",
+    "La membrane interne"
+   ],
+   "answer": 3,
+   "explain": "La membrane interne absorbe l'énergie des chocs, mais se déchire facilement quand le poussin éclot."
+  }
+ ]
+}
