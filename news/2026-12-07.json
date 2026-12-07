@@ -1,0 +1,276 @@
+{
+ "date": "2026-12-07",
+ "generatedAt": "2026-12-07T06:45:00+01:00",
+ "lede": "Sébastien Lecornu présente cet après-midi ses mesures pour les lycéens et les étudiants, pendant que le gouvernement garde le 49.3 en réserve pour le budget 2027. Dans le Golfe, les attaques contre des pétroliers et une tour de Riyad font remonter le Brent au-dessus de 92 dollars.",
+ "figures": [
+  {
+   "label": "Inflation en France (novembre 2026, estimation provisoire)",
+   "value": "+2,9 % sur un an",
+   "note": "Après +3,4 % en octobre. Les prix ont baissé de 0,7 % sur le mois, grâce à l'énergie",
+   "source": "Insee, via Euronews"
+  },
+  {
+   "label": "Inflation en zone euro (novembre 2026)",
+   "value": "3,7 %",
+   "note": "Le principal sujet de l'audition du futur président de la BCE ce lundi",
+   "source": "Eurostat, via Enfoque Digital"
+  },
+  {
+   "label": "Brent (7 déc. 2026)",
+   "value": "92,62 $",
+   "note": "Environ +1 % après trois séances de baisse. Le WTI est à 84 $",
+   "source": "Wisevoter"
+  },
+  {
+   "label": "Prévision de Brent de Goldman Sachs pour décembre 2026",
+   "value": "105 $",
+   "note": "Contre 90 $ avant. La banque évoque 140 $ en 2027 si la production du Golfe reste faible",
+   "source": "Wisevoter"
+  },
+  {
+   "label": "CAC 40 (clôture du 4 déc. 2026)",
+   "value": "8 347,40 pts",
+   "note": "-0,22 % sur la séance, +2,9 % sur la semaine",
+   "source": "ABC Bourse"
+  },
+  {
+   "label": "Chômage en France (3e trimestre 2026)",
+   "value": "8,2 %",
+   "note": "+0,4 point sur un an, au sens du BIT",
+   "source": "Insee"
+  }
+ ],
+ "items": [
+  {
+   "cat": "politique",
+   "title": "Lycéens et étudiants : Lecornu dévoile ses mesures cet après-midi",
+   "summary": "Le Premier ministre tient une conférence de presse ce lundi 7 décembre pour faire des « annonces importantes » aux lycéens et aux étudiants. Matignon indique seulement que ces mesures seront intégrées au budget 2027. Le mouvement dure depuis fin septembre et les organisations jugent insuffisantes les promesses du 26 octobre (fin de Parcoursup en 2028, 500 postes d'enseignants, bourses indexées sur l'inflation).",
+   "why": "C'est la réponse du gouvernement à la plus longue mobilisation de jeunes depuis des années. De nouveaux appels à manifester visent déjà le samedi 19 décembre.",
+   "sources": [
+    {
+     "name": "Le Tribunal du Net",
+     "url": "https://www.letribunaldunet.fr/actualites/lecornu-annonces-lyceens-etudiants-lundi-7-decembre.html"
+    },
+    {
+     "name": "Boursorama (agenda Reuters)",
+     "url": "https://www.boursorama.com/bourse/actualites/agenda-france-international-semaine-du-7-decembre-348331ec863ffb454f807e6cea6d6e96"
+    }
+   ]
+  },
+  {
+   "cat": "politique",
+   "title": "Budget 2027 : « tous les outils sont sur la table », dont le 49.3",
+   "summary": "Invité de CNews et Europe 1 dimanche, le porte-parole du gouvernement Mathieu Lefèvre a confirmé que le 49.3 reste possible pour le budget de l'État comme pour celui de la Sécurité sociale. Il écarte la loi spéciale, qui laisserait des choix en suspens pendant la présidentielle, et les ordonnances. Le budget de la Sécu revient à l'Assemblée en nouvelle lecture mardi 8 décembre, et le Sénat vote le budget de l'État le 9.",
+   "why": "Un 49.3 exposerait le gouvernement à une motion de censure. La date limite du 17 décembre approche pour le budget de l'État.",
+   "sources": [
+    {
+     "name": "PolitiqueMatin",
+     "url": "https://www.politiquematin.fr/mathieu-lefevre-cnews-europe-1-49-3-budget-2027-6-decembre-2026"
+    },
+    {
+     "name": "Public Sénat",
+     "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-calendrier-49-3-ordonnancesquelles-sont-les-echeances-a-venir-et-les-scenarios-possibles"
+    }
+   ]
+  },
+  {
+   "cat": "politique",
+   "title": "Droite et centre : Édouard Philippe ira au débat du 12 janvier",
+   "summary": "Sur France 2 et France Inter dimanche, le candidat d'Horizons a dit qu'il participera au débat du 12 janvier avec Gabriel Attal, Bruno Retailleau et David Lisnard, réclamé par 187 parlementaires. Il renvoie à février les conclusions qu'il pourrait tirer de sa campagne. François Bayrou plaide de son côté pour un rassemblement « des socialistes aux gaullistes ».",
+   "why": "Le bloc central et la droite cherchent encore comment départager leurs candidats avant 2027.",
+   "sources": [
+    {
+     "name": "PolitiqueMatin",
+     "url": "https://www.politiquematin.fr/invites-politiques-6-decembre-2026"
+    }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "BCE : Hernández de Cos passe son grand oral aujourd'hui",
+   "summary": "L'Espagnol Pablo Hernández de Cos, proposé par les dirigeants européens pour succéder à Christine Lagarde, est entendu cet après-midi par la commission Économie du Parlement européen. Laurence Boone et Markus Brunnermeier, candidats au directoire, passent aussi leur audition. Dans ses réponses écrites, Hernández de Cos cite comme défi numéro un d'empêcher que la flambée de l'énergie liée à la guerre en Iran installe l'inflation au-dessus de la cible.",
+   "why": "Le futur patron de la BCE fixera les taux qui pèsent sur le crédit des ménages, des entreprises et de l'État. Sa prise de fonctions est prévue début février 2027.",
+   "sources": [
+    {
+     "name": "Enfoque Digital",
+     "url": "https://enfoquedigital.cl/hernandez-de-cos-se-enfrenta-a-su-primer-gran-examen-en-el-parlamento-europeo/"
+    },
+    {
+     "name": "Brussels Times",
+     "url": "https://www.brusselstimes.com/2426629/eu-council-seeks-hernandez-de-cos-as-ecb-president-in-pivotal-leadership-shift"
+    },
+    {
+     "name": "Piq Markets",
+     "url": "https://piqmarkets.com/story/ecb-nominees-flag-energy-driven-inflation-as-top-challenge"
+    }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "Pétrole : le Brent repasse au-dessus de 92 dollars",
+   "summary": "Le baril de Brent remonte d'environ 1 %, à 92,62 dollars, après trois séances de baisse. Goldman Sachs a relevé sa prévision pour décembre à 105 dollars, contre 90 auparavant, et évoque 140 dollars en 2027 si la production du Golfe reste faible. Les attaques de pétroliers au large des Émirats pèsent sur le marché.",
+   "why": "Le prix du pétrole se répercute sur les carburants, le bitume et le transport, donc sur les coûts des chantiers et l'inflation.",
+   "sources": [
+    {
+     "name": "Wisevoter",
+     "url": "https://wisevoter.com/world/2026/12/07/brent-crude-rises-above-92-barrel"
+    }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "Golfe : nouvelles attaques de pétroliers au large de Fujaïrah",
+   "summary": "Le service britannique UKMTO a signalé plusieurs attaques contre des navires au mouillage au large des Émirats depuis vendredi. Les Gardiens de la révolution iraniens disent que cinq pétroliers ont pris feu pour avoir emprunté des « routes non autorisées » et transféré du brut. Dimanche, un autre navire, l'Alexandra, sanctionné par Washington, a été visé.",
+   "why": "Fujaïrah sert de route de contournement au détroit d'Ormuz. Si elle devient dangereuse, l'offre de pétrole du Golfe se réduit encore.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says"
+    },
+    {
+     "name": "Critical Threats (ISW)",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-6-2026"
+    }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "Riyad : la tour Faisaliah touchée par un drone houthi",
+   "summary": "Un drone a frappé dimanche soir la tour Faisaliah, plus ancien gratte-ciel de Riyad. Selon la protection civile saoudienne, les dégâts sont limités et il n'y a pas de blessés. Les Houthis ont revendiqué l'attaque, la cinquième contre une tour de bureaux de la capitale depuis novembre.",
+   "why": "Le conflit au Yémen, relancé cet été, touche désormais le cœur économique de l'Arabie saoudite, en pleine guerre régionale autour de l'Iran.",
+   "sources": [
+    {
+     "name": "Al-Monitor (Reuters)",
+     "url": "https://www.al-monitor.com/originals/2026/12/riyadhs-iconic-faisaliah-tower-struck-drone-houthi-attack"
+    }
+   ]
+  },
+  {
+   "cat": "entreprises",
+   "title": "SFR : la signature de la vente bute sur le volet social",
+   "summary": "Bouygues Telecom, Free et Orange devaient signer au plus tard dimanche les documents définitifs du rachat de SFR à Altice, selon l'AFP. Vendredi, la réunion avec les syndicats n'avait pas permis d'avancée, d'après l'UNSA. Les points durs sont le reclassement des salariés et le niveau des indemnités. L'issue de dimanche n'était pas confirmée au moment de ce point.",
+   "why": "C'est la plus grosse opération des télécoms français depuis des années. Après la signature, il faudra encore l'accord des régulateurs, attendu au second semestre 2027.",
+   "sources": [
+    {
+     "name": "Presse-citron",
+     "url": "https://www.presse-citron.net/rachat-de-sfr-voici-ce-qui-bloque-encore-avant-la-signature-avec-bouygues-telecom-free-et-orange/"
+    }
+   ]
+  },
+  {
+   "cat": "entreprises",
+   "title": "Kioxia va racheter jusqu'à 25 % de ses actions",
+   "summary": "Le fabricant japonais de mémoires Kioxia prévoit de racheter jusqu'à 2 200 milliards de yens de ses propres titres, soit environ 13,7 milliards de dollars, entre le 21 décembre et le 31 mars. Il prépare aussi une cotation aux États-Unis. L'action a perdu 74 % depuis son record de juin.",
+   "why": "Le rachat d'actions est un outil classique pour soutenir un cours. Il montre la chute des valeurs liées à l'IA depuis l'été.",
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "url": "https://fr.finance.yahoo.com/actualites/kioxia-annonce-rachat-d-actions-074856321.html"
+    }
+   ]
+  },
+  {
+   "cat": "btp",
+   "title": "Ligne 18 : NGE livre la nouvelle passerelle de Versailles-Chantiers",
+   "summary": "NGE, mandataire avec Colas GC, a terminé fin novembre le remplacement de la passerelle piétonne de la gare de Versailles-Chantiers. L'ouvrage couvert fait 25 m de long et 9 m de large. Il a été posé en 50 heures lors d'un week-end de travaux, avec une grue de 450 tonnes. Le chantier a coûté 3,8 millions d'euros, financé par la Société des Grands Projets.",
+   "why": "La gare accueillera la ligne 18 du Grand Paris Express vers 2030. Le chantier montre le travail en site ferroviaire exploité, par week-ends et de nuit.",
+   "sources": [
+    {
+     "name": "Construction BTP",
+     "url": "https://www.constructionbtp.com/infrastructures/article/2026/12/03/156923/ligne-18-grand-paris-express-nge-livre-une-nouvelle-passerelle-pietonne"
+    }
+   ]
+  },
+  {
+   "cat": "btp",
+   "title": "Routes : le retard d'entretien coûte de plus en plus cher",
+   "summary": "Lors d'une rencontre régionale à Limonest, les acteurs de la route ont rappelé qu'un euro d'entretien reporté en coûte 4 à 10 plus tard. Le rattrapage nécessaire est estimé à 5 milliards d'euros sur sept ans pour les routes nationales et 20 milliards sur huit ans pour les départementales. La profession parle de la « crise la plus forte depuis 30 ans » en Auvergne-Rhône-Alpes.",
+   "why": "Les collectivités sont les premiers clients des travaux publics. Leurs arbitrages budgétaires pèsent directement sur les carnets de commandes.",
+   "sources": [
+    {
+     "name": "Construction BTP",
+     "url": "https://www.constructionbtp.com/infrastructures/article/2026/12/03/156930/patrimoine-routier-cout-inaction-accelere-urgence-investir"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "title": "YouTube ne paiera plus les titres 100 % IA sur les abonnements",
+   "summary": "YouTube a annoncé vendredi qu'il cessera de verser les revenus d'abonnement aux morceaux entièrement générés par IA. Les œuvres seulement assistées par IA restent éligibles. La plateforme ajoute un outil de détection des voix clonées et réduira la mise en avant des titres IA de faible qualité. Aucune date d'entrée en vigueur n'est fixée.",
+   "why": "Les plateformes commencent à trier entre création humaine et contenu généré en masse, avec un effet direct sur le partage des revenus.",
+   "sources": [
+    {
+     "name": "Axios",
+     "url": "https://www.axios.com/2026/12/04/youtube-ai-music-artist-protections"
+    },
+    {
+     "name": "Runtime Wire",
+     "url": "https://runtimewire.com/article/youtube-stops-subscription-royalties-for-fully-ai-made-songs-keeps-ad-money"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "title": "Solaire : un matériau qui retient mieux l'énergie captée",
+   "summary": "Des chercheurs d'Oxford et de Wuhan montrent dans Nature que le sulfure de bismuth absorbe fortement la lumière tout en freinant la perte des charges électriques. Ils estiment cette perte réduite d'environ 75 % par rapport à des semi-conducteurs comparables. Il s'agit d'un mécanisme mesuré sur des couches minces, pas encore d'une cellule solaire.",
+   "why": "Limiter la perte des charges est une clé pour améliorer le rendement des panneaux.",
+   "sources": [
+    {
+     "name": "ScienceDaily (Université d'Oxford)",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261202080901.htm"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "title": "Covid : le variant « Perijove » sous surveillance de l'OMS",
+   "summary": "Le variant PJ.2.1, issu d'Omicron et surnommé « Perijove », a été repéré dans au moins 18 pays. L'OMS l'a placé sous surveillance le 19 novembre et juge le risque global faible, sans signe de formes plus graves. Les données restent limitées. Des tests en laboratoire suggèrent que les vaccins à jour protègent encore en partie, ce qui n'est pas encore prouvé en vie réelle.",
+   "why": "Il progresse vite aux États-Unis et au Canada à l'entrée de l'hiver, la saison des virus respiratoires.",
+   "sources": [
+    {
+     "name": "Outlook India",
+     "url": "https://www.outlookindia.com/international/new-covid-variant-perijove-pj21-spreads-to-18-countries-who-says-risk-is-low"
+    },
+    {
+     "name": "Axios",
+     "url": "https://axios.com/2026/12/02/covid-variant-symptoms-perijove-pj21"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Qui est proposé pour succéder à Christine Lagarde à la tête de la BCE ?",
+   "options": [
+    "Markus Brunnermeier",
+    "Laurence Boone",
+    "Pablo Hernández de Cos",
+    "Emmanuel Moulin"
+   ],
+   "answer": 2,
+   "explain": "L'Espagnol Pablo Hernández de Cos, ancien gouverneur de la Banque d'Espagne, est auditionné ce lundi par les eurodéputés. Sa prise de fonctions est prévue début février 2027."
+  },
+  {
+   "q": "Quelle gare NGE a-t-il équipée d'une nouvelle passerelle pour la ligne 18 ?",
+   "options": [
+    "Versailles-Chantiers",
+    "Massy-Palaiseau",
+    "Saint-Quentin-Est",
+    "Orly-Aéroport"
+   ],
+   "answer": 0,
+   "explain": "La passerelle de 25 m a été posée en 50 heures à Versailles-Chantiers, gare qui accueillera la ligne 18 vers 2030."
+  },
+  {
+   "q": "À combien Goldman Sachs a-t-il relevé sa prévision de Brent pour décembre ?",
+   "options": [
+    "95 dollars",
+    "120 dollars",
+    "140 dollars",
+    "105 dollars"
+   ],
+   "answer": 3,
+   "explain": "La banque est passée de 90 à 105 dollars. Elle évoque 140 dollars en 2027 si la production du Golfe reste faible."
+  }
+ ]
+}
