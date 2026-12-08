@@ -1,0 +1,208 @@
+{
+ "date": "2026-12-08",
+ "generatedAt": "2026-12-08T06:40:00+01:00",
+ "lede": "Le budget de la Sécurité sociale revient ce mardi à l'Assemblée, et le gouvernement devrait y engager le 49.3, au lendemain de ses annonces pour les lycéens et les étudiants. Côté marchés, le Brent est repassé sous 90 dollars malgré de nouveaux pétroliers touchés près d'Ormuz.",
+ "figures": [
+  {
+   "label": "CAC 40 (clôture du 7 déc. 2026)",
+   "value": "8 346,75 pts",
+   "note": "-0,01 % sur la séance. STMicroelectronics a perdu 4,90 % dans le sillage de Nvidia",
+   "source": "Boursorama"
+  },
+  {
+   "label": "Brent (clôture du 7 déc. 2026)",
+   "value": "89,89 $",
+   "note": "-1,90 % sur la séance et -6 % depuis fin novembre. Le WTI finit à 81,59 $",
+   "source": "Prixdubaril.com"
+  },
+  {
+   "label": "Taux de dépôt de la BCE (depuis le 16 sept. 2026)",
+   "value": "2,5 %",
+   "note": "Une nouvelle hausse est attendue à la réunion du 17 décembre",
+   "source": "L'Investisseur long terme, Boursorama (Reuters)"
+  },
+  {
+   "label": "Inflation en France (novembre 2026, estimation provisoire)",
+   "value": "+2,9 % sur un an",
+   "note": "Après +3,4 % en octobre",
+   "source": "Insee, via Euronews"
+  },
+  {
+   "label": "Inflation en zone euro (novembre 2026)",
+   "value": "3,7 %",
+   "note": "Le principal défi du futur président de la BCE",
+   "source": "Eurostat"
+  },
+  {
+   "label": "Croissance de la zone euro (3e trimestre 2026)",
+   "value": "+0,4 %",
+   "note": "Chiffre confirmé, sur un trimestre",
+   "source": "Eurostat, via Moneyvox"
+  },
+  {
+   "label": "Chômage en France (3e trimestre 2026)",
+   "value": "8,2 %",
+   "note": "+0,4 point sur un an, au sens du BIT",
+   "source": "Insee"
+  }
+ ],
+ "items": [
+  {
+   "cat": "politique",
+   "title": "Jeunesse : 100 000 boursiers et 60 000 places en plus",
+   "summary": "Sébastien Lecornu a présenté lundi ses mesures après environ cinq semaines de mobilisation lycéenne. Le nombre de boursiers augmente de 15 %, soit environ 100 000 étudiants de plus, et les bourses seront indexées sur l'inflation dès 2027. Le gouvernement promet 60 000 places de plus dans le supérieur, des classes de seconde limitées à 28 élèves et 2 milliards d'euros de plus pour l'éducation et le supérieur. La FAGE appelle à arrêter la mobilisation, l'UNEF et l'Union étudiante veulent continuer.",
+   "why": "Ces mesures doivent passer par le budget 2027, encore loin d'être adopté. Leur sort dépend donc de la bataille budgétaire des prochains jours.",
+   "sources": [
+    {"name": "L'Express via Orange Actu", "url": "https://actu.orange.fr/france/colere-lyceenne-ce-qu-il-faut-retenir-des-dernieres-annonces-de-sebastien-lecornu-l-express-via-6medias-CNT000002uf0tQ.html"},
+    {"name": "AFP via Yahoo Actualités", "url": "https://fr.news.yahoo.com/%C3%A9tudiants-fage-souhaite-fin-mobilisation-172220923.html"}
+   ]
+  },
+  {
+   "cat": "politique",
+   "title": "Budget de la Sécu : un 49.3 attendu ce mardi",
+   "summary": "Le budget de la Sécurité sociale revient ce mardi à l'Assemblée en nouvelle lecture. Le gouvernement devrait engager le 49.3 sur sa première partie. LFI a annoncé une motion de censure, qui pourrait être débattue vendredi. Le PS défendra une motion de rejet, et le RN dit qu'il ne votera pas le budget. Le budget de l'État sera voté mercredi au Sénat, et le délai constitutionnel expire le 17 décembre.",
+   "why": "Si une censure est votée, le gouvernement tombe et le budget n'est pas adopté. Sans accord, Lecornu évoque aussi les ordonnances ou une loi spéciale.",
+   "sources": [
+    {"name": "LCP", "url": "https://lcp.fr/actualites/budget-2027-le-premier-493-d-une-longue-serie-declenche-ce-mardi-446472"},
+    {"name": "InfOccitanie", "url": "https://infoccitanie.fr/france-le-budget-sous-la-menace-du-49-3-ou-des-ordonnances-des-ce-mardi/"},
+    {"name": "NosParlementaires", "url": "https://nosparlementaires.fr/actualites/budget-2027-calendrier-assemblee-cinq-semaines"}
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "BCE : Hernández de Cos veut un resserrement « modéré »",
+   "summary": "Le futur président de la BCE a passé lundi son audition devant les eurodéputés. Pablo Hernández de Cos s'est dit favorable à un rythme modéré de hausse des taux. Il juge l'effet de la guerre au Moyen-Orient sur l'inflation limité jusqu'ici, et la situation très différente de 2022. Il doit succéder à Christine Lagarde en février 2027.",
+   "why": "La BCE devrait relever ses taux le 17 décembre. Des taux plus hauts renchérissent le crédit des entreprises et des ménages, donc les projets immobiliers et les chantiers.",
+   "sources": [
+    {"name": "Boursorama (Reuters)", "url": "https://www.boursorama.com/actualite-economique/actualites/banque-centrale-europeenne-le-candidat-hernandez-de-cos-prone-un-resserrement-modere-face-a-l-inflation-3de747107fae33a56fa4fa91c2e6a83b"},
+    {"name": "Euronews", "url": "https://fr.euronews.com/2026/12/07/ecb-le-candidat-de-cos-alerte-a-bruxelles-sur-un-terrain-des-banques-centrales-en-mutation"}
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "Pétrole : le Brent retombe sous 90 dollars",
+   "summary": "Le Brent a clôturé lundi à 89,89 dollars, en baisse de 1,90 %. Il avait pourtant monté le matin après de nouvelles attaques près d'Ormuz. Les craintes d'un surplus de production ont pris le dessus. Depuis fin novembre, le baril a perdu environ 6 %.",
+   "why": "Le prix du pétrole pèse sur le carburant, le bitume et les engins de chantier. Une baisse soulage les coûts du BTP et l'inflation.",
+   "sources": [
+    {"name": "Prixdubaril.com", "url": "https://prixdubaril.com/news-petrole/75285-le-petrole-en-petite-baisse-peu-chahute-par-les-attaques-au-moyen-orient.html"},
+    {"name": "AFP via Connaissance des Énergies", "url": "https://www.connaissancedesenergies.org/afp/le-petrole-monte-legerement-apres-des-nouvelles-attaques-au-moyen-orient-261207"}
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "Bourse : le CAC 40 à plat avant la Fed",
+   "summary": "Le CAC 40 a fini lundi à 8 346,75 points, quasiment stable. Les marchés attendent la décision de la Fed mercredi à 20 h. Une hausse d'un quart de point est attendue, ce qui porterait ses taux entre 4 % et 4,25 %. Société Générale a mené les hausses (+2,87 %), Hermès a reculé de 2,50 %.",
+   "why": "Une Fed qui monte ses taux renforce le dollar et pèse sur les marchés mondiaux, y compris en Europe.",
+   "sources": [
+    {"name": "Boursorama", "url": "https://www.boursorama.com/bourse/actualites/le-cac-40-finit-a-plat-la-fed-et-nvidia-donnent-le-la-eae1a4dbc7bcc04b48725e3f553556a1"}
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "Ormuz : de nouveaux pétroliers touchés par des mines",
+   "summary": "Les Gardiens de la Révolution et l'armée iraniennes affirment que des pétroliers ont heurté des mines et pris feu dans le détroit d'Ormuz. Ces annonces ne sont pas vérifiées de façon indépendante. Washington organise un blocus des ports iraniens et escorte des pétroliers. En mer Rouge, la coalition menée par Riyad dit qu'une centrale de l'île de Farasan a été attaquée dimanche, sans blessés.",
+   "why": "Ormuz est un passage clé pour le pétrole mondial. Chaque incident peut faire remonter les prix de l'énergie.",
+   "sources": [
+    {"name": "AFP via Connaissance des Énergies", "url": "https://www.connaissancedesenergies.org/afp/le-petrole-monte-legerement-apres-des-nouvelles-attaques-au-moyen-orient-261207"},
+    {"name": "Prixdubaril.com", "url": "https://prixdubaril.com/news-petrole/75282-petrole-le-baril-en-hausse-nouvelles-attaques-autour-d-ormuz.html"}
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "Ukraine : pas de nouvelles négociations avant 2027",
+   "summary": "Le Kremlin a déclaré lundi qu'aucun nouveau cycle de discussions entre la Russie, l'Ukraine et les États-Unis n'est prévu avant la fin de l'année. Son porte-parole Dmitri Peskov juge toutefois prématuré de dire que le processus est enlisé. Le dernier cycle, à Abou Dhabi les 10 et 11 novembre, avait abouti à un échange de prisonniers, mais pas à un cessez-le-feu.",
+   "why": "La guerre devrait donc entrer dans 2027 sans avancée diplomatique, avec ses effets sur l'énergie et les budgets de défense européens.",
+   "sources": [
+    {"name": "Xinhua", "url": "https://english.news.cn/20261207/4fd4bd56dbac430c913fd78f09d6984f/c.html"},
+    {"name": "IR-Press", "url": "https://ir-press.com/fr/2026/12/07/peskov-aucun-nouveau-cycle-de-negociations-entre-la-russie-lukraine-et-les-etats-unis-nest-prevu-avant-la-fin-de-2026/"}
+   ]
+  },
+  {
+   "cat": "entreprises",
+   "title": "Tesla et SpaceX renoncent à fusionner",
+   "summary": "Tesla et SpaceX ont mis fin lundi à plusieurs mois de discussions sur une fusion. Les deux groupes ne se sont pas mis d'accord sur la valorisation, et selon Reuters sur la gouvernance. Vendredi, Tesla valait 1 620 milliards de dollars et SpaceX 1 790 milliards. L'action Tesla a perdu environ 10 % lundi.",
+   "why": "Cette fusion aurait été l'une des plus grosses de l'histoire. Son échec montre la difficulté de marier deux sociétés cotées liées au même dirigeant.",
+   "sources": [
+    {"name": "Boursorama (Reuters)", "url": "https://www.boursorama.com/bourse/actualites/tesla-et-spacex-mettent-fin-aux-negociations-de-fusion-apres-une-impasse-sur-la-valorisation-9117ef7673a9e8c124f15d56610a0029"},
+    {"name": "Euronews", "url": "https://fr.euronews.com/2026/12/07/spacex-et-tesla-mettent-fin-aux-discussions-de-fusion-faute-daccord-sur-la-valorisation"}
+   ]
+  },
+  {
+   "cat": "entreprises",
+   "title": "Nvidia repousse son rapport trimestriel",
+   "summary": "Nvidia a reporté le dépôt de son rapport trimestriel auprès de la SEC, le gendarme boursier américain. Le groupe a signalé d'importantes faiblesses dans ses contrôles internes. Il a jusqu'à mercredi pour déposer ce rapport. L'action a chuté d'environ 7 % lundi en séance, après déjà -7,8 % vendredi.",
+   "why": "C'est un cas concret de contrôle interne qui fait trembler un géant. Les doutes sur Nvidia pèsent sur tout le secteur des puces, jusqu'à STMicroelectronics à Paris.",
+   "sources": [
+    {"name": "Boursorama", "url": "https://www.boursorama.com/bourse/actualites/le-cac-40-finit-a-plat-la-fed-et-nvidia-donnent-le-la-eae1a4dbc7bcc04b48725e3f553556a1"},
+    {"name": "Moneyvox", "url": "https://www.moneyvox.fr/bourse/actualites/111598/cac-40-a-equilibre-nvidia-le-journal-de-la-bourse-du-lundi-7-decembre-2026"}
+   ]
+  },
+  {
+   "cat": "btp",
+   "title": "Hong Kong : Bouygues livre un tunnel sous-marin de 3,4 km",
+   "summary": "Bouygues Travaux Publics a livré le tunnel sous-marin de Kowloon Bay, inauguré le 6 décembre. Long de 3,4 km, il a été creusé sur 3,1 km par deux tunneliers de 14 mètres de diamètre. Le contrat pesait 1,39 milliard d'euros pour Bouygues Construction. Plus de 95 % des structures ont été préfabriquées hors site.",
+   "why": "C'est une vitrine du savoir-faire français en grands ouvrages souterrains. Le trajet concerné passera d'environ 65 à 12 minutes aux heures de pointe.",
+   "sources": [
+    {"name": "Bouygues (communiqué)", "url": "https://www.bouygues.com/app/uploads/2026/12/2026.12.07.-CP-Livraison-Route-6-HK.pdf"},
+    {"name": "Moneyvox", "url": "https://www.moneyvox.fr/bourse/actualites/111598/cac-40-a-equilibre-nvidia-le-journal-de-la-bourse-du-lundi-7-decembre-2026"}
+   ]
+  },
+  {
+   "cat": "btp",
+   "title": "Loi logement : le gouvernement lâche le veto des maires",
+   "summary": "Après l'échec de la commission mixte paritaire le 2 décembre, le ministre du Logement Vincent Jeanbrun propose de retirer le droit de veto des maires sur l'attribution des logements sociaux. La gauche en faisait une ligne rouge. Le texte repasse en commission à l'Assemblée, puis en séance le 15 décembre. Le ministre prévient que sans budget, il n'y aura pas de loi logement.",
+   "why": "Le texte conditionne des aides clés pour la construction, comme le prêt à taux zéro et MaPrimeRénov'. Le secteur du bâtiment attend ces mesures pour relancer l'activité.",
+   "sources": [
+    {"name": "Batiweb", "url": "https://www.batiweb.com/actualites/legislation/projet-loi-relance-logement-compromis-gouvernement-49733"},
+    {"name": "Moneyvox", "url": "https://www.moneyvox.fr/immobilier/actualites/111584/logement-social-le-gouvernement-propose-de-retirer-du-projet-de-loi-le-droit-de-veto-des-maires"}
+   ]
+  },
+  {
+   "cat": "tech",
+   "title": "Sécurité de l'IA : l'institut français publie ses premiers travaux",
+   "summary": "L'Inesia, l'institut national pour l'évaluation et la sécurité de l'IA, a publié lundi six notes techniques. L'une, avec l'Anssi, porte sur les capacités d'attaque des modèles d'IA avancés. Viginum propose une méthode pour repérer les modèles au discours orienté. L'institut annonce une coopération avec Mistral AI et des accords d'accès avec OpenAI et Anthropic.",
+   "why": "La France veut peser dans l'évaluation des risques de l'IA. L'institut reste fragile : il n'a pas de structure juridique propre.",
+   "sources": [
+    {"name": "Boursorama (AFP)", "url": "https://boursorama.com/actualite-economique/actualites/la-france-avance-ses-pions-dans-la-securite-de-l-ia-3bf390e2908280a8f0c7f5aa5677e402"}
+   ]
+  },
+  {
+   "cat": "science",
+   "title": "Venins : un anticorps de cheval contre cobras et mambas",
+   "summary": "Des chercheurs ont isolé un anticorps chez un cheval immunisé à plusieurs reprises avec du venin de serpent. Cet anticorps neutralise deux types de toxines. Il a protégé des souris contre des toxines mortelles de certains cobras et mambas. Le résultat, signalé par Nature, est préliminaire : il n'a été testé que chez l'animal.",
+   "why": "Les morsures de serpent tuent des dizaines de milliers de personnes par an. Un traitement efficace contre plusieurs espèces serait un vrai progrès.",
+   "sources": [
+    {"name": "Positron Today", "url": "https://positron.today/posts/2026-12-07-versatile-antibody-targets-toxins-from-cobras-and-mambas/"}
+   ]
+  },
+  {
+   "cat": "science",
+   "title": "Gaia : une carte de près de deux milliards d'étoiles",
+   "summary": "L'Agence spatiale européenne a publié le 2 décembre la nouvelle carte du satellite Gaia. Elle décrit en 3D la position, le mouvement et les propriétés de près de deux milliards d'étoiles. L'inventaire recense 2,8 milliards d'objets, environ 8 200 planètes à confirmer et 26 trous noirs inactifs. Ces données couvrent la première moitié de la mission, la suite est attendue d'ici 2030.",
+   "why": "C'est la carte la plus complète de notre galaxie. Les astronomes vont l'exploiter pendant des années.",
+   "sources": [
+    {"name": "Noovo Info (AP)", "url": "https://www.noovo.info/nouvelles/science-et-nature/article/une-nouvelle-carte-de-la-voie-lactee-realisee-par-le-telescope-spatial-gaia/"}
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Quel texte revient ce mardi à l'Assemblée, avec un 49.3 attendu ?",
+   "options": ["Le budget de la Sécurité sociale", "Le projet de loi Relance logement", "Le budget de l'État pour 2027", "La réforme du lycée et du bac"],
+   "answer": 0,
+   "explain": "Le budget de la Sécurité sociale revient en nouvelle lecture. Le budget de l'État est encore au Sénat, avec un vote prévu mercredi."
+  },
+  {
+   "q": "Combien de boursiers en plus Sébastien Lecornu a-t-il annoncés ?",
+   "options": ["Environ 50 000 étudiants", "Environ 250 000 étudiants", "Environ 30 000 étudiants", "Environ 100 000 étudiants"],
+   "answer": 3,
+   "explain": "Le nombre de boursiers augmente de 15 %, soit environ 100 000 étudiants de plus, pour près de 750 000 au total."
+  },
+  {
+   "q": "Où Bouygues vient-il de livrer un tunnel sous-marin de 3,4 km ?",
+   "options": ["À Singapour", "À Hong Kong", "À Copenhague", "À Sydney"],
+   "answer": 1,
+   "explain": "Le tunnel de Kowloon Bay, à Hong Kong, a été inauguré le 6 décembre. Le contrat pesait 1,39 milliard d'euros pour Bouygues Construction."
+  }
+ ]
+}
