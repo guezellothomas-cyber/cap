@@ -1,0 +1,158 @@
+{
+ "date": "2026-12-09",
+ "generatedAt": "2026-12-09T06:45:00+01:00",
+ "lede": "Sébastien Lecornu a engagé mardi un premier 49.3 sur le budget de la Sécu, et les motions de censure de la gauche seront débattues vendredi. Ce soir à 20 h, la Fed devrait relever ses taux d'un quart de point, pendant que Macron lance un programme nucléaire qui pourrait atteindre 20 EPR2.",
+ "figures": [
+  { "label": "CAC 40 (clôture du 8 déc. 2026)", "value": "8 310,46 pts", "note": "-0,43 %, troisième baisse d'affilée avant la Fed", "source": "Boursorama" },
+  { "label": "Brent (8 déc. 2026, fin de séance européenne)", "value": "89,88 $", "note": "Sous 90 dollars malgré les incidents à Ormuz", "source": "Boursorama" },
+  { "label": "Déficit commercial de la France (octobre 2026)", "value": "7,7 Md€", "note": "Contre 7,1 Md€ en septembre (révisé)", "source": "Douanes, via ABC Bourse" },
+  { "label": "Production industrielle en Allemagne (octobre 2026)", "value": "-2,8 %", "note": "Recul plus fort que prévu", "source": "Boursorama" },
+  { "label": "Probabilité d'une hausse de 0,25 point par la Fed (8 déc. 2026)", "value": "95 %", "note": "Selon les anticipations des marchés, décision ce soir à 20 h", "source": "Moneyvox" },
+  { "label": "Action Stellantis (clôture du 8 déc. 2026 à Milan)", "value": "2,97 €", "note": "-5,6 % sur la séance, environ -68 % depuis janvier", "source": "Boursorama / Reuters" }
+ ],
+ "items": [
+  {
+   "cat": "politique",
+   "title": "Budget de la Sécu : Lecornu dégaine un premier 49.3",
+   "summary": "Mardi, Sébastien Lecornu a engagé la responsabilité du gouvernement sur l'article liminaire et la première partie du budget de la Sécurité sociale, en nouvelle lecture. Il estime qu'un compromis pour un vote est difficile à trouver. LFI et d'autres élus de gauche déposeront une motion de censure à chaque 49.3. Les deux premières seront débattues vendredi.",
+   "why": "Le gouvernement tombe si 289 députés sur 577 votent la censure. Le sort du budget 2027 se joue donc dans les prochains jours.",
+   "sources": [
+    { "name": "LCP", "url": "https://lcp.fr/actualites/budget-2027-sebastien-lecornu-declenche-un-premier-493-sur-le-budget-de-la-securite" }
+   ]
+  },
+  {
+   "cat": "politique",
+   "title": "Censure : le RN tend vers l'abstention, le PS reste ferme",
+   "summary": "Jordan Bardella a déclaré sur France 2 : « Nous ne ferons pas le choix du désordre ». Il laisse entendre que le RN ne votera pas la censure, à quelques mois de la présidentielle. Côté PS, des cadres reçus à Matignon jugent que « le compte n'y est pas ». Si le gouvernement survit, six autres 49.3 seront nécessaires pour finir avant Noël, avec une adoption définitive visée le 19 décembre.",
+   "why": "Sans les voix du RN, une censure a peu de chances de passer. La position de ce groupe décide de la survie du gouvernement.",
+   "sources": [
+    { "name": "LCP", "url": "https://lcp.fr/actualites/budget-2027-sebastien-lecornu-declenche-un-premier-493-sur-le-budget-de-la-securite" },
+    { "name": "LCP", "url": "https://lcp.fr/actualites/budget-2027-le-premier-493-d-une-longue-serie-declenche-ce-mardi-446472" }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "Fed : une hausse de taux attendue ce soir",
+   "summary": "La Réserve fédérale américaine annonce sa décision ce mercredi à 20 h, heure de Paris. Les marchés anticipent à 95 % une hausse de 0,25 point. Ce serait la deuxième hausse depuis le début de la guerre au Moyen-Orient en février. Kevin Warsh tiendra une conférence de presse à 20 h 30, et la Fed publiera ses nouvelles projections.",
+   "why": "Des taux plus hauts aux États-Unis pèsent sur les Bourses mondiales et sur le coût du crédit. Les marchés guettent aussi des signaux pour début 2027.",
+   "sources": [
+    { "name": "Boursorama", "url": "https://www.boursorama.com/bourse/actualites/le-cac-40-poursuit-sa-glissade-a-la-veille-de-la-fed-66d1ec0253d91695753354c50fc248ba" },
+    { "name": "Moneyvox", "url": "https://www.moneyvox.fr/bourse/actualites/111620/cac-40-a-8-310-points-fed-dot-plot-le-journal-de-la-bourse-du-mardi-8-decembre-2026" }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "Commerce extérieur : le déficit grimpe à 7,7 milliards",
+   "summary": "Le déficit commercial de la France a atteint 7,7 milliards d'euros en octobre. Il était de 7,1 milliards en septembre, après révision. Le même jour, l'Allemagne a annoncé une chute de 2,8 % de sa production industrielle en octobre, plus forte que prévu.",
+   "why": "Un déficit qui se creuse signifie que la France importe bien plus qu'elle n'exporte. La faiblesse de l'industrie allemande, premier client de la France, n'arrange rien.",
+   "sources": [
+    { "name": "ABC Bourse", "url": "https://www.abcbourse.com/marches/newsContent/707285" },
+    { "name": "Boursorama", "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-rouge-prudence-a-la-veille-de-la-fed-d249df8fa7989a523a6f611543f7858c" }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "Bourse : le CAC 40 recule pour la troisième séance",
+   "summary": "Le CAC 40 a perdu 0,43 % mardi, à 8 310,46 points. Les investisseurs restent prudents avant la Fed. Dassault Aviation a gagné 2,6 % après un relèvement de JP Morgan. En Allemagne, Thyssenkrupp a chuté de près de 11 % après avoir prévenu que sa trésorerie resterait négative cette année.",
+   "why": "La Bourse reflète le moral des investisseurs. Une série de baisses avant une décision de banque centrale montre que le marché craint des taux plus élevés.",
+   "sources": [
+    { "name": "Boursorama", "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-rouge-prudence-a-la-veille-de-la-fed-d249df8fa7989a523a6f611543f7858c" }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "Ukraine : trois morts dans une frappe russe à Vinnytsia",
+   "summary": "Une frappe russe a tué au moins trois personnes et en a blessé 13 mardi à Vinnytsia, dans le centre-ouest de l'Ukraine. Selon le Premier ministre ukrainien, 11 régions ont été visées dans la nuit, surtout des infrastructures énergétiques. À Poltava, un drone a touché un immeuble et fait 8 blessés. Le Royaume-Uni venait d'annoncer un nouveau lot de missiles Storm Shadow pour Kyiv.",
+   "why": "Les frappes sur l'énergie fragilisent l'Ukraine en plein hiver. Les livraisons d'armes occidentales restent au cœur du conflit.",
+   "sources": [
+    { "name": "Euronews", "url": "https://fr.euronews.com/2026/12/08/frappe-russe-au-moins-trois-morts-et-13-blesses-dans-le-centre-de-lukraine" }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "États-Unis : menace de shutdown, Trump hausse le ton",
+   "summary": "Le financement de l'État fédéral américain expire le 11 décembre. Sans accord, les services fédéraux seraient paralysés dès samedi. Trump menace, en cas de blocage, de retirer des troupes d'Europe, d'Asie et d'Afrique et de couper toute aide étrangère, dont celle à l'Ukraine. Les démocrates veulent utiliser ce texte pour peser sur la guerre en Iran.",
+   "why": "Un shutdown freine l'économie américaine. Les menaces sur les troupes et l'aide à Kyiv concernent directement la sécurité de l'Europe.",
+   "sources": [
+    { "name": "Euronews", "url": "https://fr.euronews.com/2026/12/08/donald-trump-menace-de-reduire-encore-laide-a-kyiv-en-cas-de-shutdown" }
+   ]
+  },
+  {
+   "cat": "entreprises",
+   "title": "Stellantis passe sous les 3 euros en Bourse",
+   "summary": "L'action Stellantis a clôturé à 2,97 euros mardi à Milan, en baisse de 5,6 %. C'est son plus bas niveau depuis la création du groupe en 2021, et le titre a perdu environ 68 % depuis janvier. Lundi, Moody's a passé sa perspective de « stable » à « négative ». Le groupe subit aussi une hausse des coûts des matières premières et des composants.",
+   "why": "Stellantis, qui réunit Peugeot, Citroën et Fiat, est un poids lourd de l'industrie française. Une note dégradée renchérirait son financement au pire moment.",
+   "sources": [
+    { "name": "Boursorama / Reuters", "url": "https://www.boursorama.com/bourse/actualites/l-action-stellantis-passe-sous-la-barre-des-3-son-plus-bas-niveau-depuis-la-creation-du-constructeur-automobile-en-2021-830c239e4dd097d4068b5462761ff61a" }
+   ]
+  },
+  {
+   "cat": "btp",
+   "title": "Nucléaire : jusqu'à 20 EPR2, Bruxelles donne un accord de principe",
+   "summary": "Après un Conseil de politique nucléaire mardi, Emmanuel Macron a officialisé huit EPR2 de plus : deux à Blayais, Chinon, Creys-Mépieu et Nogent-sur-Seine. EDF doit aussi étudier d'ici 2030 six réacteurs à Belleville, Tricastin et Golfech, soit 20 au total. Bruxelles a envoyé une lettre de confort sur le financement des six premiers, mais la décision formelle est attendue en 2027. EDF doit prendre sa décision finale d'investissement le 10 décembre.",
+   "why": "C'est le plus gros programme de génie civil des prochaines décennies. Un contrat d'environ 14 milliards d'euros est en négociation avec Vinci, Bouygues, Eiffage, NGE et Fayat.",
+   "sources": [
+    { "name": "Public Sénat", "url": "https://www.publicsenat.fr/actualites/politique/cest-le-choix-de-la-souverainete-emmanuel-macron-annonce-huit-epr2-supplementaires-bruxelles-donne-son-feu-vert-le-financement-des-six-premiers" },
+    { "name": "Connaissance des Énergies (AFP)", "url": "https://www.connaissancedesenergies.org/afp/macron-veut-doter-la-france-dun-nouveau-programme-nucleaire-dampleur-261208" },
+    { "name": "ABC Bourse", "url": "https://www.abcbourse.com/marches/bouygues-eiffage-et-vinci-proches-de-signer-un-contrat-de-14-milliards-d-euros_706251" }
+   ]
+  },
+  {
+   "cat": "tech",
+   "title": "Microsoft demande une loi pour pouvoir stopper une IA dangereuse",
+   "summary": "Brad Smith, président de Microsoft, a demandé mardi au Congrès américain une loi sur la sécurité de l'IA d'ici mi-2027. Elle donnerait à l'État le pouvoir de suspendre ou retarder la sortie d'un modèle jugé trop dangereux. Microsoft propose aussi des tests publics pour les modèles les plus avancés et des contrôles des clients du cloud. Selon CNBC, l'administration Trump s'oppose à des règles plus strictes.",
+   "why": "Il est rare qu'un géant de la tech réclame un pouvoir de blocage sur son propre secteur. Le débat sur l'encadrement de l'IA s'accélère aux États-Unis.",
+   "sources": [
+    { "name": "Stock Analysis", "url": "https://stockanalysis.com/news/microsoft-asks-congress-ai-safety-law/" }
+   ]
+  },
+  {
+   "cat": "tech",
+   "title": "Maths : OpenAI dit avoir réfuté une conjecture célèbre",
+   "summary": "OpenAI affirme qu'un de ses modèles d'IA a réfuté la conjecture de Poincaré lisse en dimension 4, un grand problème ouvert de géométrie. Les manuscrits publiés le 4 décembre sont des prépublications, non relues par des pairs. Une vérification informatique en Lean ne couvre qu'une partie du résultat. Des mathématiciens comme Ciprian Manolescu (Stanford) jugent les idées nouvelles, mais personne n'a encore tout vérifié.",
+   "why": "Si le résultat tient, ce serait l'une des premières grandes découvertes mathématiques obtenues avec l'IA. Il reste à le confirmer.",
+   "sources": [
+    { "name": "The Next Web", "url": "https://thenextweb.com/news/openai-smooth-4d-poincare-conjecture-disproof" }
+   ]
+  },
+  {
+   "cat": "science",
+   "title": "Colorants et contaminants alimentaires liés à l'hypertension",
+   "summary": "Deux études de l'Inserm sur la cohorte NutriNet-Santé, plus de 100 000 participants suivis environ 8 ans, ont été publiées dans PLOS Medicine et The Lancet Regional Health Europe. Les plus gros consommateurs de colorants ont un risque d'hypertension supérieur de 39 % à celui des plus petits consommateurs. Certains contaminants, comme des retardateurs de flamme, sont liés à plus de diabète et de maladies cardiovasculaires. Ce sont des études d'observation : elles montrent des associations, pas une preuve de cause.",
+   "why": "Ces résultats peuvent nourrir de futures règles sur les additifs et les emballages alimentaires.",
+   "sources": [
+    { "name": "Inserm", "url": "https://presse.inserm.fr/contaminants-et-colorants-alimentaires-de-nouveaux-liens-avec-le-diabete-de-type-2-lhypertension-et-les-maladies-cardiovasculaires/73822/" }
+   ]
+  },
+  {
+   "cat": "science",
+   "title": "Astéroïde Bennu : des briques chimiques de la vie formées sans vie",
+   "summary": "Une équipe menée par la JAMSTEC japonaise a trouvé deux phosphoesters simples dans des échantillons de l'astéroïde Bennu rapportés par la mission OSIRIS-REx. Ces liaisons forment le squelette de l'ADN et de l'ARN. L'étude, parue dans Nature, y voit une preuve de leur formation naturelle, sans être vivant. Elle repose sur deux échantillons d'environ 20 mg et ne prouve pas que la vie sur Terre vient des astéroïdes.",
+   "why": "Le phosphore est l'un des grands mystères de l'origine de la vie. Ce résultat montre une voie possible pour fabriquer ces molécules dans l'espace.",
+   "sources": [
+    { "name": "The Debrief", "url": "https://thedebrief.org/space/nasas-asteroid-bennu-samples-reveal-a-missing-piece-in-the-mystery-of-how-life-began" },
+    { "name": "Nature", "url": "https://www.nature.com/nature/volumes/660/issues/8143" }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Combien de voix faut-il pour qu'une motion de censure fasse tomber le gouvernement ?",
+   "options": ["244 voix", "289 voix", "301 voix", "348 voix"],
+   "answer": 1,
+   "explain": "Il faut la majorité absolue des 577 députés, soit 289 voix."
+  },
+  {
+   "q": "Combien de réacteurs EPR2 le programme lancé mardi pourrait-il compter au maximum ?",
+   "options": ["6 réacteurs", "8 réacteurs", "14 réacteurs", "20 réacteurs"],
+   "answer": 3,
+   "explain": "Six prévus, huit officialisés mardi, et six autres à l'étude par EDF : 20 au total."
+  },
+  {
+   "q": "Quel a été le déficit commercial de la France en octobre 2026 ?",
+   "options": ["7,7 milliards d'euros", "5,2 milliards d'euros", "9,4 milliards d'euros", "6,3 milliards d'euros"],
+   "answer": 0,
+   "explain": "Il a atteint 7,7 milliards d'euros, contre 7,1 milliards en septembre."
+  }
+ ]
+}
