@@ -1,0 +1,162 @@
+{
+ "date": "2026-12-10",
+ "generatedAt": "2026-12-10T06:45:00+01:00",
+ "lede": "La Fed a relevé ses taux d'un quart de point et prévoit d'autres hausses en 2027. En France, le budget de l'État n'a pas trouvé d'accord entre députés et sénateurs, et le gouvernement affronte vendredi deux motions de censure que le RN ne votera pas.",
+ "figures": [
+  { "label": "Taux directeur de la Fed (décision du 9 déc. 2026)", "value": "4,00 à 4,25 %", "note": "Hausse de 0,25 point, vote unanime. Deux hausses de plus prévues en 2027.", "source": "Boursorama (Reuters), techflowpost" },
+  { "label": "CAC 40 (clôture du 9 déc. 2026)", "value": "8 375,78 pts", "note": "+0,79 % sur la séance, après -0,43 % la veille.", "source": "abcbourse, Bourse Direct (AFP)" },
+  { "label": "Brent (matinée du 10 déc. 2026)", "value": "89,60 $", "note": "-0,14 %, plus bas depuis plus de deux semaines la veille au soir.", "source": "HDFC Sky" },
+  { "label": "Dow Jones (clôture du 9 déc. 2026)", "value": "50 735,17 pts", "note": "-0,01 %. Le S&P 500 finit à +0,01 %, le Nasdaq à +0,16 %.", "source": "techflowpost" },
+  { "label": "Inflation en France (novembre 2026, estimation provisoire)", "value": "+2,9 % sur un an", "note": "Après 3,4 % en octobre, grâce au recul des prix pétroliers.", "source": "Insee via Euronews" },
+  { "label": "Déficit public visé pour 2027 (après le vote du Sénat, 9 déc. 2026)", "value": "5,1 % du PIB", "note": "Le gouvernement vise toujours 5 %, contre 5,4 % attendu en 2026.", "source": "Public Sénat" },
+  { "label": "Climat des affaires dans le bâtiment (novembre 2026)", "value": "94", "note": "-1 point sur un mois. La moyenne de long terme est 100.", "source": "Insee" }
+ ],
+ "items": [
+  {
+   "cat": "politique",
+   "title": "Budget 2027 : le Sénat vote, la CMP échoue",
+   "summary": "Le Sénat a adopté mercredi le projet de loi de finances par 188 voix contre 123. Le soir même, la commission mixte paritaire (7 députés, 7 sénateurs) s'est séparée au bout d'une heure sans compromis. Le texte revient en nouvelle lecture à l'Assemblée, en commission ce jeudi. Un nouveau 49.3 se profile sur la partie recettes.",
+   "why": "Sans accord, le gouvernement doit passer en force à l'Assemblée et s'expose à de nouvelles motions de censure avant la fin de l'année.",
+   "sources": [
+    { "name": "Public Sénat", "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-pas-daccord-entre-deputes-et-senateurs-un-nouveau-49-3-se-profile-a-lassemblee" },
+    { "name": "Public Sénat", "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-le-senat-adopte-le-projet-de-loi-de-finances-apres-une-serie-de-modifications" }
+   ]
+  },
+  {
+   "cat": "politique",
+   "title": "Censure vendredi : le RN ne votera pas les motions",
+   "summary": "Les deux motions de censure de la gauche contre le 49.3 sur le budget de la Sécu seront examinées vendredi 11 décembre à partir de 9 h. Il faut 288 voix pour renverser le gouvernement, et la gauche n'en compte que 193. Le RN a annoncé qu'il ne voterait pas ces motions. Une autre censure est attendue le 18 décembre, lors de l'adoption définitive du texte.",
+   "why": "Sans les 120 voix du RN, le gouvernement Lecornu devrait survivre à ce premier test.",
+   "sources": [
+    { "name": "LCP", "url": "https://lcp.fr/actualites/motions-de-censure-sur-le-budget-de-la-secu-date-d-examen-conditions-pour-renverser-le" },
+    { "name": "Public Sénat", "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-pas-daccord-entre-deputes-et-senateurs-un-nouveau-49-3-se-profile-a-lassemblee" }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "La Fed relève ses taux et annonce d'autres hausses",
+   "summary": "La Réserve fédérale américaine a relevé son taux d'un quart de point, à une fourchette de 4 à 4,25 %. C'est sa deuxième hausse depuis le début de la guerre au Moyen-Orient en février. Elle prévoit au moins un demi-point de hausse en plus en 2027. Son président Kevin Warsh juge l'inflation trop élevée, malgré les critiques de Donald Trump.",
+   "why": "Des taux américains plus hauts renchérissent le crédit et renforcent le dollar, ce qui pèse sur les marchés et les matières premières.",
+   "sources": [
+    { "name": "Boursorama (Reuters)", "url": "https://www.boursorama.com/bourse/actualites/la-fed-releve-a-nouveau-ses-taux-laisse-entendre-que-d-autres-hausses-suivront-7385aa3e26dc0c59d6ddb76486af76f2" },
+    { "name": "techflowpost", "url": "https://www.techflowpost.com/fr-FR/article/36076/us-stocks-dec-10-fed-hikes-25bps-micron-up-11pct-markets-flat" }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "Bourse : le CAC 40 rebondit de 0,8 % avant la Fed",
+   "summary": "Le CAC 40 a gagné 0,79 % mercredi, à 8 375,78 points, après trois séances de baisse. À Wall Street, les indices ont chuté après l'annonce de la Fed puis ont fini presque à l'équilibre, portés par les semi-conducteurs. Le taux américain à 10 ans est repassé sous 5 %, vers 4,94 %.",
+   "why": "La hausse de la Fed était attendue : les marchés regardent surtout le nombre de hausses à venir en 2027.",
+   "sources": [
+    { "name": "abcbourse", "url": "https://www.abcbourse.com/marches/cac-40-la-bourse-de-paris-cloture-dans-le-vert-nexans-plonge_707374" },
+    { "name": "Bourse Direct (AFP)", "url": "https://www.boursedirect.fr/fr/actualites/categorie/economie/la-bourse-de-paris-termine-en-hausse-avant-la-fed-afp-77b263162122b681f94ccd4d3e9a0b039fb3e831" }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "Pétrole : le Brent sous 90 dollars malgré Ormuz",
+   "summary": "Le Brent recule à 89,60 dollars jeudi matin, après avoir fini mercredi à son plus bas depuis plus de deux semaines. Les stocks américains de brut ont grimpé de 2,4 millions de barils, bien plus que prévu, et le dollar se renforce. Dans le Golfe, le Qatar accuse l'Iran d'avoir visé l'un de ses méthaniers et parle d'« escalade dangereuse ».",
+   "why": "Un pétrole moins cher allège la facture énergétique et l'inflation, mais les tensions dans le Golfe restent un risque de rebond.",
+   "sources": [
+    { "name": "HDFC Sky", "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-10-2026-brent-edges-down-0-14percent-to-89-60-as-supply-surplus-looms-stronger-dollar-weighs" },
+    { "name": "Prix du baril", "url": "https://prixdubaril.com/news-petrole/75290-le-qatar-accuse-l-iran-le-brent-campe-autour-de-90-dollars.html" }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "Ukraine : frappe meurtrière à Taganrog, visite de Zelensky reportée",
+   "summary": "Des frappes ukrainiennes de missiles et de drones sur la ville russe de Taganrog ont fait au moins 8 morts et 77 blessés, selon les autorités locales. Le chef d'état-major russe affirme avoir pris 8 100 km² depuis le début de l'année. La visite de Volodymyr Zelensky à Paris, prévue ce jeudi, a été reportée « d'un commun accord ». Selon des sources diplomatiques, il est attendu le 16 décembre.",
+   "why": "La guerre s'intensifie des deux côtés, alors que les Européens cherchent à renforcer la défense aérienne de l'Ukraine.",
+   "sources": [
+    { "name": "20 Minutes (via Shango)", "url": "https://www.shango.media/20-minutes-guerre-en-ukraine-kiev-frappe-dur-en-russie-et-zelensky-se-fait-traiter-dingrat-par-les-etats-unis-12131591" },
+    { "name": "Boursorama (Reuters)", "url": "https://www.boursorama.com/actualite-economique/actualites/la-visite-de-zelensky-a-paris-finalement-reportee-49ae5fee7b786b056cc3e40744749dc0" }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "États-Unis : la Chambre vote pour éviter le shutdown",
+   "summary": "La Chambre des représentants a adopté par 344 voix contre 74 un texte qui prolonge le financement de l'État fédéral jusqu'au 19 mars 2027. Les crédits actuels expirent vendredi 11 décembre. Le Sénat doit encore voter un texte identique, mais sa version diffère sur quelques points. Donald Trump menace de retirer des troupes d'Europe en cas de shutdown.",
+   "why": "Un shutdown paralyserait une partie de l'administration américaine juste avant Noël.",
+   "sources": [
+    { "name": "Libnanews", "url": "https://libnanews.com/shutdown-la-chambre-vote-un-financement-jusquen-mars/" },
+    { "name": "La Libre (AFP)", "url": "https://www.lalibre.be/dernieres-depeches/2026/12/09/le-congres-americain-se-demene-pour-eviter-une-paralysie-budgetaire-a-noel-IT65VVOOHFBCFCRJDR3NL7T77M/" }
+   ]
+  },
+  {
+   "cat": "entreprises",
+   "title": "Nexans plonge de 20 % après un gros rachat",
+   "summary": "Le câblier français rachète le mexicain Viakable pour 4,4 milliards de dollars (4,1 milliards d'euros). L'opération sera financée en partie par une augmentation de capital de 2,1 milliards d'euros. Le chiffre d'affaires combiné 2026 grimperait de plus de 35 %, à 12,5 milliards d'euros. L'action a pourtant chuté de 20,6 %, à 98,60 euros.",
+   "why": "Les investisseurs sanctionnent la dilution liée à l'augmentation de capital, malgré l'intérêt stratégique pour l'électrification.",
+   "sources": [
+    { "name": "abcbourse", "url": "https://www.abcbourse.com/marches/cac-40-la-bourse-de-paris-cloture-dans-le-vert-nexans-plonge_707374" },
+    { "name": "Bourse Direct (AFP)", "url": "https://www.boursedirect.fr/fr/actualites/categorie/economie/la-bourse-de-paris-termine-en-hausse-avant-la-fed-afp-77b263162122b681f94ccd4d3e9a0b039fb3e831" }
+   ]
+  },
+  {
+   "cat": "entreprises",
+   "title": "Inventiva s'effondre de 85 % en Bourse",
+   "summary": "La biotech française a reporté la publication des principaux résultats de son essai de phase 3 sur le lanifibranor, un traitement contre la NASH (maladie du foie). Ces résultats étaient attendus au quatrième trimestre 2026. L'action a perdu 84,6 % en une séance.",
+   "why": "Pour une biotech, un retard sur l'essai clé fait douter de toute sa valeur.",
+   "sources": [
+    { "name": "abcbourse", "url": "https://www.abcbourse.com/marches/cac-40-la-bourse-de-paris-cloture-dans-le-vert-nexans-plonge_707374" }
+   ]
+  },
+  {
+   "cat": "btp",
+   "title": "Bâtiment en Île-de-France : la crise continue",
+   "summary": "La FFB Grand Paris Île-de-France a présenté son bilan mercredi. Seuls 54 700 logements ont été mis en chantier sur 12 mois à fin août, loin de l'objectif légal de 70 000. On compte 3 457 défaillances d'entreprises du bâtiment sur un an, et l'emploi salarié recule de 1,3 %. 21 % des paiements publics locaux arrivent en retard, contre 15 % au niveau national.",
+   "why": "Les retards de paiement des collectivités pèsent sur la trésorerie des entreprises, un enjeu direct pour le contrôle de gestion.",
+   "sources": [
+    { "name": "Batipole", "url": "https://www.batipole.com/actualites/crise-du-batiment-en-ile-de-france-les-chiffres-de-fin-2026" }
+   ]
+  },
+  {
+   "cat": "tech",
+   "title": "Claude repère une possible planète naine",
+   "summary": "Un doctorant de Toronto a demandé à l'IA Claude, d'Anthropic, de chercher la « planète Neuf » dans les images publiques du télescope TESS de la NASA. L'IA a repéré en moins de cinq heures un objet de 700 à 900 km de diamètre au-delà de Neptune. Une équipe du MIT l'a trouvé de son côté (TESS TNO-2). Ce n'est qu'un candidat, pas encore confirmé.",
+   "why": "L'IA sert de plus en plus à fouiller des données scientifiques déjà publiques que personne n'avait exploitées.",
+   "sources": [
+    { "name": "The Next Web", "url": "https://thenextweb.com/news/claude-dwarf-planet-candidate-tess-anthropic" },
+    { "name": "The Neuron", "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-9-2026/" }
+   ]
+  },
+  {
+   "cat": "tech",
+   "title": "Puces : Micron s'envole, Microsoft chute",
+   "summary": "Micron a bondi de 11,1 % mercredi à Wall Street. Le fabricant de mémoires lance un rachat d'actions de 35,16 milliards de dollars, après la fin d'une restriction liée aux aides du CHIPS Act. L'indice des semi-conducteurs a pris 3,3 %. Microsoft a au contraire perdu 4 %, sa pire séance depuis juin.",
+   "why": "Les puces mémoire profitent de la demande liée à l'IA, mais les géants du logiciel restent sous pression.",
+   "sources": [
+    { "name": "techflowpost", "url": "https://www.techflowpost.com/fr-FR/article/36076/us-stocks-dec-10-fed-hikes-25bps-micron-up-11pct-markets-flat" }
+   ]
+  },
+  {
+   "cat": "science",
+   "title": "ADN : une femme d'il y a 23 000 ans liée à la Sibérie",
+   "summary": "Une étude publiée dans Nature a analysé l'ADN de six personnes du sud-ouest de la France, datées de 23 000 à 13 000 ans. Une femme de l'abri du Cuzoul de Vers, dans le Quercy, porte une ascendance liée à des groupes de Sibérie. C'est la plus ancienne trace connue de cette ascendance chez les Européens de l'âge glaciaire. L'étude montre aussi deux vagues d'arrivées depuis les Balkans et l'Italie.",
+   "why": "Ces résultats montrent que l'Europe de l'époque glaciaire connaissait déjà des brassages de populations sur de longues distances.",
+   "sources": [
+    { "name": "Futura Sciences", "url": "https://www.futura-sciences.com/sciences/actualites/prehistoire-il-y-23-000-ans-cette-femme-vivait-sud-ouest-france-son-adn-revele-liens-inattendus-siberie-139906/" }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "À quel niveau la Fed a-t-elle porté son taux directeur le 9 décembre ?",
+   "options": ["3,75 à 4,00 %", "4,25 à 4,50 %", "4,00 à 4,25 %", "4,50 à 4,75 %"],
+   "answer": 2,
+   "explain": "La Fed a relevé son taux d'un quart de point, à une fourchette de 4 à 4,25 %, et prévoit d'autres hausses en 2027."
+  },
+  {
+   "q": "Combien de voix faut-il pour qu'une motion de censure soit adoptée vendredi ?",
+   "options": ["288 voix", "193 voix", "320 voix", "250 voix"],
+   "answer": 0,
+   "explain": "Il faut la majorité absolue, soit 288 voix. La gauche n'en compte que 193 et le RN ne votera pas les motions."
+  },
+  {
+   "q": "Quelle entreprise Nexans va-t-elle racheter ?",
+   "options": ["Prysmian", "Viakable", "Southwire", "Belden"],
+   "answer": 1,
+   "explain": "Nexans rachète le mexicain Viakable pour 4,4 milliards de dollars. Son action a chuté de 20,6 %."
+  }
+ ]
+}
