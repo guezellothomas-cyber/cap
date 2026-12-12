@@ -1,0 +1,280 @@
+{
+ "date": "2026-12-12",
+ "generatedAt": "2026-12-12T06:42:04+01:00",
+ "lede": "Le gouvernement Lecornu a survécu vendredi à deux motions de censure, puis a engagé deux nouveaux 49.3 sur les recettes des budgets, avec l'abstention promise du RN. Sur les marchés, le pétrole a chuté de 5,5 % et le CAC 40 finit la semaine en baisse de 1,6 %.",
+ "figures": [
+  {
+   "label": "CAC 40 (clôture du 11 déc. 2026)",
+   "value": "8 230,29 pts",
+   "note": "-0,4 % sur la séance et -1,6 % sur la semaine.",
+   "source": "ABC Bourse"
+  },
+  {
+   "label": "Brent (clôture du 11 déc. 2026)",
+   "value": "85,32 $",
+   "note": "-5,5 % en une séance, sur des espoirs de paix avec l'Iran.",
+   "source": "ABC Bourse (AFP)"
+  },
+  {
+   "label": "Inflation en France (novembre 2026, chiffre définitif)",
+   "value": "+2,8 % sur un an",
+   "note": "Après 3,4 % en octobre. Révisée de 2,9 % à 2,8 %.",
+   "source": "Insee via Boursorama"
+  },
+  {
+   "label": "Inflation harmonisée IPCH France (novembre 2026)",
+   "value": "+3,1 % sur un an",
+   "note": "Après 3,7 % en octobre. C'est l'indice suivi par la BCE.",
+   "source": "Insee via Boursorama"
+  },
+  {
+   "label": "Inflation sous-jacente en France (novembre 2026)",
+   "value": "1,5 %",
+   "note": "Après 1,7 % en octobre. Hors énergie et produits frais.",
+   "source": "Insee via Boursorama"
+  },
+  {
+   "label": "Marchés de travaux publics (janvier à octobre 2026)",
+   "value": "-27,1 %",
+   "note": "En volume, par rapport à la même période de 2025.",
+   "source": "FNTP via Bâtisseurs Outre-mer"
+  }
+ ],
+ "items": [
+  {
+   "cat": "politique",
+   "title": "Censure : Lecornu tient, puis dégaine deux nouveaux 49.3",
+   "summary": "Vendredi matin, les deux motions de censure sur le budget de la Sécu ont été rejetées. Celle de LFI, des Écologistes et des communistes a obtenu 125 voix, celle du PS 172, loin des 288 nécessaires. Le Premier ministre a ensuite engagé sa responsabilité sur les recettes du budget de la Sécu, puis sur celles du budget de l'État. Le PS et LFI ont déposé de nouvelles motions.",
+   "why": "Sans les voix du RN, ces nouvelles motions sont vouées à l'échec. Le budget 2027 se rapproche de son adoption.",
+   "sources": [
+    {
+     "name": "La Libre (AFP)",
+     "url": "https://www.lalibre.be/dernieres-depeches/2026/12/11/le-gouvernement-survit-a-deux-premieres-motions-de-censure-sur-le-budget-de-la-securite-sociale-DCQ5R5XVYZHMXH65NUMRPGEJXU/"
+    },
+    {
+     "name": "RTL via Headtopics",
+     "url": "https://fr.headtopics.com/news/la-perspective-d-une-crise-financiere-est-ecartee-90664233"
+    }
+   ]
+  },
+  {
+   "cat": "politique",
+   "title": "Retraités : le compromis qui évite la censure du RN",
+   "summary": "Selon 20 Minutes, le gouvernement indexe les pensions sur l'inflation. Il veut abaisser de 4 439 à 1 000 euros le plafond de l'abattement fiscal de 10 % des retraités. Un amendement doit éviter que des retraités non imposables le deviennent. Le RN s'abstient, Jean-Philippe Tanguy jugeant qu'il « n'y a pas de raison de censurer ». Sébastien Lecornu estime que « la perspective d'une crise financière est, à cette heure, écartée ».",
+   "why": "Ce compromis touche directement l'impôt de millions de retraités. Il montre aussi que le sort du gouvernement dépend du RN.",
+   "sources": [
+    {
+     "name": "20 Minutes via Shango Media",
+     "url": "https://shango.media/20-minutes-presidentielle-2027-le-rn-va-encore-sabstenir-de-censurer-lecornu-la-perspective-dune-crise-financiere-ecartee-12139081"
+    },
+    {
+     "name": "RTL via Headtopics",
+     "url": "https://fr.headtopics.com/news/la-perspective-d-une-crise-financiere-est-ecartee-90664233"
+    }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "Inflation : 2,8 % en novembre, mais le gaz bondit de 31 %",
+   "summary": "L'Insee confirme le ralentissement des prix : +2,8 % sur un an en novembre, après 3,4 % en octobre. L'énergie reste chère (+18,6 %), avec le gaz à +31,4 % et le fioul à +52,6 %. Les services ralentissent à 2,3 % et l'alimentation monte de 1,3 %. L'inflation sous-jacente tombe à 1,5 %.",
+   "why": "L'inflation reste tirée par l'énergie. C'est un indicateur clé pour les salaires, les contrats indexés et les taux de la BCE.",
+   "sources": [
+    {
+     "name": "Boursorama",
+     "url": "https://www.boursorama.com/actualite-economique/actualites/france-l-inflation-a-ralenti-a-2-8-sur-un-an-en-novembre-selon-l-insee-2276d5c293208bb7f4773d59387efd62"
+    }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "Bourse : Paris perd 1,6 % sur la semaine",
+   "summary": "Le CAC 40 a fini vendredi à 8 230,29 points (-0,4 %). Les craintes sur le financement de l'IA et la fermeté de la Fed pèsent. TotalEnergies chute de 4,6 % avec le pétrole, tandis qu'Aravel Group (ex-Air France-KLM) gagne 7,2 %. Ubisoft prend encore 9,9 % et ADP 2,9 %, après la signature de son contrat avec l'État.",
+   "why": "La baisse du pétrole profite aux compagnies aériennes et pénalise les pétrolières. La Bourse reste nerveuse avant la BCE.",
+   "sources": [
+    {
+     "name": "ABC Bourse",
+     "url": "https://www.abcbourse.com/marches/cac-40-la-bourse-de-paris-termine-a-nouveau-en-repli-vendredi-et-perd-1-6-sur_707529"
+    },
+    {
+     "name": "ABC Bourse",
+     "url": "https://www.abcbourse.com/marches/l-europe-acheve-la-semaine-dans-le-rouge-les-petrolieres-au-tapis_707532"
+    }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "Pétrole : le Brent chute de 5,5 %",
+   "summary": "Le baril de Brent a terminé à 85,32 dollars vendredi, au plus bas depuis août. Les marchés espèrent une détente avec l'Iran. Mais l'AIE rappelle que l'offre mondiale a baissé de 2,3 millions de barils par jour en novembre. Les stocks terrestres restent 419 millions de barils sous leur niveau d'avant-guerre.",
+   "why": "Le prix du pétrole pèse sur l'inflation, les carburants et les coûts des chantiers. La baisse reste fragile selon l'AIE.",
+   "sources": [
+    {
+     "name": "ABC Bourse",
+     "url": "https://www.abcbourse.com/marches/l-europe-acheve-la-semaine-dans-le-rouge-les-petrolieres-au-tapis_707532"
+    },
+    {
+     "name": "Atlasinfo (AFP)",
+     "url": "https://atlasinfo.fr/le-brent-chute-de-plus-de-5-apres-larrivee-deisenkot-en-israel"
+    },
+    {
+     "name": "L'EnerGeek",
+     "url": "https://lenergeek.com/2026/12/11/petrole-baisse-prix-stocks-mondiaux-aie-2027"
+    }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "Ukraine : Trump annonce deux trêves pour les fêtes",
+   "summary": "Selon Donald Trump, Vladimir Poutine a accepté un cessez-le-feu du 31 décembre au 2 janvier, puis du 6 au 8 janvier. Il évoque aussi un échange de 3 404 prisonniers, 1 702 de chaque côté. Le conseiller du Kremlin Iouri Ouchakov a confirmé l'accord. Kyiv n'a pas encore confirmé publiquement.",
+   "why": "Ce serait une pause rare dans la guerre. Mais rien n'est prévu pour surveiller ces trêves.",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://fr.euronews.com/2026/12/11/trump-annonce-que-poutine-accepte-deux-treves-en-ukraine-pendant-les-fetes-et-un-echange-d"
+    },
+    {
+     "name": "LaPresse",
+     "url": "https://ma.lapresse.it/etranger/2026/12/11/ukraine-kremlin-le-format-trilateral-des-negociations-est-precieux-et-necessaire/"
+    }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "États-Unis : la Chambre vote pour arrêter la guerre en Iran",
+   "summary": "La Chambre des représentants a adopté jeudi, par 213 voix contre 208, une résolution qui demande de retirer les forces américaines des combats contre l'Iran sans accord du Congrès. Quatre républicains l'ont votée. C'est la quatrième fois. Le Sénat avait rejeté le texte précédent en novembre.",
+   "why": "Le vote est surtout symbolique, mais il montre des divisions à Washington. Il a contribué à la baisse du pétrole.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/house-war-powers-iran-resolution-vote/"
+    }
+   ]
+  },
+  {
+   "cat": "entreprises",
+   "title": "BNP Paribas garde finalement Cetelem en Espagne",
+   "summary": "BNP Paribas renonce à vendre sa filiale de crédit à la consommation en Espagne. Selon Cinco Días, cité par Reuters, les offres de CaixaBank et ING étaient sous le prix demandé, plus d'un milliard d'euros.",
+   "why": "Une cession n'a lieu que si le prix convient. Un exemple concret d'arbitrage entre valeur et stratégie.",
+   "sources": [
+    {
+     "name": "Boursorama (Reuters)",
+     "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-8559433711e8d419b454d0cedc119dfe"
+    }
+   ]
+  },
+  {
+   "cat": "entreprises",
+   "title": "Nickel : Glencore cède sa part de l'usine du Nord",
+   "summary": "Glencore a transféré ses 49 % de Koniambo Nickel, en Nouvelle-Calédonie, à son partenaire local SMSP, selon Reuters. L'usine est à l'arrêt. Ce transfert pourrait ouvrir la voie à son redémarrage.",
+   "why": "Le nickel est vital pour l'économie calédonienne. Le sort de cette usine pèse sur l'emploi local.",
+   "sources": [
+    {
+     "name": "Boursorama (Reuters)",
+     "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-8559433711e8d419b454d0cedc119dfe"
+    }
+   ]
+  },
+  {
+   "cat": "btp",
+   "title": "Travaux publics : les commandes chutent de 27 %",
+   "summary": "Selon la FNTP, les marchés conclus de janvier à octobre 2026 reculent de 27,1 % en volume sur un an. Sur les trois derniers mois, la baisse atteint 31,7 %. Les travaux réalisés baissent de 10,2 %. Les carnets des canalisations sont au plus bas depuis quatre ans.",
+   "why": "Moins de commandes aujourd'hui, c'est moins de chantiers demain. Un signal direct pour les entreprises comme NGE.",
+   "sources": [
+    {
+     "name": "Bâtisseurs Outre-mer",
+     "url": "https://batisseurs-outremer.com/travaux-publics-les-prises-de-commandes-reculent-de-271-en-dix-mois/"
+    }
+   ]
+  },
+  {
+   "cat": "btp",
+   "title": "Aube : 250 artisans du BTP en opération escargot",
+   "summary": "Vendredi, environ 250 artisans du bâtiment et des travaux publics se sont mobilisés autour de Troyes. Rassemblements sur les ronds-points, opération escargot sur la rocade, puis réception en préfecture. Le secteur dit son inquiétude face aux difficultés des entreprises.",
+   "why": "La crise du BTP sort des chiffres et arrive dans la rue. Le mouvement reste local pour l'instant.",
+   "sources": [
+    {
+     "name": "Canal 32",
+     "url": "https://www.canal32.fr/artisans-du-btp-et-des-travaux-publics-la-mobilisation-a-debute"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "title": "IA : Nscale suspend un data center géant pour Anthropic",
+   "summary": "Nscale, soutenue par Nvidia, suspend les travaux de son campus Monarch en Virginie-Occidentale, faute de financement complet. Le projet dépasse 69 milliards de dollars et est lié à un accord de 45 milliards avec Anthropic. Nscale annule aussi le rachat d'Anyscale pour 1,65 milliard. Elle espère boucler le financement au premier trimestre 2027.",
+   "why": "C'est un signe concret des doutes sur le financement de l'IA. Ces doutes font chuter les valeurs tech en Bourse.",
+   "sources": [
+    {
+     "name": "Boursorama (Reuters)",
+     "url": "https://www.boursorama.com/bourse/actualites/nscale-soutenue-par-nvidia-suspend-ses-travaux-sur-le-centre-de-donnees-d-anthropic-en-raison-d-une-crise-de-financement-615b792c40c27761ff8548b9436ab389"
+    },
+    {
+     "name": "Moneyvox",
+     "url": "https://www.moneyvox.fr/bourse/actualites/111693/sale-fin-de-semaine-pour-le-cac-40-le-journal-de-la-bourse-du-vendredi-11-decembre-2026"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "title": "Cancer du poumon : un anti-inflammatoire fait reculer des lésions",
+   "summary": "Un essai de phase 2 publié dans Nature Medicine teste le canakinumab, qui bloque l'IL-1β, chez des patients à lésions pulmonaires à haut risque. Chez 10 patients sur 15, les nodules ont diminué. Résultat préliminaire : petit échantillon, suivi court, et l'objectif initial n'a pas été atteint. L'essai continue.",
+   "why": "Prévenir un cancer avant qu'il ne se forme serait une avancée majeure. Il faut encore le confirmer à plus grande échelle.",
+   "sources": [
+    {
+     "name": "News-Medical",
+     "url": "https://www.news-medical.net/news/20261210/Researchers-identify-inflammatory-pathway-driving-early-lung-cancer-progression.aspx"
+    },
+    {
+     "name": "Brightsurf (MD Anderson)",
+     "url": "https://www.brightsurf.com/news/LPE4QN08/targeting-inflammatory-pathway-shows-early-promise-in-preventing-lung-cancer-development.html"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "title": "Mercure : BepiColombo sépare ses deux sondes",
+   "summary": "Dans la nuit du 9 décembre, la mission européenne et japonaise BepiColombo a séparé ses deux orbiteurs autour de Mercure. Ils tournent désormais chacun de leur côté, une première. Le contact avec la sonde de l'ESA a été rétabli le 10 décembre. Les observations scientifiques doivent commencer en avril 2027.",
+   "why": "Mercure reste la planète la moins explorée. Airbus est le maître d'œuvre de la mission.",
+   "sources": [
+    {
+     "name": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261210215136.htm"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Combien de voix a obtenu la motion de censure du PS vendredi ?",
+   "options": [
+    "125 voix",
+    "172 voix",
+    "288 voix",
+    "213 voix"
+   ],
+   "answer": 1,
+   "explain": "La motion du PS a obtenu 172 voix, celle de LFI et ses alliés 125. Il en fallait 288."
+  },
+  {
+   "q": "À combien a fini le baril de Brent vendredi ?",
+   "options": [
+    "85,32 dollars",
+    "90,18 dollars",
+    "77,93 dollars",
+    "96,40 dollars"
+   ],
+   "answer": 0,
+   "explain": "Le Brent a perdu 5,5 % à 85,32 dollars, sur des espoirs de détente avec l'Iran."
+  },
+  {
+   "q": "Quelle est l'inflation définitive en France en novembre 2026 ?",
+   "options": [
+    "3,4 % sur un an",
+    "1,5 % sur un an",
+    "3,1 % sur un an",
+    "2,8 % sur un an"
+   ],
+   "answer": 3,
+   "explain": "L'Insee donne 2,8 %, après 3,4 % en octobre. 3,1 % est l'indice harmonisé IPCH."
+  }
+ ]
+}
