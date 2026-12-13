@@ -1,0 +1,276 @@
+{
+ "date": "2026-12-13",
+ "generatedAt": "2026-12-13T06:38:43+01:00",
+ "lede": "Le budget entre dans sa dernière ligne droite : deux motions de censure sont examinées lundi, pour une adoption visée le 18 ou 19 décembre. À l'étranger, Trump annonce que Poutine suivra le G20 de Miami en visio, sans Zelensky, et les États-Unis évitent un shutdown jusqu'en mars.",
+ "figures": [
+  {
+   "label": "CAC 40 (clôture du vendredi 11 déc. 2026)",
+   "value": "8 230,29 pts",
+   "note": "-0,4 % sur la séance et -1,6 % sur la semaine. Prochaine séance lundi.",
+   "source": "ABC Bourse"
+  },
+  {
+   "label": "Brent (clôture du 11 déc. 2026)",
+   "value": "85,32 $",
+   "note": "-5,5 % en une séance, sur des espoirs de paix avec l'Iran.",
+   "source": "ABC Bourse (AFP)"
+  },
+  {
+   "label": "Inflation en France (novembre 2026)",
+   "value": "+2,8 % sur un an",
+   "note": "Après 3,4 % en octobre. Chiffre définitif de l'Insee.",
+   "source": "Insee via Boursorama"
+  },
+  {
+   "label": "Inflation zone euro (novembre 2026, estimation flash)",
+   "value": "+3,7 % sur un an",
+   "note": "Après 4,0 % en octobre. Sous-jacente : 2,4 %.",
+   "source": "Eurostat via Admiral Markets"
+  },
+  {
+   "label": "Taux de dépôt de la BCE (au 13 déc. 2026)",
+   "value": "2,50 %",
+   "note": "Prochaine décision jeudi 17 décembre. Une hausse à 2,75 % est attendue.",
+   "source": "BCE via Admiral Markets"
+  },
+  {
+   "label": "PIB de la France (prévision Rexecode pour 2026)",
+   "value": "+0,2 %",
+   "note": "Puis +0,4 % attendu en 2027.",
+   "source": "Rexecode via ConstructionBTP"
+  }
+ ],
+ "items": [
+  {
+   "cat": "politique",
+   "title": "Budget : deux motions de censure lundi, fin visée le 18 ou 19 décembre",
+   "summary": "Après les 49.3 engagés vendredi, les députés examinent lundi 14 décembre deux motions de censure : l'une sur la partie recettes du budget de l'État, l'autre sur la seconde partie du budget de la Sécu. Un nouveau 49.3 est aussi attendu sur les dépenses de l'État. Le Sénat doit revoir le budget de la Sécu le 17 décembre. Le gouvernement vise une adoption définitive le 18 ou 19 décembre.",
+   "why": "Si une motion passe, le gouvernement tombe et le budget 2027 n'est pas adopté à temps. Le RN a annoncé qu'il ne censurerait pas, ce qui rend ce scénario peu probable.",
+   "sources": [
+    {
+     "name": "Public Sénat",
+     "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-le-calendrier-final-des-dernieres-seances-au-parlement"
+    }
+   ]
+  },
+  {
+   "cat": "politique",
+   "title": "Présidentielle : Le Pen en tête, Lisnard seul à la battre au second tour",
+   "summary": "Un sondage Elabe pour BFMTV et La Tribune Dimanche, réalisé les 10 et 11 décembre, place Marine Le Pen en tête du premier tour avec 30 % à 38,5 % selon les scénarios. Suivent Jean-Luc Mélenchon (17 à 20 %) et David Lisnard (14,5 à 21 %). Au second tour, seul Lisnard devancerait Le Pen, à 50,5 % contre 49,5 %, dans la marge d'erreur. Plus de 4 électeurs sur 10 disent pouvoir changer d'avis.",
+   "why": "Un sondage n'est pas une prévision. Mais il montre la montée de David Lisnard comme candidat de la droite et du centre, devant Édouard Philippe.",
+   "sources": [
+    {
+     "name": "La Télé (Suisse)",
+     "url": "https://latele.ch/articles/presidentielle-francaise-le-pen-devant-melenchon-et-lisnard"
+    },
+    {
+     "name": "AFREEQUE",
+     "url": "https://afreeque.com/fr/news/presidentielle-francaise-le-pen-mene-avec-30-a-38-5"
+    }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "BCE : une hausse des taux attendue jeudi",
+   "summary": "La BCE annonce sa décision jeudi 17 décembre à 14h15. Le taux de dépôt est à 2,50 % depuis septembre. Les économistes et les marchés attendent une hausse à 2,75 %. L'inflation de la zone euro reste élevée, à 3,7 % en novembre selon l'estimation flash. Ce sera l'une des dernières réunions de Christine Lagarde, qui part le 7 février 2027.",
+   "why": "Une hausse des taux renchérit le crédit pour les ménages et les entreprises. Le BTP, déjà fragilisé par la baisse du crédit immobilier, est très exposé.",
+   "sources": [
+    {
+     "name": "Admiral Markets",
+     "url": "https://admiralmarkets.com/fr/analyses/actualite-marches/decision-taux-bce-decembre-2026"
+    }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "Vance : « L'ère de la mondialisation est terminée »",
+   "summary": "Samedi à Miami, devant des patrons réunis en marge du G20, le vice-président américain JD Vance a déclaré que « l'ère de la mondialisation est terminée ». Il a demandé aux entreprises de privilégier les ouvriers américains et la production nationale. Il a comparé la ligne économique de Trump à celle de Reagan. Des chiffres officiels montrent pourtant une baisse d'environ 113 000 emplois industriels aux États-Unis entre novembre 2024 et juin 2026.",
+   "why": "Ce discours confirme la ligne protectionniste de Washington à la veille du G20. Les entreprises européennes qui exportent vers les États-Unis doivent s'attendre à des droits de douane durables.",
+   "sources": [
+    {
+     "name": "Benzinga",
+     "url": "https://www.benzinga.com/news/politics/26/12/64104276/jd-vance-says-trump-has-reshaped-americas-economic-future-puts-american-workers-first-the-era-of-globalism-is-over"
+    }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "G20 de Miami : Poutine en visio, Zelensky exclu",
+   "summary": "Donald Trump a annoncé samedi que Vladimir Poutine participera par visioconférence au sommet du G20, lundi et mardi, dans son complexe de Doral près de Miami. Le ministre russe Sergueï Lavrov sera présent sur place. Volodymyr Zelensky ne pourra pas se connecter, car l'Ukraine n'est pas membre du G20. Des responsables européens avaient demandé sa présence, sans succès.",
+   "why": "La guerre en Ukraine va peser sur le sommet, juste après l'annonce de trêves pour les fêtes. Les Européens veulent y défendre plus d'aide à Kiev.",
+   "sources": [
+    {
+     "name": "Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/trump-says-putin-join-g20-042111556.html"
+    },
+    {
+     "name": "Social News XYZ (IANS)",
+     "url": "https://www.socialnews.xyz/2026/12/12/trump-says-putin-will-join-miami-g20-via-video-conferencing/"
+    }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "États-Unis : le shutdown évité jusqu'au 19 mars",
+   "summary": "Le Sénat américain a adopté vendredi soir, par 82 voix contre 14, une loi de financement provisoire, quelques heures avant l'échéance de minuit. L'État fédéral est financé jusqu'au 19 mars, surtout aux niveaux actuels. Le texte inclut deux budgets annuels complets, dont celui des anciens combattants. Donald Trump a dit samedi l'avoir signé : « Il n'y aura pas de shutdown ».",
+   "why": "Un shutdown aurait mis au chômage technique des centaines de milliers de fonctionnaires. Le problème est seulement repoussé à mars.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/government-shutdown-senate-house/"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823"
+    }
+   ]
+  },
+  {
+   "cat": "entreprises",
+   "title": "Air France : les pilotes renoncent à la grève de Noël",
+   "summary": "Les syndicats de pilotes SNPL et Spaf ont levé samedi leur préavis de grève prévu du 17 au 26 décembre. Ils ont obtenu satisfaction avec un amendement au budget adopté vendredi par l'Assemblée. Il maintient l'ancien régime fiscal de certaines indemnités de fin de carrière. En revanche, la CGT et FO maintiennent un préavis chez Aéroports de Paris du 17 au 20 décembre.",
+   "why": "Les vols Air France des fêtes sont sécurisés. Des perturbations restent possibles à Roissy et Orly.",
+   "sources": [
+    {
+     "name": "Orange Actu (L'Express)",
+     "url": "https://actu.orange.fr/france/greve-de-noel-les-pilotes-d-air-france-renoncent-maintien-du-preavis-a-adp-l-express-via-6medias-CNT000002ugNI5.html"
+    },
+    {
+     "name": "Économie Matin",
+     "url": "https://www.economiematin.fr/air-france-levee-preavis-pilotes-noel-12-decembre-2026"
+    }
+   ]
+  },
+  {
+   "cat": "entreprises",
+   "title": "Stellantis garde son usine canadienne de Brampton",
+   "summary": "Stellantis a signé vendredi un accord avec le Canada et l'Ontario pour son usine de Brampton, près de Toronto, à l'arrêt depuis 2023. Le groupe renonce à la vendre et la garde au moins jusqu'à fin 2029. Les pouvoirs publics verseront jusqu'à 477 millions de dollars canadiens sur trois ans. Aucun engagement ferme de production de voitures électriques n'est prévu.",
+   "why": "Stellantis est en pleine restructuration et son action a plus que diminué de moitié depuis mai. L'accord évite aussi au groupe de rembourser plus de 800 millions de dollars canadiens d'aides passées.",
+   "sources": [
+    {
+     "name": "Investing.com",
+     "url": "https://fr.investing.com/news/company-news/stellantis-pourrait-fabriquer-des-ve-europeens-au-canada-grace-a-un-accord-de-subventions-3734198"
+    }
+   ]
+  },
+  {
+   "cat": "btp",
+   "title": "Construction : Rexecode prévoit un ralentissement durable",
+   "summary": "L'institut Rexecode prévoit une croissance française de 0,2 % en 2026 et 0,4 % en 2027. L'investissement dans la construction recule chez les ménages, les entreprises et les collectivités, et les banques anticipent une nouvelle baisse du crédit immobilier. Les travaux publics et le non-résidentiel ont des relais : industrie, énergie, défense, nucléaire et data centers. Rexecode parle d'un « ralentissement durable » plutôt que d'un effondrement.",
+   "why": "Pour une entreprise de travaux publics comme NGE, les grands projets d'énergie et d'industrie compensent en partie la baisse de la commande publique.",
+   "sources": [
+    {
+     "name": "ConstructionBTP",
+     "url": "https://constructionbtp.com/infrastructures/article/2026/12/10/156992/construction-materiels-rexecode-2027-sous-tension-mais-sans-effondrement"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "title": "Cyberattaque : le Trésor coupe des services à Bercy",
+   "summary": "La direction générale du Trésor a été visée par une cyberattaque dans la nuit du 9 au 10 décembre. Les pirates ont exploité une faille critique récente d'un logiciel Microsoft, sans précision. Plusieurs services ont été mis hors ligne par précaution. Bercy dit n'avoir identifié aucun vol de données à ce stade. Les ministères de la Santé et du Travail ont aussi été attaqués ces derniers jours.",
+   "why": "Après les fuites de données du fisc en août, c'est une nouvelle alerte sur la sécurité informatique de l'État. La Cnil a mis en demeure la DGFiP jeudi.",
+   "sources": [
+    {
+     "name": "L'essentiel (AFP)",
+     "url": "https://www.lessentiel.lu/fr/story/france-piratages-en-serie-a-bercy-apres-le-fisc-la-direction-du-tresor-103684288"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "title": "WhatsApp ferme la porte aux assistants IA concurrents",
+   "summary": "Meta va interdire les assistants IA généralistes sur l'API WhatsApp Business à partir du 14 décembre. La start-up Instinct sera retirée, sauf en Europe, au Brésil et en Turquie selon son patron. L'autorité britannique de la concurrence (CMA) a ouvert une enquête et pourrait obliger Meta à laisser entrer les rivaux. Meta pousse en parallèle son propre agent, Muse.",
+   "why": "Les messageries deviennent une porte d'entrée clé pour l'IA. Les régulateurs surveillent les géants qui verrouillent leurs plateformes.",
+   "sources": [
+    {
+     "name": "MediaPost",
+     "url": "https://www.mediapost.com/publications/article/420055/meta-to-ban-third-party-ai-agents-from-whatsapp-bu.html"
+    },
+    {
+     "name": "Brief IA",
+     "url": "https://www.briefia.fr/brief/2026-12-12"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "title": "Éthiopie : un éléphant découpé il y a 2,6 millions d'années",
+   "summary": "Une étude publiée dans Nature décrit le plus ancien cas connu de découpe d'un éléphant, sur le site d'Ali Toyta 2, en Éthiopie. Les chercheurs ont trouvé 513 outils en pierre près de la carcasse et une côte avec des traces de coupe. On ne sait pas quelle espèce humaine a fait ces traces. Rien ne prouve une chasse : les hominines ont pu profiter d'un animal déjà mort.",
+   "why": "Le résultat relie les tout premiers outils en pierre à la consommation de viande de très grands animaux. C'est une seule carcasse, donc on ne sait pas si c'était fréquent.",
+   "sources": [
+    {
+     "name": "Nature World News",
+     "url": "https://www.natureworldnews.com/articles/74376/20261211/oldest-known-elephant-butchery-early-hominins-carved-giant-elephant-ethiopia-26-million-years.htm"
+    },
+    {
+     "name": "Nature, sommaire du 10 décembre 2026",
+     "url": "https://www.nature.com/nature/volumes/660/issues/8144"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "title": "Cancer : forcer les tumeurs à brûler plus de sucre",
+   "summary": "Des chercheurs de l'université du Texas à Austin ont conçu un médicament expérimental en deux parties. Il pousse les cellules cancéreuses à consommer plus de sucre tout en les empêchant d'utiliser les graisses. Chez des souris atteintes d'un mélanome agressif, il a tué la plupart des cellules cancéreuses en épargnant largement les cellules saines. L'étude est parue dans Nature Chemical Biology.",
+   "why": "C'est une nouvelle piste contre le métabolisme des tumeurs. Le résultat est préliminaire : il n'a été testé que sur des cellules et des souris, pas chez l'humain.",
+   "sources": [
+    {
+     "name": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261209060300.htm"
+    }
+   ]
+  },
+  {
+   "cat": "societe",
+   "title": "Ligne L : grève illimitée le jour du changement d'exploitant",
+   "summary": "Ce dimanche 13 décembre, la ligne L du Transilien passe à une filiale privée de la SNCF, SNCF Voyageurs Cœur Ouest Île-de-France. C'est la première ligne francilienne ouverte à la concurrence. SUD-Rail, la CGT, l'UNSA, la CFDT et FO appellent à une grève reconductible. Ils dénoncent la hausse du temps de travail et les conditions de transfert. Les lignes J et le RER A peuvent aussi être perturbés.",
+   "why": "La ligne L transporte 297 000 voyageurs par jour. Ce conflit est un test pour l'ouverture à la concurrence des trains en Île-de-France.",
+   "sources": [
+    {
+     "name": "Le Courrier des Stratèges",
+     "url": "https://www.lecourrierdesstrateges.fr/ligne-l-la-premiere-ligne-francilienne-ouverte-a-la-concurrence-et-la-greve-des-le-premier-jour/"
+    },
+    {
+     "name": "Sortiraparis",
+     "url": "https://sortiraparis.com/actualites/a-paris/articles/220535-les-actualites-et-infos-a-paris-et-en-ile-de-france-ce-dimanche-13-decembre"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Selon le sondage Elabe, quel candidat devancerait Marine Le Pen au second tour ?",
+   "options": [
+    "Jean-Luc Mélenchon",
+    "Édouard Philippe",
+    "David Lisnard",
+    "Raphaël Glucksmann"
+   ],
+   "answer": 2,
+   "explain": "David Lisnard l'emporterait à 50,5 % contre 49,5 %, dans la marge d'erreur. C'est le seul candidat testé à la devancer."
+  },
+  {
+   "q": "Comment Vladimir Poutine participera-t-il au G20 de Miami ?",
+   "options": [
+    "Par visioconférence",
+    "En personne à Doral",
+    "Par un message écrit",
+    "Il ne participera pas"
+   ],
+   "answer": 0,
+   "explain": "Trump a annoncé que Poutine suivra le sommet en visio. Sergueï Lavrov sera présent sur place, et Zelensky n'est pas invité."
+  },
+  {
+   "q": "Jusqu'à quelle date l'État fédéral américain est-il désormais financé ?",
+   "options": [
+    "Le 31 janvier",
+    "Le 30 septembre",
+    "Le 1er juin",
+    "Le 19 mars"
+   ],
+   "answer": 3,
+   "explain": "La loi votée 82 voix contre 14 par le Sénat finance l'État jusqu'au 19 mars, surtout aux niveaux actuels."
+  }
+ ]
+}
