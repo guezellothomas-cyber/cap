@@ -1,0 +1,199 @@
+{
+ "date": "2026-12-14",
+ "generatedAt": "2026-12-14T06:36:34+01:00",
+ "lede": "Lecornu affronte quatre motions de censure ce lundi, sans risque réel tant que le RN ne les vote pas : le budget doit être adopté vendredi. À Miami, le G20 s'ouvre dans le golf de Trump, avec Xi Jinping sur place et Poutine en visio.",
+ "figures": [
+  {
+   "label": "CAC 40 (clôture du vendredi 11 déc. 2026)",
+   "value": "8 230,29 pts",
+   "note": "-0,4 % sur la séance et -1,6 % sur la semaine. Les contrats européens étaient stables lundi matin.",
+   "source": "ABC Bourse, Reuters via Boursorama"
+  },
+  {
+   "label": "Brent (lundi 14 déc. 2026, matin)",
+   "value": "85,42 $",
+   "note": "+0,8 % après une chute de 7,5 % la semaine dernière.",
+   "source": "Reuters via Boursorama"
+  },
+  {
+   "label": "Taux de dépôt de la BCE (au 14 déc. 2026)",
+   "value": "2,50 %",
+   "note": "Décision jeudi 17 décembre à 14h15. Le marché attend une hausse de 0,25 point, à 2,75 %.",
+   "source": "ABC Bourse, Admiral Markets"
+  },
+  {
+   "label": "Inflation en France (novembre 2026)",
+   "value": "+2,8 % sur un an",
+   "note": "Après 3,4 % en octobre. Chiffre définitif de l'Insee.",
+   "source": "Insee via Boursorama"
+  },
+  {
+   "label": "Nikkei 225 (lundi 14 déc. 2026)",
+   "value": "58 659 pts",
+   "note": "+1,9 % après une perte de près de 4 % la semaine passée. Le Tankan de la Banque du Japon est au plus haut depuis 1991 chez les grands industriels.",
+   "source": "Reuters via Boursorama"
+  },
+  {
+   "label": "Euro / dollar (lundi 14 déc. 2026, matin)",
+   "value": "1,0782 $",
+   "note": "La semaine dernière, l'euro est tombé à 1,0754 $, un plus bas depuis 20 mois.",
+   "source": "Reuters via Boursorama"
+  },
+  {
+   "label": "Déficit public visé pour 2027 (budget en cours d'adoption)",
+   "value": "5 % du PIB",
+   "note": "L'effort demandé à l'État atteint 11 milliards d'euros dans la version finale.",
+   "source": "AFP via La Libre"
+  }
+ ],
+ "items": [
+  {
+   "cat": "politique",
+   "title": "Budget : quatre motions de censure ce lundi",
+   "summary": "Après de nouveaux 49.3, la gauche dépose quatre motions de censure contre Sébastien Lecornu. Deux visent les recettes de la Sécurité sociale à 9h, deux autres le budget de l'État à la mi-journée. Sans les voix du RN, elles n'ont aucune chance d'obtenir la majorité absolue. Le gouvernement vise une adoption définitive vendredi 18 décembre.",
+   "why": "Le budget fixe un déficit de 5 % en 2027 et coupe 11 milliards dans les dépenses de l'État, dont 4 800 postes. MaPrimeRénov' perd environ 1 milliard, ce qui touche directement le secteur de la rénovation.",
+   "sources": [
+    { "name": "La Libre (AFP)", "url": "https://www.lalibre.be/dernieres-depeches/2026/12/14/budget-quatre-motions-de-censure-pour-le-prix-dune-lecornu-attendu-sur-les-depenses-SDYE4GL4UJDLDAW3N6QBXEZ5NE/" }
+   ]
+  },
+  {
+   "cat": "politique",
+   "title": "Les Écologistes se rallient à Mélenchon",
+   "summary": "Les adhérents des Écologistes ont approuvé à 67 % l'accord avec La France insoumise, avec 75 % de participation. Marine Tondelier renonce à sa candidature et le parti soutiendra Jean-Luc Mélenchon à la présidentielle. En échange, il obtient 95 circonscriptions pour les législatives et des postes de ministres en cas de victoire. Yannick Jadot a lancé un parti concurrent, Ecologistes et Démocrates.",
+   "why": "La gauche se recompose à quatre mois de la présidentielle. L'accord divise le camp écologiste.",
+   "sources": [
+    { "name": "Boursorama (AFP)", "url": "https://www.boursorama.com/actualite-economique/actualites/les-ecologistes-se-rallient-a-jean-luc-melenchon-pour-la-presidentielle-bda894123ef79c852bd1593a43b6a85d" }
+   ]
+  },
+  {
+   "cat": "politique",
+   "title": "Lisnard réunit 15 000 personnes à Lyon",
+   "summary": "David Lisnard, maire de Cannes et candidat de Nouvelle Énergie, a tenu un meeting de près de deux heures à Lyon dimanche. Il a désigné LFI comme son principal adversaire. Il propose notamment de sortir des 35 heures et de suspendre les cotisations sociales des jeunes entrepreneurs pendant 12 mois.",
+   "why": "Lisnard s'est installé cet automne comme « troisième homme » dans les sondages. La campagne de la droite libérale prend de l'ampleur.",
+   "sources": [
+    { "name": "Boursorama (AFP)", "url": "https://www.boursorama.com/actualite-economique/actualites/devant-15-000-personnes-a-lyon-david-lisnard-designe-son-adversaire-jean-luc-melenchon-1db57b724a1f7c52597f8152fe79e65e" }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "Semaine des banques centrales : la BCE attendue jeudi",
+   "summary": "La BCE annonce sa décision jeudi 17 décembre à 14h15, suivie de la conférence de presse de Christine Lagarde. Le marché anticipe une hausse de 0,25 point. La Banque d'Angleterre décide le même jour et la Banque du Japon vendredi, toutes deux attendues en hausse. L'Insee publie sa note de conjoncture mercredi.",
+   "why": "Une hausse des taux renchérit le crédit pour les ménages et les entreprises, BTP compris. Elle pèse sur l'immobilier et l'investissement.",
+   "sources": [
+    { "name": "ABC Bourse", "url": "https://www.abcbourse.com/marches/agenda-du-14-au-18-decembre-apres-la-fed-c-est-au-tour-de-la-bce-de-monter-sur_707526" }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "Les Bourses asiatiques rebondissent",
+   "summary": "Le Nikkei japonais gagne 1,9 % lundi matin, après avoir perdu près de 4 % la semaine dernière. L'enquête Tankan de la Banque du Japon montre un moral des grands industriels au plus haut depuis 1991. Les contrats sur le S&P 500 progressent de 0,6 % et le Brent remonte à 85,42 dollars.",
+   "why": "Les marchés européens ouvrent dans ce contexte, avant une semaine chargée en décisions de taux.",
+   "sources": [
+    { "name": "Boursorama (Reuters)", "url": "https://boursorama.com/bourse/actualites/les-marches-boursiers-asiatiques-rebondissent-a-l-approche-des-decisions-sur-les-taux-d-interet-et-du-test-de-nvidia-14bf538c3d873b9419548bdb218308fb" }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "G20 de Miami : le sommet s'ouvre dans le golf de Trump",
+   "summary": "Le sommet du G20 se tient lundi et mardi au golf Doral de Donald Trump, près de Miami. Xi Jinping, Lula et Emmanuel Macron sont présents. La Russie est représentée par Sergueï Lavrov, Poutine doit intervenir en visio et Zelensky n'est pas invité. Trump et Xi dînent ensemble mardi.",
+   "why": "La guerre en Ukraine et la trêve commerciale entre Washington et Pékin, qui expire en janvier, sont au menu. La Maison Blanche a revu ses attentes à la baisse.",
+   "sources": [
+    { "name": "Boursorama (AFP)", "url": "https://boursorama.com/actualite-economique/actualites/trump-chez-lui-pour-un-sommet-du-g20-sous-haute-securite-32aced58bbe3b95ef4addd76358c2114" }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "Xi demande à l'UE de ne pas couper la Chine",
+   "summary": "En marge du G20, Xi Jinping a rencontré Ursula von der Leyen, Antonio Costa et Friedrich Merz. Il refuse toute « dé-chinification » des échanges. La Chine dégage un excédent commercial de plus d'un milliard d'euros par jour avec l'UE, ce que Merz demande de corriger.",
+   "why": "Bruxelles multiplie les mesures commerciales face à la concurrence chinoise. L'issue compte pour l'industrie européenne.",
+   "sources": [
+    { "name": "Boursorama (Reuters)", "url": "https://www.boursorama.com/actualite-economique/actualites/xi-appelle-l-ue-a-ne-pas-couper-la-chine-de-ses-echanges-commerciaux-2bfad15c6bc5e3e80dd221d63d0970ba" }
+   ]
+  },
+  {
+   "cat": "entreprises",
+   "title": "Nvidia a perdu près de la moitié de sa valeur",
+   "summary": "Nvidia est tombé vendredi à son plus bas de 2026, autour de 125 dollars. L'action a perdu environ 49 % depuis son record du 6 octobre, soit près de 2 800 milliards de dollars effacés. Le groupe fait l'objet d'enquêtes de la SEC, du ministère de la Justice et du Commerce sur des puces détournées vers la Chine. Le secrétaire au Commerce Howard Lutnick témoigne devant le Congrès jeudi.",
+   "why": "Nvidia est le baromètre de l'IA en Bourse. Sa chute pèse sur tous les marchés.",
+   "sources": [
+    { "name": "BeInCrypto", "url": "https://beincrypto.com/nvidia-stock-2026-low-2-8-trillion/" },
+    { "name": "Boursorama (Reuters)", "url": "https://boursorama.com/bourse/actualites/les-marches-boursiers-asiatiques-rebondissent-a-l-approche-des-decisions-sur-les-taux-d-interet-et-du-test-de-nvidia-14bf538c3d873b9419548bdb218308fb" }
+   ]
+  },
+  {
+   "cat": "btp",
+   "title": "EPR2 : feu vert d'EDF, NGE dans le génie civil",
+   "summary": "Le conseil d'administration d'EDF a approuvé jeudi la décision finale d'investissement pour six réacteurs EPR2 à Penly, Gravelines et au Bugey. Deux conditions restent à lever : le feu vert de Bruxelles et la loi de finances 2027. Le contrat de génie civil, d'environ 12 milliards d'euros, est en cours de finalisation avec Vinci, Bouygues, Eiffage, NGE et Fayat. Le premier béton est prévu à Penly en mars 2029.",
+   "why": "C'est l'un des plus gros chantiers de France jusqu'aux années 2040. NGE fait partie du groupement.",
+   "sources": [
+    { "name": "Connaissance des énergies (AFP)", "url": "https://www.connaissancedesenergies.org/afp/nucleaire-edf-donne-son-feu-vert-financier-a-la-construction-des-six-premiers-reacteurs-epr2-261210" },
+    { "name": "LUSI", "url": "https://lusi-france.fr/gros-oeuvre-beton-8634-epr2-le-genie-civil-des-six-reacteurs-promis-au-groupement-vinci-bouygues-eiffage-nge-et-fayat" }
+   ]
+  },
+  {
+   "cat": "tech",
+   "title": "OpenAI lance GPT-6.3 Astra",
+   "summary": "OpenAI a présenté vendredi GPT-6.3 Astra, un mois après GPT-6.2. Un « mode persistant » lui permet de travailler seul plus de 24 heures sur un même problème. Il traite directement le son et la vidéo. Les prix ne changent pas et les limites d'usage sont triplées pour les abonnés.",
+   "why": "OpenAI cherche à ne pas se faire distancer par Anthropic. Le modèle reste classé « critique » en risque cyber.",
+   "sources": [
+    { "name": "Option Finance (AFP)", "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-11-openai-devoile-gpt-63-astra-capable-de-travailler-seul-plus-dun-jour.html" }
+   ]
+  },
+  {
+   "cat": "tech",
+   "title": "L'IGA encadre l'usage de l'IA dans ses rapports",
+   "summary": "La nouvelle charte de déontologie de l'Inspection générale de l'administration est parue au Journal officiel dimanche. Les inspecteurs peuvent utiliser l'IA pendant une mission, mais doivent vérifier ses résultats. La rédaction finale reste humaine et l'usage de l'outil doit être signalé.",
+   "why": "L'administration pose des règles d'usage de l'IA. Ce type de règle gagne aussi les services de contrôle de gestion et d'audit en entreprise.",
+   "sources": [
+    { "name": "Politique Matin", "url": "https://www.politiquematin.fr/inspection-generale-administration-charte-ia-rapports-decembre-2026" }
+   ]
+  },
+  {
+   "cat": "science",
+   "title": "Mounjaro : moins de décès par infection",
+   "summary": "Une étude publiée dans The BMJ compare le tirzépatide (Mounjaro) à la sitagliptine chez des diabétiques de type 2 en surpoids. Les patients sous tirzépatide ont 36 % de risque en moins d'être hospitalisés pour une infection, et jusqu'à 60 % de risque en moins d'en mourir. Il s'agit d'une étude observationnelle sur des données d'assurance américaines : elle montre un lien, pas une cause.",
+   "why": "Ces médicaments sont très utilisés. Leurs effets au-delà du poids intéressent de plus en plus les chercheurs.",
+   "sources": [
+    { "name": "ScienceDaily (TUM, Harvard)", "url": "https://www.sciencedaily.com/releases/2026/12/261210215149.htm" }
+   ]
+  },
+  {
+   "cat": "science",
+   "title": "Espace : l'ESA veut ses propres astronautes d'ici 2036",
+   "summary": "L'Agence spatiale européenne demande mardi à Rome le feu vert de ses 23 États membres pour préparer des vols habités lancés depuis l'Europe. L'objectif est une capacité opérationnelle en 2036. L'ESA demande de réaffecter 260 millions d'euros, dont 100 millions pour le transport d'équipage. Le coût total est estimé à environ 9 milliards d'euros.",
+   "why": "L'Europe dépend aujourd'hui des États-Unis pour envoyer ses astronautes. L'ISS doit fermer au début des années 2030.",
+   "sources": [
+    { "name": "Euronews", "url": "https://fr.euronews.com/2026/12/08/esa-veut-lancer-ses-astronautes-depuis-leurope-et-affirmer-son-autonomie-lunaire-et-martie" }
+   ]
+  },
+  {
+   "cat": "societe",
+   "title": "Île-de-France : dernier jour pour le ticket en carton",
+   "summary": "Ce lundi 14 décembre est le dernier jour où le ticket de métro en carton passe les portiques du métro, du RER et des trains franciliens. Aucun remboursement n'est prévu. Les tickets peuvent être échangés jusqu'au 14 janvier 2027 en guichet, cinq par jour maximum, sur un passe Navigo Easy à 2 euros.",
+   "why": "Des millions de voyageurs doivent passer au smartphone ou au passe Navigo. Les vieux tickets non échangés perdront toute valeur.",
+   "sources": [
+    { "name": "DéplacementsPros", "url": "https://www.deplacementspros.com/transport/en-ile-de-france-la-fin-du-ticket-de-metro-en-carton-c-est-lundi" }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Combien de motions de censure sont examinées ce lundi contre Sébastien Lecornu ?",
+   "options": ["Deux motions", "Trois motions", "Quatre motions", "Cinq motions"],
+   "answer": 2,
+   "explain": "La gauche a déposé quatre motions : deux sur les recettes de la Sécu, deux sur le budget de l'État."
+  },
+  {
+   "q": "À quel pourcentage les adhérents écologistes ont-ils approuvé l'accord avec LFI ?",
+   "options": ["67 %", "52 %", "75 %", "81 %"],
+   "answer": 0,
+   "explain": "67 % de oui, avec une participation de 75 %."
+  },
+  {
+   "q": "Quand est prévu le premier béton de l'EPR2 de Penly ?",
+   "options": ["Juin 2027", "Mars 2029", "Janvier 2031", "Octobre 2033"],
+   "answer": 1,
+   "explain": "EDF vise mars 2029 pour le premier béton, et une mise en service des six EPR2 entre 2038 et 2043."
+  }
+ ]
+}
