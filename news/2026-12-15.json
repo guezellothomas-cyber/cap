@@ -1,0 +1,286 @@
+{
+ "date": "2026-12-15",
+ "generatedAt": "2026-12-15T06:45:00+01:00",
+ "lede": "Le gouvernement Lecornu a survécu lundi à quatre motions de censure : les recettes des budgets de l'État et de la Sécu sont adoptées, et deux nouveaux 49.3 ont été engagés sur les dépenses. À Miami, le G20 se termine ce mardi, après un accord commercial signé avec le Vietnam et un dîner Trump-Xi prévu ce soir.",
+ "figures": [
+  {
+   "label": "CAC 40 (clôture du lundi 14 déc. 2026)",
+   "value": "8 216,08 pts",
+   "note": "-0,17 % sur la séance, dans l'attente des banques centrales. Stellantis a perdu 5,8 %.",
+   "source": "Euronext, MoneyVox"
+  },
+  {
+   "label": "S&P 500 (clôture du lundi 14 déc. 2026)",
+   "value": "6 984,58 pts",
+   "note": "-1,15 %. Le Nasdaq a perdu 1,18 % et le Dow Jones 1,01 %.",
+   "source": "HDFC Sky"
+  },
+  {
+   "label": "Brent (lundi 14 déc. 2026, soir)",
+   "value": "85,13 $",
+   "note": "+0,7 % sur la journée, avec les tensions dans le détroit d'Ormuz.",
+   "source": "Boursorama"
+  },
+  {
+   "label": "Euro / dollar (taux de référence BCE, 14 déc. 2026)",
+   "value": "1,0754 $",
+   "note": "Contre 1,0820 $ vendredi, soit -0,6 %.",
+   "source": "BCE via Libnanews"
+  },
+  {
+   "label": "Taux de dépôt de la BCE (au 14 déc. 2026)",
+   "value": "2,50 %",
+   "note": "Inchangé depuis octobre. Prochaine décision jeudi 17 décembre.",
+   "source": "Libnanews"
+  },
+  {
+   "label": "Inflation zone euro (novembre 2026, estimation)",
+   "value": "+3,7 % sur un an",
+   "note": "Après 4,0 % en octobre. L'énergie grimpe de 18,1 %.",
+   "source": "Eurostat via Libnanews"
+  },
+  {
+   "label": "Taux directeur de la Fed (au 14 déc. 2026)",
+   "value": "4,00-4,25 %",
+   "note": "Relevé de 0,25 point mercredi dernier.",
+   "source": "Libnanews"
+  }
+ ],
+ "items": [
+  {
+   "cat": "politique",
+   "title": "Budget 2027 : Lecornu survit à quatre motions de censure",
+   "summary": "Lundi, les députés ont rejeté les quatre motions de la gauche. Les meilleures n'ont obtenu que 172 et 166 voix, loin des 288 nécessaires. Le RN ne les a pas votées, car le gouvernement a renoncé à la désindexation partielle des retraites. Les parties « recettes » des budgets de l'État et de la Sécu sont donc adoptées.",
+   "why": "Le gouvernement a aussitôt engagé deux nouveaux 49.3 sur les dépenses. D'autres motions sont attendues cette semaine, mais le risque de chute recule.",
+   "sources": [
+    {
+     "name": "LCP",
+     "url": "https://lcp.fr/actualites/budget-2027-les-quatre-motions-de-censure-de-gauche-repoussees-deux-nouveaux-493"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://fr.euronews.com/2026/12/14/france-les-deux-premieres-motions-de-censure-du-jour-rejetees-par-les-deputes"
+    }
+   ]
+  },
+  {
+   "cat": "politique",
+   "title": "Présidentielle 2027 : Lisnard progresse, Philippe recule",
+   "summary": "Une moyenne de huit sondages publiée lundi place Marine Le Pen en tête avec 31,6 % au premier tour. Suivent Jean-Luc Mélenchon (18,5 %) et David Lisnard (14,8 %, +1,7 point en une semaine). Édouard Philippe tombe à 8,3 %. Il s'agit d'un calcul de Minute News, pas d'un sondage.",
+   "why": "La droite semble se regrouper derrière Lisnard. Un sondage reste une photo à un instant donné, pas une prévision.",
+   "sources": [
+    {
+     "name": "Minute News",
+     "url": "https://www.minutenews.fr/article/sondage-presidentielle-2027-david-lisnard-a-148-edouard-philippe-recule-a-83"
+    }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "Wall Street chute, la tech pèse",
+   "summary": "Lundi, le S&P 500 a perdu 1,15 % et le Nasdaq 1,18 %, après une hausse en début de séance. Les valeurs tech et financières ont reculé. Les investisseurs craignent le coût de l'IA, une inflation tenace et de nouvelles hausses de taux de la Fed. À Paris, le CAC 40 a fini en léger recul.",
+   "why": "La Fed prévoit encore deux hausses de taux en 2027. Des taux plus hauts renchérissent le crédit pour les entreprises et les ménages.",
+   "sources": [
+    {
+     "name": "HDFC Sky",
+     "url": "https://hdfcsky.com/news/us-markets-close-lower-as-dow-drops-494-points-and-nasdaq-falls-1-18percent-dec-15-2026"
+    },
+    {
+     "name": "Eurasia Business News",
+     "url": "https://eurasiabusinessnews.com/2026/12/14/stock-market-today-december-14-2026-wall-street-slips-as-oracle-earnings-and-anthropic-lockup-loom/"
+    }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "Avant la BCE, l'euro glisse encore",
+   "summary": "Le taux de référence de la BCE est tombé lundi à 1,0754 dollar pour un euro, contre 1,0820 vendredi. La BCE décide jeudi de ses taux, alors que l'inflation de la zone euro atteint 3,7 % en novembre. La Banque d'Angleterre se réunit aussi jeudi, la Banque du Japon les 17 et 18 décembre.",
+   "why": "Un euro faible rend le pétrole et les importations plus chers. Cela pousse la BCE à relever ses taux, ce qui pèse sur le crédit.",
+   "sources": [
+    {
+     "name": "Libnanews",
+     "url": "https://libnanews.com/marches-du-14-decembre-le-dollar-et-le-petrole-remontent/"
+    }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "G20 de Miami : Trump veut « en finir » avec l'Iran",
+   "summary": "Trump a ouvert lundi le G20 dans son golf du Doral. Il a dit vouloir un accord pour finir la guerre avec l'Iran et répété que Téhéran ne doit pas avoir l'arme nucléaire. L'Afrique du Sud n'est pas invitée, ni Zelensky. Les sessions sur le climat ont été retirées du programme.",
+   "why": "Une déclaration commune paraît peu probable. Le Royaume-Uni prendra la présidence du G20 le 1er janvier.",
+   "sources": [
+    {
+     "name": "3News",
+     "url": "https://3news.com/news/world/trump-g20-miami-opens"
+    },
+    {
+     "name": "Le Grand Continent",
+     "url": "https://legrandcontinent.eu/fr/2026/12/14/le-g20-souvre-au-doral-a-miami/"
+    }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "Iran : attaque au Koweït et pétroliers touchés à Ormuz",
+   "summary": "Les Gardiens de la révolution affirment avoir frappé lundi un centre de guidage de drones américains sur la base d'Ali Al Salem, au Koweït. La marine iranienne dit aussi que cinq pétroliers ont heurté des mines dans le détroit d'Ormuz. Le commandement américain avait démenti des affirmations similaires dimanche. Ces informations ne sont pas vérifiées de façon indépendante.",
+   "why": "Une grande partie du pétrole mondial passe par Ormuz. Chaque incident fait monter le Brent et donc les prix de l'énergie.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase"
+    },
+    {
+     "name": "The Media Line",
+     "url": "https://themedialine.org/headlines/president-trump-seeks-iran-deal-as-tehran-reports-5-tankers-ablaze-in-strait-of-hormuz/"
+    }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "Trump et le Vietnam signent un accord commercial",
+   "summary": "Trump et le président vietnamien To Lam ont signé lundi un accord au G20. Le Vietnam supprime ses droits de douane sur les produits américains et achète 2,6 milliards de dollars de produits agricoles. Il signe aussi 19,2 milliards de dollars de contrats, dont 20 Boeing 777-9. Le taux de droits de douane américain sur le Vietnam n'est pas encore fixé.",
+   "why": "Washington multiplie les accords bilatéraux. Trump doit aussi dîner avec Xi Jinping ce mardi, alors que la trêve commerciale avec la Chine expire le 10 janvier.",
+   "sources": [
+    {
+     "name": "AsiaOne (Reuters)",
+     "url": "https://www.asiaone.com/world/trump-vietnamese-president-lam-sign-trade-agreement-g20-summit"
+    },
+    {
+     "name": "Quartz",
+     "url": "https://fr.qz.com/trump-sign-vietnam-trade-deal-dine-xi-g20-121326"
+    }
+   ]
+  },
+  {
+   "cat": "entreprises",
+   "title": "Stellantis plonge encore en Bourse",
+   "summary": "L'action Stellantis a perdu 5,82 % lundi, à 2,92 euros. Le groupe va réduire la production dans neuf usines d'Amérique du Nord au premier trimestre 2027. Ses ventes aux États-Unis ont chuté de 19 % en novembre. Le titre a perdu 69 % depuis début 2026.",
+   "why": "Stellantis est un grand employeur industriel en France. Ses difficultés pèsent sur tout le secteur automobile et ses sous-traitants.",
+   "sources": [
+    {
+     "name": "MoneyVox",
+     "url": "https://www.moneyvox.fr/bourse/actualites/111714/cac-40-en-baisse-sortie-de-route-de-stellantis-le-journal-de-la-bourse-du-lundi-14-decembre-2026"
+    }
+   ]
+  },
+  {
+   "cat": "btp",
+   "title": "Logement : Nexity supprime 475 postes",
+   "summary": "Nexity, premier promoteur de France, va supprimer 475 postes, soit 27 % de ses effectifs en promotion. C'est son troisième plan en quatre ans. Ses réservations ont baissé de 17 % sur neuf mois. Sa directrice générale parle de la pire crise de la construction depuis la Seconde Guerre mondiale.",
+   "why": "Moins de logements lancés, c'est moins de chantiers pour le BTP. La filière prévoit une baisse qui continue en 2027.",
+   "sources": [
+    {
+     "name": "MoneyVox (AFP)",
+     "url": "https://moneyvox.fr/immobilier/actualites/111717/logement-la-crise-de-la-construction-s-amplifie-et-pousse-nexity-a-supprimer-475-postes"
+    }
+   ]
+  },
+  {
+   "cat": "btp",
+   "title": "Index BTP d'octobre publiés ce midi par l'Insee",
+   "summary": "L'Insee publie ce mardi à 12h les index du bâtiment (BT) et des travaux publics (TP) d'octobre 2026. Il publie aussi les coûts de production dans la construction du 3e trimestre. L'indice du coût du travail du 3e trimestre sort à 8h45.",
+   "why": "Les index BT et TP servent à réviser les prix des marchés de travaux. Ils comptent directement dans le suivi des contrats en contrôle de gestion.",
+   "sources": [
+    {
+     "name": "Presse Agence",
+     "url": "https://presseagence.fr/paris-conjoncture-dette-et-immobilier-le-calendrier-des-parutions-de-linsee-pour-la-mi-decembre/"
+    },
+    {
+     "name": "Insee, calendrier",
+     "url": "https://www.insee.fr/fr/information/5235017"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "title": "États-Unis : Trump impose l'IA contre les cyberattaques",
+   "summary": "Trump a signé le 11 décembre un mémorandum de sécurité nationale (NSPM-19). Les agences fédérales doivent recenser tous leurs systèmes exposés à Internet et les évaluer sous 90 jours. Elles doivent utiliser des outils d'IA pour se défendre. Aucun budget n'est prévu.",
+   "why": "Des pirates utilisent déjà l'IA pour accélérer leurs attaques. Les États cherchent à répondre avec les mêmes outils.",
+   "sources": [
+    {
+     "name": "Maryland Matters",
+     "url": "https://marylandmatters.org/2026/12/14/trump-directs-agencies-to-take-fast-action-on-cyber-gaps-in-response-to-ai-threats/"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "title": "Oracle : le cloud pour l'IA bondit de 146 %",
+   "summary": "Oracle a publié lundi un chiffre d'affaires trimestriel de 22,1 milliards de dollars, en hausse de 38 %. Son activité d'infrastructure cloud a bondi de 146 %, à 10 milliards. Mais sa trésorerie disponible est négative de 24,4 milliards sur le trimestre. Il prévoit 90 à 95 milliards de dollars d'investissements sur l'exercice.",
+   "why": "Oracle est un test pour la bulle de l'IA. La demande est forte, mais les dépenses énormes inquiètent les marchés.",
+   "sources": [
+    {
+     "name": "The Motley Fool",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/14/stock-market-today-dec-14-oracle-s-ai-revenue-surges-146-but-massive-spending-raises-questions/"
+    },
+    {
+     "name": "FinScans",
+     "url": "https://finscans.com/fr/news/2026/12/14/le-chiffre-daffaires-doracle-au-t2-atteint-221-milliards-2"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "title": "Deux trous noirs géants record dans l'Univers jeune",
+   "summary": "Des astronomes ont repéré deux trous noirs supermassifs séparés de seulement 570 années-lumière, à 11,8 milliards d'années-lumière de nous. C'est l'écart le plus serré jamais confirmé à cette époque. Le télescope X Chandra de la NASA a révélé le second, caché dans un nuage de gaz. Les résultats sont publiés dans The Astrophysical Journal.",
+   "why": "Cela aide à comprendre comment les galaxies fusionnent. Les deux trous noirs ne sont pas encore liés et pourraient mettre 2 milliards d'années à fusionner.",
+   "sources": [
+    {
+     "name": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261209235644.htm"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "title": "Maths : OpenAI dit avoir prouvé l'hypothèse de Riemann",
+   "summary": "OpenAI a publié le 12 décembre douze manuscrits produits par IA. Ils revendiquent des preuves de l'hypothèse de Riemann étendue et de la conjecture abc, deux grands problèmes ouverts. Un mathématicien du MIT a vérifié les preuves formelles avec le logiciel Lean, sans erreur détectée. Le résultat reste préliminaire : une relecture humaine complète n'a pas encore eu lieu.",
+   "why": "Si les preuves tiennent, ce serait une première historique pour l'IA en recherche. L'institut Clay rappelle qu'une vérification formelle ne suffit pas.",
+   "sources": [
+    {
+     "name": "Implicator",
+     "url": "https://www.implicator.ai/openai-releases-twelve-manuscripts-claiming-solutions-long/"
+    },
+    {
+     "name": "The Neuron",
+     "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-14-2026/"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Combien de voix fallait-il lundi pour faire tomber le gouvernement ?",
+   "options": [
+    "172 voix",
+    "288 voix",
+    "260 voix",
+    "130 voix"
+   ],
+   "answer": 1,
+   "explain": "Une motion de censure doit réunir la majorité absolue, soit 288 députés. La meilleure motion n'a obtenu que 172 voix."
+  },
+  {
+   "q": "Quel pays a signé lundi un accord commercial avec Trump au G20 ?",
+   "options": [
+    "L'Inde",
+    "Le Japon",
+    "L'Afrique du Sud",
+    "Le Vietnam"
+   ],
+   "answer": 3,
+   "explain": "Le Vietnam supprime ses droits de douane sur les produits américains et achète notamment 20 Boeing 777-9."
+  },
+  {
+   "q": "Combien de postes Nexity va-t-il supprimer ?",
+   "options": [
+    "475 postes",
+    "750 postes",
+    "120 postes",
+    "500 postes"
+   ],
+   "answer": 0,
+   "explain": "Nexity supprime 475 postes, soit 27 % de ses effectifs en promotion, face à la crise de la construction."
+  }
+ ]
+}
