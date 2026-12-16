@@ -1,0 +1,298 @@
+{
+ "date": "2026-12-16",
+ "generatedAt": "2026-12-16T06:50:00+01:00",
+ "lede": "Les députés votent aujourd'hui sur quatre nouvelles motions de censure contre le budget 2027, sans le soutien du RN. Les marchés reculent avant la BCE, qui devrait relever ses taux jeudi.",
+ "figures": [
+  {
+   "label": "CAC 40 (clôture du mardi 15 déc. 2026)",
+   "value": "8 124,02 pts",
+   "note": "-1,12 % sur la séance, quatrième baisse d'affilée. Environ -3 % en quatre séances.",
+   "source": "Option Finance"
+  },
+  {
+   "label": "Brent (15 déc. 2026, 18 h 51)",
+   "value": "83,24 $",
+   "note": "Contrat de février 2027, prix indicatif. Il était à 85,13 $ lundi soir.",
+   "source": "OilPriceAPI (ICE), Boursorama"
+  },
+  {
+   "label": "Taux de dépôt de la BCE (au 15 déc. 2026)",
+   "value": "2,50 %",
+   "note": "Le marché attend une hausse à 2,75 % jeudi 17 décembre.",
+   "source": "Club Patrimoine, Boursorama"
+  },
+  {
+   "label": "Inflation zone euro (dernier chiffre connu, déc. 2026)",
+   "value": "+3,7 % sur un an",
+   "note": "Jugée « trop élevée » par Emmanuel Moulin, gouverneur de la Banque de France.",
+   "source": "Club Patrimoine"
+  },
+  {
+   "label": "Indice ZEW allemand (attentes, déc. 2026)",
+   "value": "24",
+   "note": "Contre 35,6 en novembre et 30,8 attendus.",
+   "source": "Option Finance"
+  },
+  {
+   "label": "Salaires horaires en France (T3 2026, estimation provisoire)",
+   "value": "+2,5 % sur un an",
+   "note": "+2,8 % dans la construction. Résultats détaillés publiés le 15 décembre.",
+   "source": "Insee"
+  },
+  {
+   "label": "Déficit public visé pour 2027",
+   "value": "5 % du PIB",
+   "note": "Après 5,4 % attendus en 2026. La règle européenne fixe 3 %.",
+   "source": "Toute l'Europe"
+  }
+ ],
+ "items": [
+  {
+   "cat": "politique",
+   "title": "Budget 2027 : quatre motions de censure votées aujourd'hui",
+   "summary": "Les députés examinent dès 9 h quatre motions de censure. Elles visent les parties « dépenses » et l'ensemble des budgets de l'État et de la Sécurité sociale, après de nouveaux 49.3 de Sébastien Lecornu. Si elles sont rejetées, les textes partent au Sénat dans l'après-midi, puis reviennent le soir à l'Assemblée pour la lecture définitive.",
+   "why": "C'est l'avant-dernière étape du budget. L'adoption définitive est attendue vendredi 18 décembre, pour une promulgation avant le 31 décembre.",
+   "sources": [
+    {
+     "name": "PolitiqueMatin",
+     "url": "https://www.politiquematin.fr/budget-etat-2027-49-3-motions-censure-16-decembre"
+    },
+    {
+     "name": "Arab News en français (AFP)",
+     "url": "https://www.arabnews.fr/france/motions-de-censure-et-493-en-pagaille-le-calendrier-de-la-fin-du-marathon-budg%C3%A9taire-3000889"
+    }
+   ]
+  },
+  {
+   "cat": "politique",
+   "title": "Lundi, les motions sont restées loin des 288 voix",
+   "summary": "Lundi, les quatre motions de la gauche sur les parties « recettes » ont obtenu entre 125 et 172 voix. Il en faut 288 pour renverser le gouvernement. Le RN ne les a pas votées. Il met en avant le recul du gouvernement sur la désindexation partielle des pensions.",
+   "why": "Le RN tient le sort du gouvernement entre ses mains. Sans lui, la censure n'a aucune chance de passer.",
+   "sources": [
+    {
+     "name": "Toute l'Europe",
+     "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/budget-2027-sebastien-lecornu-surmonte-quatre-nouvelles-motions-de-censure-et-declenche-deux-nouveaux-49-3/"
+    },
+    {
+     "name": "Public Sénat",
+     "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-le-rn-nouveau-faiseur-de-roi-budgetaire-de-sebastien-lecornu"
+    }
+   ]
+  },
+  {
+   "cat": "politique",
+   "title": "Lecornu : « la crise financière est écartée »",
+   "summary": "Le Premier ministre estime que « la perspective d'une crise financière est, à cette heure, écartée ». Il assure que l'objectif d'un déficit public à 5 % du PIB en 2027 sera tenu. Pour y arriver, le gouvernement a ajouté 4 milliards d'euros d'économies à son projet initial.",
+   "why": "Un déficit plus bas limite la hausse des taux d'emprunt de l'État, qui pèse sur tout le financement de l'économie.",
+   "sources": [
+    {
+     "name": "LCP",
+     "url": "https://lcp.fr/actualites/budget-2027-la-perspective-d-une-crise-financiere-est-a-cette-heure-ecartee-se-felicite"
+    },
+    {
+     "name": "Toute l'Europe",
+     "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/budget-2027-sebastien-lecornu-surmonte-quatre-nouvelles-motions-de-censure-et-declenche-deux-nouveaux-49-3/"
+    }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "BCE : une hausse des taux attendue jeudi",
+   "summary": "La BCE doit relever son taux de dépôt de 0,25 point jeudi 17 décembre, à 2,75 %, selon le consensus. Pour la banque Vontobel, ce serait la dernière hausse du cycle. Les banques ont déjà durci leurs conditions de crédit et la demande de prêts immobiliers chute. Pablo Hernández de Cos doit succéder à Christine Lagarde en février.",
+   "why": "Un taux plus haut renchérit le crédit pour les ménages et les entreprises, BTP compris. Les projets financés par emprunt deviennent plus coûteux.",
+   "sources": [
+    {
+     "name": "Boursorama",
+     "url": "https://www.boursorama.com/bourse/actualites/bce-la-hausse-de-decembre-devrait-marquer-la-fin-du-cycle-de-resserrement-31685076bda792ffe27743b60034d566"
+    },
+    {
+     "name": "Club Patrimoine",
+     "url": "https://www.clubpatrimoine.com/contenus/taux-bce"
+    }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "Le CAC 40 aligne une quatrième baisse",
+   "summary": "La Bourse de Paris a perdu 1,12 % mardi, à 8 124 points. Le luxe a pesé, avec LVMH en baisse de 2,64 %. En Allemagne, le moral des investisseurs (indice ZEW) a chuté à 24 en décembre, contre 35,6 en novembre.",
+   "why": "Le recul du ZEW signale un ralentissement en Allemagne, premier partenaire commercial de la France.",
+   "sources": [
+    {
+     "name": "Option Finance",
+     "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-15-le-cac-40-aligne-quatre-baisses-la-bce-concentre-les-regards.html"
+    }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "L'Insee publie sa note de conjoncture ce matin",
+   "summary": "L'Insee présente à 9 h 30 sa note de conjoncture de décembre, avec ses prévisions pour les prochains trimestres. À midi, il publie aussi l'indice du coût de la construction (ICC) du 3e trimestre. Dernier repère connu : les salaires horaires du privé ont progressé de 2,5 % sur un an au 3e trimestre, et de 2,8 % dans la construction.",
+   "why": "Ces prévisions servent de base aux budgets des entreprises. L'ICC sert aussi à réviser certains loyers et contrats.",
+   "sources": [
+    {
+     "name": "Presse Agence (calendrier Insee)",
+     "url": "https://presseagence.fr/paris-conjoncture-dette-et-immobilier-le-calendrier-des-parutions-de-linsee-pour-la-mi-decembre/"
+    },
+    {
+     "name": "Insee",
+     "url": "https://www.insee.fr/fr/statistiques/9125971"
+    }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "Ukraine : un échange de 1 702 prisonniers de chaque côté",
+   "summary": "La Russie et l'Ukraine doivent échanger chacune plus de 1 700 prisonniers de guerre les 15 et 16 décembre, avec une médiation du Bélarus. C'est le plus grand échange depuis le début de l'invasion. Le Kremlin a aussi proposé des trêves au Nouvel An et à Noël orthodoxe.",
+   "why": "C'est un rare geste concret entre les deux camps. Il ne met pas fin aux combats.",
+   "sources": [
+    {
+     "name": "Havana Times (Democracy Now)",
+     "url": "https://havanatimes.org/news/international-news-briefs-for-tuesday-december-15-2026/"
+    },
+    {
+     "name": "WarHistory",
+     "url": "https://warhistory.org/maps/ukraine/2026-12-11/kremlin-says-putin-proposed-truces-along-the-whole-front-for-new-year-and-orthodox-christmas-which-trump-backed-and-a-prisoner-swap-on-15-16-december-putin-warns-over-threats-to-kaliningrad"
+    }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "Iran : menaces sur les bases américaines",
+   "summary": "Le responsable iranien Mohsen Rezaei menace de frapper toute base utilisée pour attaquer l'Iran. Il dit que l'Iran cherche à briser le blocus naval américain et pose sept conditions pour rouvrir le détroit d'Ormuz. Huit navires auraient heurté des mines dans le détroit.",
+   "why": "Une grande partie du pétrole mondial passe par Ormuz. Toute tension fait bouger le prix de l'énergie, donc l'inflation.",
+   "sources": [
+    {
+     "name": "Havana Times (Democracy Now)",
+     "url": "https://havanatimes.org/news/international-news-briefs-for-tuesday-december-15-2026/"
+    }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "Chine : un séisme fait au moins 62 morts",
+   "summary": "Un séisme a tué au moins 62 personnes et en a blessé plus de 150 dans la province du Gansu, au nord-ouest de la Chine. Des milliers de rescapés font face à des températures glaciales.",
+   "why": "Le froid réduit le temps disponible pour sauver les personnes coincées sous les décombres.",
+   "sources": [
+    {
+     "name": "Havana Times (Democracy Now)",
+     "url": "https://havanatimes.org/news/international-news-briefs-for-tuesday-december-15-2026/"
+    }
+   ]
+  },
+  {
+   "cat": "entreprises",
+   "title": "Abivax s'envole de 10,6 % en Bourse",
+   "summary": "La biotech française a bondi de 10,56 % mardi à Paris. Elle a présenté ses comptes : 1,037 milliard d'euros de trésorerie, de quoi tenir jusqu'à fin 2029. Elle prévoit de déposer d'ici fin 2026 sa demande d'autorisation aux États-Unis pour l'obéfazimod, contre la rectocolite hémorragique.",
+   "why": "Une trésorerie longue évite de lever des fonds en urgence. C'est un critère clé pour juger une biotech qui ne vend pas encore.",
+   "sources": [
+    {
+     "name": "Boursorama (AOF)",
+     "url": "https://www.boursorama.com/bourse/actualites/abivax-dans-le-vert-apres-son-point-d-activite-d508d3e830577aa25ead1e0e43f753cc"
+    },
+    {
+     "name": "Option Finance",
+     "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-15-le-cac-40-aligne-quatre-baisses-la-bce-concentre-les-regards.html"
+    }
+   ]
+  },
+  {
+   "cat": "btp",
+   "title": "Autoroutes : Vinci menace d'augmenter les péages",
+   "summary": "Vinci, premier concessionnaire autoroutier de France, évoque une hausse des péages si le budget 2027 alourdit la taxe sur l'exploitation des infrastructures de transport de longue distance. Le gouvernement propose de relever cette taxe.",
+   "why": "Le bras de fer entre l'État et les concessionnaires touche le coût du transport. Il pèse aussi sur l'avenir des concessions et des travaux qui y sont liés.",
+   "sources": [
+    {
+     "name": "Batiactu",
+     "url": "https://www.batiactu.com/edito/budget-2027-vinci-menace-augmenter-tarifs-peages-autoroutiers-76118.php"
+    }
+   ]
+  },
+  {
+   "cat": "btp",
+   "title": "Roissy : Ingérop sur le nouveau métro automatique",
+   "summary": "Le bureau d'ingénierie Ingérop a remporté deux contrats sur le nouveau système de transport automatique de l'aéroport Paris-CDG, pour le groupe ADP. Il travaillera avec Alstom et Chantiers modernes Construction, filiale de Vinci Construction.",
+   "why": "Les grands aéroports restent un gisement de chantiers d'infrastructures, alors que les commandes de travaux publics reculent.",
+   "sources": [
+    {
+     "name": "Batiactu",
+     "url": "https://www.batiactu.com/edito/ingerop-interviendra-sur-nouveau-systeme-transport-76120.php"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "title": "Corée du Sud : une IA gratuite pour tous les citoyens",
+   "summary": "Le service public « IA pour tous » devait ouvrir le 15 décembre en Corée du Sud. Il est porté par trois alliances menées par SK Telecom, Kakao et KT. Chaque alliance doit utiliser au moins 50 % de modèles coréens. Le gouvernement dit atteindre près de 90 % du niveau des IA étrangères payantes, sans méthode publiée pour le vérifier.",
+   "why": "C'est un test grandeur nature d'IA « souveraine ». Il pourrait inspirer l'Europe face aux modèles américains et chinois.",
+   "sources": [
+    {
+     "name": "INSIDE",
+     "url": "https://www.inside.com.tw/article/43064-south-korea-free-public-ai-service-december-15-skt-kt-kakao"
+    },
+    {
+     "name": "Next",
+     "url": "https://next.ink/253678/en-coree-du-sud-lia-generative-bientot-erigee-en-service-public/"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "title": "Espace : le télescope Roman photographie Orion",
+   "summary": "La NASA a dévoilé l'une des premières images du télescope spatial Nancy Grace Roman : la nébuleuse d'Orion. Il lui a fallu une dizaine d'heures, là où d'autres télescopes auraient mis des semaines. L'image montre des étoiles en formation, des disques où naissent des planètes et des naines brunes. Les opérations scientifiques complètes doivent commencer d'ici le 1er janvier 2027.",
+   "why": "Roman peut cartographier de grandes zones du ciel très vite. Il doit aider à étudier l'énergie noire et les exoplanètes.",
+   "sources": [
+    {
+     "name": "NASA",
+     "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "title": "Maladie de Rendu-Osler : un anticancéreux réduit les saignements",
+   "summary": "Un essai de phase 2 mené par Mass General Brigham, publié dans The Lancet Haematology, montre que le bevacizumab réduit les saignements et l'anémie chez des patients atteints de télangiectasie hémorragique héréditaire. Cette maladie génétique provoque des saignements répétés. Il s'agit d'un essai intermédiaire, qui doit encore être confirmé à plus grande échelle.",
+   "why": "Les traitements de cette maladie rare sont limités. Un médicament déjà connu pourrait être utilisé plus vite qu'une molécule nouvelle.",
+   "sources": [
+    {
+     "name": "Brightsurf (revue des publications du 14 décembre)",
+     "url": "https://www.brightsurf.com/archive/2026/december/14"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Combien de voix faut-il pour faire adopter une motion de censure à l'Assemblée ?",
+   "options": [
+    "172 voix",
+    "250 voix",
+    "288 voix",
+    "310 voix"
+   ],
+   "answer": 2,
+   "explain": "Il faut la majorité absolue des 577 députés, soit 288 voix. Lundi, les motions ont obtenu au mieux 172 voix."
+  },
+  {
+   "q": "À quel niveau la BCE devrait-elle porter son taux de dépôt jeudi ?",
+   "options": [
+    "2,75 %",
+    "2,25 %",
+    "3,00 %",
+    "2,50 %"
+   ],
+   "answer": 0,
+   "explain": "Le consensus attend une hausse de 0,25 point, de 2,50 % à 2,75 %."
+  },
+  {
+   "q": "Quels groupes portent le service public d'IA gratuit lancé en Corée du Sud ?",
+   "options": [
+    "Samsung, LG et Hyundai",
+    "Naver, Coupang et SK Hynix",
+    "Samsung, Naver et LG",
+    "SK Telecom, Kakao et KT"
+   ],
+   "answer": 3,
+   "explain": "Trois alliances menées par SK Telecom, Kakao et KT ont été choisies en août pour lancer le service."
+  }
+ ]
+}
