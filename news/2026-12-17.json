@@ -1,0 +1,262 @@
+{
+ "date": "2026-12-17",
+ "generatedAt": "2026-12-17T06:40:00+01:00",
+ "lede": "La BCE devrait relever ses taux ce jeudi, alors que l'Insee prévoit une économie française presque à l'arrêt début 2027. À l'Assemblée, Sébastien Lecornu a déclenché les deux derniers 49.3 et les budgets 2027 devraient être adoptés vendredi.",
+ "figures": [
+  {
+   "label": "CAC 40 (clôture du mercredi 16 déc. 2026)",
+   "value": "8 012,95 pts",
+   "note": "-1,37 % sur la séance, cinquième baisse d'affilée",
+   "source": "Boursorama (AFP)"
+  },
+  {
+   "label": "Taux de dépôt de la BCE (avant la réunion du 17 déc. 2026)",
+   "value": "2,50 %",
+   "note": "Une hausse à 2,75 % est attendue ce jeudi",
+   "source": "BCE / Allnews (AWP)"
+  },
+  {
+   "label": "Inflation zone euro (novembre 2026)",
+   "value": "+3,7 % sur un an",
+   "note": "Après 4,0 % en octobre, la cible de la BCE est 2 %",
+   "source": "Eurostat, via Allnews"
+  },
+  {
+   "label": "Croissance France 2026 (prévision Insee du 16 déc. 2026)",
+   "value": "+0,2 %",
+   "note": "Contre 0,4 % prévu en septembre",
+   "source": "Insee, via Moneyvox"
+  },
+  {
+   "label": "Brent (clôture du 16 déc. 2026)",
+   "value": "86,18 $",
+   "note": "+3,6 % après une baisse des stocks américains et des attaques de pétroliers",
+   "source": "Eurasia Business News"
+  },
+  {
+   "label": "Taux d'emprunt de la France à 10 ans (16 déc. 2026)",
+   "value": "4,46 %",
+   "note": "Contre 4,40 % la veille",
+   "source": "Boursorama (AFP)"
+  },
+  {
+   "label": "PMI composite zone euro (flash, déc. 2026)",
+   "value": "51,3",
+   "note": "Après 51,7 en novembre, 52 était attendu",
+   "source": "S&P Global, via Boursorama"
+  }
+ ],
+ "items": [
+  {
+   "cat": "politique",
+   "title": "Budget 2027 : les quatre motions de censure de mercredi rejetées",
+   "summary": "Mercredi, l'Assemblée a rejeté quatre motions de censure de la gauche. Sur le budget de la Sécu, elles ont obtenu 145 et 169 voix. Sur le budget de l'État, 134 et 167 voix. Il en fallait 288 pour faire tomber le gouvernement.",
+   "why": "Sans les voix du RN, la gauche ne peut pas renverser Sébastien Lecornu. Les deux budgets sont donc considérés comme adoptés en nouvelle lecture.",
+   "sources": [
+    {
+     "name": "LCP",
+     "url": "https://lcp.fr/actualites/budget-2027-les-quatre-motions-de-censure-rejetees-deux-nouveaux-493-attendus-ce-soir"
+    }
+   ]
+  },
+  {
+   "cat": "politique",
+   "title": "Lecornu déclenche les deux derniers 49.3, adoption attendue vendredi",
+   "summary": "Mercredi soir, le Premier ministre a engagé deux nouveaux 49.3, les sixième et septième en deux semaines. Les textes ont fait un aller-retour rapide au Sénat avant de revenir à l'Assemblée en lecture définitive. La gauche doit déposer de nouvelles motions, examinées vendredi. Les textes iront ensuite au Conseil constitutionnel.",
+   "why": "Si les motions échouent vendredi, la France aura un budget voté avant la fin de l'année.",
+   "sources": [
+    {
+     "name": "LCP",
+     "url": "https://lcp.fr/actualites/budget-2027-sebastien-lecornu-declenche-les-deux-derniers-493-de-la-sequence-budgetaire"
+    }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "BCE : une troisième hausse des taux attendue ce jeudi",
+   "summary": "La BCE devrait relever ses taux de 0,25 point ce jeudi. Son taux de dépôt passerait de 2,50 % à 2,75 %, après des hausses en juin et en septembre. L'inflation a reculé à 3,7 % en novembre mais reste loin de la cible de 2 %. C'est l'avant-dernière réunion de Christine Lagarde, qui part en février.",
+   "why": "Une hausse des taux renchérit le crédit pour les ménages, les entreprises et l'État. Les nouvelles prévisions de la BCE, jusqu'en 2029, seront aussi publiées.",
+   "sources": [
+    {
+     "name": "Allnews",
+     "url": "https://allnews.ch/node/162905"
+    }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "Insee : une « morosité persistante » début 2027",
+   "summary": "L'Insee abaisse sa prévision de croissance pour 2026 à 0,2 %, contre 0,4 % en septembre. Après un rebond de 0,3 % au quatrième trimestre, le PIB ne progresserait que de 0,1 % par trimestre au premier semestre 2027. Près de 120 000 emplois salariés privés seraient perdus en un an et le chômage atteindrait 8,5 % mi-2027. L'inflation reviendrait à 2,5 % en juin 2027.",
+   "why": "La prévision du gouvernement pour 2027, 0,5 % de croissance, reste possible selon l'Insee, mais exige une nette accélération au second semestre. Le budget repose sur ce chiffre.",
+   "sources": [
+    {
+     "name": "Moneyvox",
+     "url": "https://www.moneyvox.fr/votre-argent/actualites/111755/insee-prevoit-une-morosite-persistante-de-economie-francaise-debut-2027"
+    }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "Le CAC 40 recule pour la cinquième séance d'affilée",
+   "summary": "La Bourse de Paris a perdu 1,37 % mercredi, à 8 012,95 points. L'indice PMI de la zone euro a ralenti à 51,3 en décembre, sous les attentes. Le taux d'emprunt de la France à 10 ans est monté à 4,46 %. À New York, Wall Street a en revanche rebondi, porté par la tech.",
+   "why": "Les investisseurs craignent que la BCE serre trop la vis alors que la croissance ralentit. Le seuil des 8 000 points est tout proche.",
+   "sources": [
+    {
+     "name": "Boursorama (AFP)",
+     "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-recule-nettement-entre-ralentissement-economique-et-bce-413847429fcce6e28d643112e274838d"
+    },
+    {
+     "name": "Eurasia Business News",
+     "url": "https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/"
+    }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "UE : un pas de plus vers l'adhésion de l'Ukraine",
+   "summary": "Réunis en sommet à Bruxelles, les Vingt-Sept ont accepté d'ouvrir tous les chapitres de négociation avec l'Ukraine d'ici la fin 2026, selon Ursula von der Leyen. Les vetos de la Hongrie et de la Slovaquie ont été levés. Volodymyr Zelensky est brièvement intervenu devant les dirigeants. Le financement de l'aide à Kiev sera discuté lors d'un sommet fin janvier.",
+   "why": "L'Ukraine vise une adhésion d'ici 2030. L'ouverture des chapitres est une étape clé, même si le chemin reste long.",
+   "sources": [
+    {
+     "name": "Afreeque (d'après Le Monde)",
+     "url": "https://afreeque.com/fr/news/l-ue-avance-vers-une-possible-adhesion-de-l-ukraine"
+    },
+    {
+     "name": "Spécial Défense",
+     "url": "https://specialdefense.over-blog.com/2026/12/en-direct-guerre-en-ukraine-les-dirigeants-europeens-reunis-en-sommet-a-bruxelles-font-a-nouveau-front-commun-avec-volodymyr-zelensky.html"
+    }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "Iran : Téhéran veut briser le blocus américain",
+   "summary": "Donald Trump a menacé de frapper à nouveau si l'Iran relance des activités nucléaires sur le site souterrain de Pickaxe Mountain. Côté iranien, Mohsen Rezaï affirme que l'état-major a donné un premier ordre pour briser le blocus naval américain, selon Reuters. Un méthanier qatari a été touché le 14 décembre au large d'Oman, sans blessés.",
+   "why": "Les tensions dans le détroit d'Ormuz font monter le pétrole. Le Brent a gagné plus de 3 % mercredi.",
+   "sources": [
+    {
+     "name": "Tunisie Numérique",
+     "url": "https://www.tunisienumerique.com/iran-etats-unis-blocus-ormuz-trump-16-decembre-2026/"
+    }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "Philippines : le Sénat vote sur la destitution de Sara Duterte",
+   "summary": "Le Sénat philippin se prononce ce jeudi sur la destitution de la vice-présidente Sara Duterte, accusée d'enrichissement inexpliqué. Des sénateurs affirment qu'elle a perçu au moins 817 millions de pesos sans en justifier la source. Il faut au moins 14 votes de culpabilité. Elle nie et dénonce une manœuvre pour l'écarter de la présidentielle de 2028.",
+   "why": "Sara Duterte est en tête des sondages pour 2028. Une destitution changerait la course présidentielle.",
+   "sources": [
+    {
+     "name": "Boursorama (AFP)",
+     "url": "https://boursorama.com/actualite-economique/actualites/philippines-le-senat-se-prononce-sur-la-destitution-de-la-vice-presidente-sara-duterte-01e711ebf5d0ebb0d8a849b318ff3725"
+    }
+   ]
+  },
+  {
+   "cat": "entreprises",
+   "title": "Stellantis chute encore, -17 % depuis lundi",
+   "summary": "L'action Stellantis a perdu 8,99 % mercredi à Paris et 16,90 % depuis lundi. Le groupe va arrêter temporairement la production dans neuf usines en Amérique du Nord, de janvier à mars, pour réduire ses stocks. Sa valeur en Bourse est passée sous celle de Renault.",
+   "why": "Stellantis est l'un des premiers employeurs industriels d'Europe. Ses difficultés aux États-Unis pèsent sur toute la filière auto.",
+   "sources": [
+    {
+     "name": "Boursorama (AFP)",
+     "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-recule-nettement-entre-ralentissement-economique-et-bce-413847429fcce6e28d643112e274838d"
+    },
+    {
+     "name": "Stock Analysis",
+     "url": "https://stockanalysis.com/news/stellantis-idles-nine-north-american-plants/"
+    }
+   ]
+  },
+  {
+   "cat": "btp",
+   "title": "Matériaux de construction : une sixième année de crise en 2027",
+   "summary": "Selon l'Unicem, la production de granulats baisserait d'environ 4 % en 2026, sous les 300 millions de tonnes. Le béton prêt à l'emploi reculerait de 3,5 %. En 2027, les granulats perdraient encore 2 à 3 % et le béton se stabiliserait. Les travaux publics, déjà en baisse de 8 % en 2026, reculeraient encore d'environ 7 %.",
+   "why": "Les matériaux sont un bon thermomètre des chantiers. La baisse touche surtout les travaux publics, freinés par les budgets serrés des collectivités.",
+   "sources": [
+    {
+     "name": "Batiweb",
+     "url": "https://batiweb.com/actualites/conjoncture/materiaux-construction-previsions-2027-49785"
+    },
+    {
+     "name": "FNTP",
+     "url": "https://www.fntp.fr/previsions-2027-vers-un-nouveau-choc-dactivite-pour-les-travaux-publics/"
+    }
+   ]
+  },
+  {
+   "cat": "btp",
+   "title": "Artisans du bâtiment : la Capeb propose une loi en 10 mesures",
+   "summary": "La Capeb a présenté un pacte de relance sous forme de proposition de loi. Elle demande de baisser la TVA sur la rénovation des logements de 10 % à 5,5 % pendant deux ans. Elle veut aussi limiter la sous-traitance à deux rangs dans les marchés publics de travaux. Selon elle, 45 000 emplois ont été perdus en trois ans.",
+   "why": "Les artisans pèsent lourd dans le bâtiment. Leurs demandes visent le prix des travaux et l'accès aux marchés publics.",
+   "sources": [
+    {
+     "name": "Batiweb",
+     "url": "https://batiweb.com/actualites/legislation/capeb-pacte-relance-artisanat-batiment-49779"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "title": "Quatre États américains attaquent les géants de l'IA en justice",
+   "summary": "Le Rhode Island, le Kentucky, le New Hampshire et le Nouveau-Mexique ont saisi un tribunal fédéral. Ils visent OpenAI, Meta, Anthropic, Google, SpaceX et des entreprises chinoises comme DeepSeek et Alibaba. Ils demandent de suspendre les modèles jugés à haut risque jusqu'à l'accord d'un contrôleur indépendant, et de consacrer 10 % de la puissance de calcul à la sécurité. Ils ne réclament pas d'argent.",
+   "why": "C'est une tentative inédite d'encadrer l'IA par les tribunaux. Le juge doit d'abord dire si la plainte est recevable.",
+   "sources": [
+    {
+     "name": "PBS NewsHour (AP)",
+     "url": "https://www.pbs.org/newshour/nation/4-states-sue-ai-companies-for-more-safety-measures-before-high-risk-technology-is-released"
+    },
+    {
+     "name": "Pandia",
+     "url": "https://pandia.pro/actualite/quatre-etats-demandent-de-suspendre-openai-et-meta-un-juge-devra-decider-si-les-ia-sont-sures/"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "title": "Neurosciences : 25 000 neurones de souris cartographiés un par un",
+   "summary": "Une équipe du Cold Spring Harbor Laboratory a reconstruit plus de 25 000 neurones individuels dans tout le cerveau de souris adulte. L'étude est publiée dans Nature. Les données sont en libre accès pour d'autres chercheurs. Les pistes pour l'autisme ou Alzheimer restent des perspectives, pas des résultats.",
+   "why": "Comprendre comment les neurones sont câblés est une base pour étudier les maladies du cerveau. Le travail porte sur la souris, pas sur l'humain.",
+   "sources": [
+    {
+     "name": "Neuroscience News",
+     "url": "https://neurosciencenews.com/25000-neuron-brain-map-32491/"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Quel niveau de taux de dépôt la BCE devrait-elle atteindre ce jeudi ?",
+   "options": [
+    "2,25 %",
+    "2,50 %",
+    "2,75 %",
+    "3,00 %"
+   ],
+   "answer": 2,
+   "explain": "Une hausse de 0,25 point porterait le taux de dépôt de 2,50 % à 2,75 %."
+  },
+  {
+   "q": "Quelle croissance l'Insee prévoit-il désormais pour la France en 2026 ?",
+   "options": [
+    "0,2 %",
+    "0,4 %",
+    "0,5 %",
+    "0,8 %"
+   ],
+   "answer": 0,
+   "explain": "L'Insee a abaissé sa prévision à 0,2 %, contre 0,4 % en septembre."
+  },
+  {
+   "q": "Combien d'usines Stellantis va-t-il arrêter temporairement en Amérique du Nord ?",
+   "options": [
+    "Cinq usines",
+    "Sept usines",
+    "Douze usines",
+    "Neuf usines"
+   ],
+   "answer": 3,
+   "explain": "Neuf usines aux États-Unis, au Canada et au Mexique seront à l'arrêt par périodes entre janvier et mars."
+  }
+ ]
+}
