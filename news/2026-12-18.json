@@ -1,0 +1,176 @@
+{
+ "date": "2026-12-18",
+ "generatedAt": "2026-12-18T06:40:00+01:00",
+ "lede": "La BCE a relevé ses taux pour la troisième fois de l'année, à 2,75 %, face à un choc énergétique qui dure. Les budgets 2027 doivent être adoptés définitivement ce vendredi, après le rejet attendu de quatre dernières motions de censure.",
+ "figures": [
+  { "label": "Taux de dépôt de la BCE (décision du 17 déc. 2026)", "value": "2,75 %", "note": "+0,25 point, effectif le 23 décembre. Troisième hausse en 2026", "source": "BCE, via Économie Matin" },
+  { "label": "Prévision d'inflation zone euro pour 2027 (BCE, 17 déc. 2026)", "value": "3,1 %", "note": "Contre 2,5 % prévu en septembre. Retour à 2 % attendu en 2029", "source": "BCE, via Économie Matin" },
+  { "label": "CAC 40 (clôture du jeudi 17 déc. 2026)", "value": "8 074,45 pts", "note": "+0,77 %, fin d'une série de cinq baisses", "source": "Boursorama (AFP)" },
+  { "label": "Taux d'emprunt de la France à 10 ans (17 déc. 2026)", "value": "4,53 %", "note": "Contre 4,46 % la veille", "source": "Boursorama" },
+  { "label": "Brent (jeudi 17 déc. 2026, matin)", "value": "87,79 $", "note": "+1,9 % après +3,6 % la veille, sur fond d'attaques de pétroliers", "source": "Euronews (Reuters)" },
+  { "label": "Climat des affaires en France (Insee, déc. 2026)", "value": "95,1", "note": "+0,8 point sur un mois, toujours sous la moyenne de 100", "source": "Insee, via Devizu" },
+  { "label": "Inflation aux États-Unis (novembre 2026)", "value": "+3,7 % sur un an", "note": "Les prix baissent légèrement sur un mois (-0,08 %)", "source": "BLS, via Idéal Investisseur" }
+ ],
+ "items": [
+  {
+   "cat": "politique",
+   "title": "Budgets 2027 : dernier jour avant l'adoption définitive",
+   "summary": "Les députés examinent ce vendredi à 16 h quatre dernières motions de censure, déposées par le PS, LFI, les Écologistes et les communistes. Le RN ne censurera pas. Leur rejet vaudra adoption définitive des budgets de l'État et de la Sécu. Le gouvernement aura utilisé sept fois le 49.3 en moins de deux semaines.",
+   "why": "La France évite une loi spéciale pour la nouvelle année, une première depuis la dissolution de 2024. Le déficit visé reste à 5 % du PIB, avec 47 milliards d'euros d'économies et une croissance 2027 revue à 0,5 %.",
+   "sources": [
+    { "name": "Bourse Direct (AFP)", "url": "https://www.boursedirect.fr/fr/actualites/categorie/economie/budgets-lecornu-a-l-heure-du-denouement-et-un-parlement-deja-en-campagne-afp-99dee5f13a465b9d5a08e9846819dbd43aadeb9b" },
+    { "name": "Boursorama", "url": "https://www.boursorama.com/actualite-economique/actualites/france-lecornu-engage-la-responsabilite-du-gouvernement-sur-le-budget-2027-1549b9ede0c40acb87c13b0aacac524c" }
+   ]
+  },
+  {
+   "cat": "politique",
+   "title": "Le « devoir conjugal » supprimé : vote final au Sénat",
+   "summary": "Le Sénat a adopté jeudi le texte de compromis qui met fin au « devoir conjugal ». L'article 215 du Code civil précisera que la vie commune n'oblige pas les époux à avoir des relations sexuelles. Les règles du divorce pour faute ne changent pas. L'Assemblée avait voté le même texte le 9 décembre.",
+   "why": "La France avait été condamnée en 2025 par la Cour européenne des droits de l'homme sur ce point. La loi doit encore être publiée au Journal officiel.",
+   "sources": [
+    { "name": "Politique Matin", "url": "https://www.politiquematin.fr/fin-devoir-conjugal-vote-definitif-17-decembre-2026" },
+    { "name": "Public Sénat", "url": "https://www.publicsenat.fr/actualites/societe/la-proposition-de-loi-mettant-fin-au-devoir-conjugal-en-passe-detre-definitivement-adoptee-par-le-parlement" }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "La BCE remonte ses taux à 2,75 %",
+   "summary": "La BCE a relevé jeudi ses trois taux directeurs de 0,25 point. Le taux de dépôt passe à 2,75 % et le taux de refinancement à 2,90 %. Elle explique que le choc énergétique commencé en mars dure plus que prévu. Elle prévoit désormais 3,1 % d'inflation en 2027 dans la zone euro, contre 2,5 % en septembre.",
+   "why": "Des taux plus hauts renchérissent le crédit pour les ménages, les entreprises et l'État. Pour le BTP, cela pèse sur les emprunts immobiliers et donc sur la demande de logements.",
+   "sources": [
+    { "name": "Économie Matin", "url": "https://www.economiematin.fr/bce-hausse-taux-directeurs-inflation-credit-2027" },
+    { "name": "Euronews", "url": "https://fr.euronews.com/2026/12/17/la-bce-releve-ses-taux-pour-la-troisieme-fois-en-2026-face-au-choc-energetique" }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "Bourse : les puces relancent le CAC 40",
+   "summary": "Le CAC 40 a gagné 0,77 % jeudi, à 8 074,45 points, après cinq séances de baisse. Soitec (+11,25 %) et STMicroelectronics (+7,91 %) ont mené la hausse. Les valeurs de semi-conducteurs ont profité du projet de financement d'Anthropic pour acheter des puces Nvidia et de l'annonce de Samsung, qui porte jusqu'à 133 milliards de dollars ses investissements dans les puces au Texas.",
+   "why": "Le marché reste très sensible aux annonces liées à l'IA. Le taux d'emprunt français à 10 ans est monté à 4,53 % le même jour.",
+   "sources": [
+    { "name": "Boursorama (AFP)", "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-finit-en-hausse-entre-ia-et-bce-7b59269c9ee0fe7a47c1c1afa2fb6e22" },
+    { "name": "BFM Bourse", "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-en-attendant-l-issue-de-la-reunion-de-la-bce-le-cac-40-gagne-du-terrain-les-semi-conducteurs-sont-propulses-par-anthropic-1175862.html" },
+    { "name": "Quartz", "url": "https://fr.qz.com/samsung-texas-chip-fabs-133-billion-investment-121626" }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "Philippines : Sara Duterte destituée par le Sénat",
+   "summary": "Le Sénat philippin a reconnu jeudi la vice-présidente Sara Duterte coupable d'enrichissement inexpliqué, par 15 voix contre 4. Elle est accusée d'avoir accumulé plus de 817 millions de pesos (environ 12,7 millions de dollars) sans justification. Elle perd son poste et ne pourra plus jamais exercer de fonction publique. Elle nie toute faute.",
+   "why": "C'est le plus haut responsable jamais destitué aux Philippines. Cette inéligibilité lui ferme la porte de la présidentielle de 2028.",
+   "sources": [
+    { "name": "PBS NewsHour (AP)", "url": "https://www.pbs.org/newshour/world/philippine-senators-remove-vice-president-sara-duterte-from-office-over-unexplained-wealth" },
+    { "name": "ABC News", "url": "https://www.abc.net.au/news/2026-12-17/philippines-vice-president-sara-duterte-impeachment-vote/107509604" },
+    { "name": "Rolling Stone Philippines", "url": "https://rollingstonephilippines.com/state-of-affairs/philippine-politics/vp-sara-duterte-loses-vp-seat-2028-presidency/" }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "Pétroliers attaqués du Golfe à la mer Rouge",
+   "summary": "Au moins quatre pétroliers ont été visés mercredi. Deux ont été frappés par des drones près du port irakien de Bassora. Un pétrolier lié à l'Arabie saoudite a coulé au large de Djibouti, avec sept disparus. Les Gardiens de la révolution iraniens affirment que quatre pétroliers ont pris feu dans le détroit d'Ormuz, ce que Reuters n'a pas pu vérifier.",
+   "why": "Ces attaques font remonter le pétrole : le Brent a pris 3,6 % mercredi puis 1,9 % jeudi matin. L'énergie est justement la raison de la hausse des taux de la BCE.",
+   "sources": [
+    { "name": "Euronews (Reuters)", "url": "https://fr.euronews.com/2026/12/17/prix-du-petrole-en-hausse-attaques-de-tankers-ravivent-les-craintes-doffre" }
+   ]
+  },
+  {
+   "cat": "entreprises",
+   "title": "CGI veut racheter Aubay pour 80 € par action",
+   "summary": "Le groupe canadien de services informatiques CGI va lancer une offre amicale sur l'ESN française Aubay, à 80 € par action. Cela représente une prime de 42,6 %. Les fondateurs et dirigeants, qui détiennent 44,3 % du capital, se sont engagés à apporter leurs titres. L'action Aubay a bondi de près de 40 % jeudi.",
+   "why": "Plus de 9 500 salariés d'Aubay rejoindraient CGI. L'opération doit être finalisée au 2e trimestre 2027, sous réserve des autorisations.",
+   "sources": [
+    { "name": "Boursorama (Zonebourse)", "url": "https://www.boursorama.com/bourse/actualites/cgi-va-deposer-une-opa-volontaire-sur-aubay-b3b7f605050d12384e201e6735962b01" },
+    { "name": "MoneyVox", "url": "https://www.moneyvox.fr/bourse/actualites/111784/cac-40-en-hausse-oreal-carry-trade-le-journal-de-la-bourse-du-jeudi-17-decembre-2026" }
+   ]
+  },
+  {
+   "cat": "entreprises",
+   "title": "L'Oréal entre au capital d'Armani",
+   "summary": "L'Oréal a acheté 10 % du groupe Giorgio Armani, comme le prévoyait le testament du couturier mort en 2025. EssilorLuxottica prend 2 % et des héritiers 3 %. L'Oréal fabrique les parfums et cosmétiques Armani depuis 1988, sous une licence prolongée jusqu'en 2050.",
+   "why": "L'Oréal sécurise une marque clé de sa division Luxe, environ 1,5 milliard d'euros de ventes selon HSBC. L'action a pourtant reculé de 1,57 % jeudi.",
+   "sources": [
+    { "name": "Boursorama (AFP)", "url": "https://www.boursorama.com/bourse/actualites/l-oreal-continue-a-rapprocher-luxe-et-beaute-en-entrant-dans-armani-3b9adc95f00d9b3eaba5d0f69d5583c9" }
+   ]
+  },
+  {
+   "cat": "btp",
+   "title": "Loi logement : l'Assemblée vote un texte de compromis",
+   "summary": "Les députés ont adopté le 16 décembre en nouvelle lecture le projet de loi de relance et de décentralisation du logement, par 239 voix contre 54 et 122 abstentions. Le texte assouplit les contraintes du diagnostic de performance énergétique (DPE), tout en gardant un calendrier de rénovation. Les acteurs du secteur ont salué l'esprit constructif des débats.",
+   "why": "Le texte vise 400 000 logements construits par an. Pour un secteur du bâtiment en difficulté, c'est un signal attendu. La suite de la procédure reste à suivre.",
+   "sources": [
+    { "name": "Batiactu", "url": "https://www.batiactu.com/edito/projet-loi-logement-deputes-s-accordent-voter-un-texte-84719.php" },
+    { "name": "Poligraph (scrutin n° 10502)", "url": "https://poligraph.fr/parlement/votes/2026-12-16-scrutin-10502-l-ensemble-du-projet-de-loi-visant-la-relance-et-la" },
+    { "name": "Batiweb", "url": "https://www.batiweb.com/actualites/legislation/projet-loi-relance-logement-adopte-assemblee-49669" }
+   ]
+  },
+  {
+   "cat": "btp",
+   "title": "Insee : le moral du bâtiment remonte un peu",
+   "summary": "Le climat des affaires dans le bâtiment passe à 94,9 en décembre, contre 93,9 en novembre. Les carnets de commandes se redressent légèrement après trois mois de baisse. Mais les chefs d'entreprise s'attendent à une activité encore plus faible dans les prochains mois. Tous secteurs confondus, le climat des affaires monte à 95,1.",
+   "why": "Les indicateurs restent sous leur moyenne de long terme (100). Les entreprises du BTP ne voient pas encore de vraie reprise.",
+   "sources": [
+    { "name": "Insee", "url": "https://www.insee.fr/fr/statistiques/9200336" },
+    { "name": "Devizu", "url": "https://www.devizu.news/le-climat-des-affaires-en-france-progresse-a-951-points-en-decembre-2026/" }
+   ]
+  },
+  {
+   "cat": "tech",
+   "title": "Anthropic négocie 17 milliards de dollars pour des puces Nvidia",
+   "summary": "Selon Bloomberg, Anthropic discute avec Goldman Sachs, Apollo et Blackstone d'un financement d'environ 17 milliards de dollars pour acheter des puces Nvidia. Ce serait le premier accord issu du programme de 500 milliards de dollars annoncé par Nvidia cette année. Les discussions n'en sont qu'au début. Anthropic n'a pas commenté.",
+   "why": "Nvidia est aussi actionnaire d'Anthropic. Certains analystes craignent un « financement circulaire », où le vendeur de puces finance ses propres clients.",
+   "sources": [
+    { "name": "Boursorama (Zonebourse)", "url": "https://www.boursorama.com/bourse/actualites/anthropic-prepare-un-emprunt-geant-pour-s-offrir-des-puces-nvidia-ef22c1f34ea28a64b1c2cfd5cce8caa5" },
+    { "name": "Bloomberg", "url": "https://www.bloomberg.com/news/articles/2026-12-16/goldman-apollo-weigh-17-billion-chip-debt-deal-for-anthropic" }
+   ]
+  },
+  {
+   "cat": "science",
+   "title": "Percée de l'année pour Science : l'IA transforme les maths",
+   "summary": "La revue Science a désigné jeudi l'arrivée de l'IA dans la recherche mathématique comme percée scientifique de 2026. Elle cite notamment une preuve annoncée de l'hypothèse de Riemann, rédigée en 17 millions de lignes de code vérifiable, que les mathématiciens doivent encore contrôler. Parmi les neuf finalistes : les premières horloges nucléaires, un médicament qui double presque la survie dans le cancer du pancréas métastatique et une carotte de glace antarctique couvrant 1,2 million d'années.",
+   "why": "Le classement de Science fait référence chaque année. Il montre que l'IA commence à produire des résultats de recherche, même si certains restent à vérifier.",
+   "sources": [
+    { "name": "Xinhua", "url": "https://english.news.cn/20261218/49bd024a6edf4fa4a4754d66a1a10665/c.html" },
+    { "name": "Science", "url": "https://www.science.org/content/article/breakthrough-2026" }
+   ]
+  },
+  {
+   "cat": "science",
+   "title": "Chine : des outils de pierre élaborés vieux de 146 000 ans",
+   "summary": "Des chercheurs du Field Museum de Chicago et de l'université du Shandong ont daté des outils de pierre du site de Lingjing, en Chine centrale, à environ 146 000 ans. C'est 20 000 ans de plus que les estimations précédentes. Les outils montrent une taille planifiée. L'étude est publiée dans le Journal of Human Evolution.",
+   "why": "Ces résultats suggèrent que des humains anciens d'Asie de l'Est maîtrisaient des techniques avancées plus tôt qu'on ne le pensait. L'attribution à l'espèce Homo juluensis reste une hypothèse des auteurs.",
+   "sources": [
+    { "name": "ScienceDaily", "url": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm" }
+   ]
+  },
+  {
+   "cat": "societe",
+   "title": "Hommage national à Ginette Kolinka aux Invalides",
+   "summary": "Emmanuel Macron a présidé jeudi aux Invalides l'hommage national à Ginette Kolinka, morte le 9 décembre à 101 ans. Déportée à 19 ans à Auschwitz-Birkenau en 1944, elle y avait perdu son père et son petit frère. Elle a témoigné pendant des années devant des élèves.",
+   "why": "Elle n'avait parlé de sa déportation qu'à partir de 1997. Elle terminait ses interventions par : « Maintenant, c'est vous ma mémoire. »",
+   "sources": [
+    { "name": "Éduscol", "url": "https://eduscol.education.gouv.fr/7134/hommage-ginette-kolinka" },
+    { "name": "France Info", "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-une-voix-contre-l-oubli_8334108.html" }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "À quel niveau la BCE a-t-elle porté son taux de dépôt jeudi ?",
+   "options": ["2,50 %", "3,00 %", "2,75 %", "2,90 %"],
+   "answer": 2,
+   "explain": "Le taux de dépôt passe de 2,50 % à 2,75 %. Le taux de 2,90 % est celui des opérations principales de refinancement."
+  },
+  {
+   "q": "Quel groupe veut racheter l'ESN française Aubay ?",
+   "options": ["CGI", "Capgemini", "Accenture", "Sopra Steria"],
+   "answer": 0,
+   "explain": "Le canadien CGI propose 80 € par action, soit une prime de 42,6 %."
+  },
+  {
+   "q": "Quel sujet la revue Science a-t-elle désigné percée de l'année 2026 ?",
+   "options": ["Les horloges nucléaires", "Les carottes de glace", "Le cancer du pancréas", "L'IA en mathématiques"],
+   "answer": 3,
+   "explain": "Science a choisi la transformation des mathématiques par l'IA. Les trois autres sujets figurent parmi les finalistes."
+  }
+ ]
+}
