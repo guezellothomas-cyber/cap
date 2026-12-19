@@ -1,0 +1,268 @@
+{
+ "date": "2026-12-19",
+ "generatedAt": "2026-12-19T06:55:00+01:00",
+ "lede": "Les budgets 2027 de l'État et de la Sécurité sociale sont définitivement adoptés après le rejet des dernières motions de censure, alors que la dette publique atteint un record de 119,6 % du PIB. Côté BTP, EDF confie à Vinci, Bouygues, Eiffage, NGE et Razel-Bec le génie civil des six futurs réacteurs EPR2, un contrat d'environ 12 milliards d'euros.",
+ "figures": [
+  {
+   "label": "Dette publique de la France (fin du 3e trimestre 2026)",
+   "value": "119,6 % du PIB",
+   "note": "3 631,2 milliards d'euros, +37,4 milliards en un trimestre. Nouveau record",
+   "source": "Insee, via Ouest-France"
+  },
+  {
+   "label": "CAC 40 (clôture du vendredi 18 déc. 2026)",
+   "value": "8 154,31 pts",
+   "note": "+0,99 % sur la séance, -0,92 % sur la semaine",
+   "source": "Boursorama (Reuters)"
+  },
+  {
+   "label": "Brent (vendredi 18 déc. 2026, fin de séance européenne)",
+   "value": "89,86 $",
+   "note": "+0,22 % sur la journée, environ +6,2 % sur la semaine",
+   "source": "Boursorama (Reuters)"
+  },
+  {
+   "label": "Taux d'emprunt de la France à 10 ans (18 déc. 2026)",
+   "value": "4,52 %",
+   "note": "Contre 3,17 % pour l'Allemagne",
+   "source": "Boursorama (Reuters)"
+  },
+  {
+   "label": "Taux directeur de la Banque du Japon (décision du 18 déc. 2026)",
+   "value": "1,5 %",
+   "note": "+0,25 point, plus haut niveau depuis 31 ans",
+   "source": "Boursorama (Reuters)"
+  },
+  {
+   "label": "Prix à la production de l'industrie en France (novembre 2026)",
+   "value": "+2,6 % sur un mois",
+   "note": "Prix pour le marché français",
+   "source": "Insee, via Boursorama"
+  }
+ ],
+ "items": [
+  {
+   "cat": "politique",
+   "title": "Budgets 2027 : adoption définitive",
+   "summary": "L'Assemblée a rejeté vendredi les quatre dernières motions de censure déposées par la gauche. La plus soutenue, celle du groupe socialiste, a obtenu 149 voix, loin des 288 nécessaires. Le RN a choisi de ne pas censurer. Les budgets de l'État et de la Sécurité sociale pour 2027 sont donc définitivement adoptés, après sept recours au 49.3 en moins de deux semaines.",
+   "why": "C'est la première fois depuis la dissolution de juin 2024 que la France a un budget sans passer par une loi spéciale. Le gouvernement vise un déficit de 5 % du PIB en 2027. Sébastien Lecornu dit vouloir saisir le Conseil constitutionnel sur certaines dispositions.",
+   "sources": [
+    {
+     "name": "Ouest-France (direct)",
+     "url": "https://ouest-france.fr/elections/presidentielle/direct-budget-2027-sebastien-lecornu-survit-aux-ultimes-motions-de-censure-rejetees-par-lassemblee-les-textes-definitivement-adoptes-4cddbe4a-1755-4e1c-977a-b703602b34c5"
+    },
+    {
+     "name": "Ouest-France",
+     "url": "https://www.ouest-france.fr/economie/budget-collectivites-etat/les-ultimes-motions-de-censures-contre-le-gouvernement-rejetees-a-lassemblee-le-budget-2027-est-desormais-definitivement-adopte-ddebbe10-fb00-11f1-a606-fb5dc38b9a4b"
+    }
+   ]
+  },
+  {
+   "cat": "politique",
+   "title": "Présidentielle : Cazeneuve soutient Glucksmann",
+   "summary": "L'ancien Premier ministre Bernard Cazeneuve a annoncé vendredi son soutien à Raphaël Glucksmann pour la présidentielle 2027, lors d'une conférence de presse commune à Paris. Il appelle à un « large rassemblement » face aux « dégagismes ». Il avait un temps envisagé de se présenter. Raphaël Glucksmann a remporté la primaire sociale-démocrate en octobre.",
+   "why": "Ce ralliement réduit le nombre de candidats possibles au centre gauche pour la présidentielle de 2027.",
+   "sources": [
+    {
+     "name": "LCP",
+     "url": "https://lcp.fr/actualites/presidentielle-bernard-cazeneuve-officialise-son-soutien-a-la-candidature-de-raphael"
+    }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "La dette publique bat un nouveau record",
+   "summary": "La dette publique française atteint 119,6 % du PIB fin septembre, selon l'Insee, contre 119 % trois mois plus tôt. Elle s'élève à 3 631,2 milliards d'euros, soit 37,4 milliards de plus en un trimestre. La croissance reste faible et la France emprunte désormais à 4,4 % en moyenne, contre 0,2 % en 2022. Bercy prévoit 121,7 % du PIB en 2027.",
+   "why": "Plus la dette et les taux montent, plus la charge des intérêts pèse sur le budget. C'est autant d'argent en moins pour les autres dépenses publiques.",
+   "sources": [
+    {
+     "name": "Ouest-France",
+     "url": "https://www.ouest-france.fr/economie/budget-collectivites-etat/la-dette-de-la-france-a-atteint-119-6-pourcent-du-pib-au-3e-trimestre-un-nouveau-record-annonce-linsee-fa479dbc-f7af-11f1-a42a-9e0dd52ecb90"
+    }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "Le Japon relève ses taux au plus haut depuis 31 ans",
+   "summary": "La Banque du Japon a relevé vendredi son taux directeur de 0,25 point, à 1,5 %. La décision a été prise par 7 voix contre 2. Elle veut éviter que l'inflation dépasse durablement son objectif de 2 %. La faiblesse du yen a aussi pesé dans le choix.",
+   "why": "Après la hausse de la BCE jeudi, c'est une autre grande banque centrale qui resserre sa politique. Le crédit devient plus cher un peu partout dans le monde.",
+   "sources": [
+    {
+     "name": "Boursorama (Reuters)",
+     "url": "https://www.boursorama.com/actualite-economique/actualites/japon-la-boj-releve-ses-taux-d-interet-a-leur-plus-haut-niveau-en-31-ans-c7c3c295440e5045a9439fc8646841f4"
+    }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "Bourse : rebond vendredi, semaine en baisse",
+   "summary": "Le CAC 40 a gagné 0,99 % vendredi, à 8 154,31 points, mais il perd 0,92 % sur la semaine. Le Brent finit la semaine vers 89,86 dollars, en hausse d'environ 6 %. En France, les prix à la production de l'industrie ont bondi de 2,6 % en novembre selon l'Insee.",
+   "why": "La hausse du pétrole se répercute sur les coûts des entreprises, notamment dans le transport et le BTP (carburant, bitume).",
+   "sources": [
+    {
+     "name": "Boursorama (Reuters)",
+     "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-en-hausse-assimilant-les-dernieres-donnees-de-l-annee-83656051a25f639b5bcc2216b1728662"
+    }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "Ukraine : trêves des fêtes et nouvelles négociations",
+   "summary": "Volodymyr Zelensky a confirmé des trêves avec la Russie pendant les fêtes : du 24 au 26 décembre, du 31 décembre au 2 janvier et du 6 au 8 janvier. Il s'attend à un nouvel échange de prisonniers pendant ces cessez-le-feu. Kyiv propose de reprendre les négociations à Abou Dhabi, sans doute après les fêtes.",
+   "why": "Ces trêves, proposées par Donald Trump, sont un test de confiance entre les deux camps avant de possibles discussions sur un cessez-le-feu complet.",
+   "sources": [
+    {
+     "name": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/russia-ukraine-war/zelenskyy-says-new-round-of-ukraine-peace-talks-in-abu-dhabi-possible-after-new-year/4164141"
+    }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "Liban : tensions près du siège du gouvernement",
+   "summary": "À Beyrouth, des partisans du Hezbollah ont lancé des feux d'artifice sur les forces de sécurité jeudi soir. Un incendie s'est déclaré près du Grand Sérail, le siège du gouvernement. Ils protestent contre le renvoi devant une haute cour pénale d'une affaire de saisie d'une demi-tonne d'explosifs du Hezbollah.",
+   "why": "Le bras de fer entre l'État libanais et le Hezbollah se durcit, dans un pays encore très fragile.",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/video/2026/12/18/fire-breaks-out-near-lebanese-government-hq-as-hezbollah-supporters-protest-in-beirut"
+    }
+   ]
+  },
+  {
+   "cat": "entreprises",
+   "title": "Société Générale : environ 700 postes visés dans l'informatique",
+   "summary": "Selon les syndicats, Société Générale envisage de supprimer environ 700 postes dans sa branche informatique, dont 229 en France d'ici fin 2028. L'action a pris 2,34 % vendredi, à 67,37 euros. La banque n'a pas confirmé ces chiffres dans la source consultée.",
+   "why": "Les grandes banques réduisent leurs effectifs informatiques avec l'automatisation et l'IA. Le chiffre vient des syndicats : vérifie-le avant d'en parler.",
+   "sources": [
+    {
+     "name": "MoneyVox",
+     "url": "https://www.moneyvox.fr/bourse/actualites/111811/semaine-nulle-pour-le-cac-40-societe-generale-s-envole-le-journal-de-la-bourse-du-vendredi-18-decembre"
+    }
+   ]
+  },
+  {
+   "cat": "entreprises",
+   "title": "Nanobiotix s'effondre de 35 % en Bourse",
+   "summary": "L'action de la biotech française Nanobiotix a chuté de 34,66 % vendredi, à 19,08 euros. L'entreprise a annoncé un retard d'environ 18 mois dans son étude sur le cancer de la tête et du cou.",
+   "why": "Pour une biotech, un essai clinique retardé repousse les revenus futurs. Les investisseurs sanctionnent très vite ce type de nouvelle.",
+   "sources": [
+    {
+     "name": "MoneyVox",
+     "url": "https://www.moneyvox.fr/bourse/actualites/111811/semaine-nulle-pour-le-cac-40-societe-generale-s-envole-le-journal-de-la-bourse-du-vendredi-18-decembre"
+    }
+   ]
+  },
+  {
+   "cat": "btp",
+   "title": "EPR2 : NGE dans le groupement de génie civil",
+   "summary": "EDF a signé le 18 décembre le contrat de génie civil des six réacteurs EPR2, à Penly, Gravelines et Bugey. Le groupement Nexen-EPR2 réunit Eiffage, Bouygues et Vinci (26,8 % chacun), ainsi que NGE Génie Civil et Razel-Bec (9,8 % chacun). Le contrat vaut environ 12 milliards d'euros (valeur 2020). Le premier béton à Penly est prévu en mars 2029, pour des mises en service entre 2038 et 2043.",
+   "why": "C'est l'un des plus gros contrats du BTP français pour les vingt prochaines années, avec jusqu'à 10 000 personnes par chantier au pic. NGE y a une part directe.",
+   "sources": [
+    {
+     "name": "EDF (communiqué)",
+     "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/edf-confie-au-groupement-nexen-epr2-le-contrat-de-genie-civil-pour-la-construction-de-six-reacteurs-epr2-en-france"
+    },
+    {
+     "name": "Yahoo Finance (AFP)",
+     "url": "https://fr.finance.yahoo.com/actualites/nucl%C3%A9aire-vinci-bouygues-eiffage-charg%C3%A9s-174129326.html"
+    }
+   ]
+  },
+  {
+   "cat": "btp",
+   "title": "La FFB prévoit encore un recul du bâtiment en 2027",
+   "summary": "La Fédération française du bâtiment prévoit une baisse de 1,6 % de l'activité en 2027, soit -13,8 % en cinq ans. Environ 20 000 emplois ont été perdus en 2026 et 30 000 sont menacés en 2027. Les permis de logements neufs baisseraient de 13,4 % et les mises en chantier de 10,1 %. Les défaillances progressent de 21 % chez les entreprises de 20 salariés et plus.",
+   "why": "Le bâtiment reste en crise malgré les grands chantiers publics. Ces prévisions servent de base aux budgets des entreprises du secteur.",
+   "sources": [
+    {
+     "name": "Batinfo",
+     "url": "https://batinfo.com/actualite/batiment-la-ffb-prevoit-un-nouveau-recul-de-lactivite-en-2027-avec-30-000-emplois-menaces_38338"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "title": "Mistral lance ses modèles Mistral 5 avec Nvidia",
+   "summary": "La start-up française Mistral AI a publié jeudi Mistral 5 Nano et Mistral 5 Flash, deux modèles à poids ouverts préentraînés avec Nvidia. Flash obtient 40 sur l'indice d'Artificial Analysis, au niveau de DeepSeek V4.1 Flash mais derrière Kimi K3.1. Nano tourne sur une seule puce Nvidia H100. Les grandes entreprises devront signer un accord commercial séparé.",
+   "why": "Mistral cherche à rester dans la course face aux modèles ouverts chinois, qui dominent ce segment.",
+   "sources": [
+    {
+     "name": "Le Monde Informatique",
+     "url": "https://www.lemondeinformatique.fr/donnees-ia/mistral-5-nano-et-flash-mistral-ai-s-attaque-aux-couts-d-inference-avec-nvidia"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "title": "Une galaxie presque intacte depuis le Big Bang",
+   "summary": "Des astronomes ont repéré une galaxie, UMP-DLA-1, composée presque uniquement d'hydrogène et d'hélium. Le carbone y est 11 000 fois plus rare que dans le Système solaire, du jamais vu. Elle est observée 1,1 milliard d'années après le Big Bang, grâce au télescope Gemini South au Chili. L'étude est publiée dans Nature.",
+   "why": "Elle permet d'étudier comment naissent les étoiles dans un milieu presque vierge d'éléments lourds, comme aux débuts de l'Univers.",
+   "sources": [
+    {
+     "name": "EurekAlert (NSF NOIRLab)",
+     "url": "https://www.eurekalert.org/news-releases/1156074"
+    },
+    {
+     "name": "Nature (sommaire du 17 déc.)",
+     "url": "https://www.nature.com/nature/volumes/660/issues/8145"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "title": "Des panneaux solaires tandem pour voitures électriques",
+   "summary": "Une étude publiée dans Nature présente des modules solaires pérovskite-silicium testés sur une voiture électrique en Chine. Les petites cellules atteignent 34,63 % de rendement certifié, et un module plus grand 28,01 %. Selon des simulations, ils ajouteraient environ 20 km d'autonomie par jour à un SUV. Ce chiffre vient de calculs : le test sur route a mesuré la production d'électricité.",
+   "why": "Ce rendement dépasse nettement celui des panneaux classiques. Mais la tenue dans le temps des pérovskites reste un point à prouver.",
+   "sources": [
+    {
+     "name": "Now.Solar (Digital Trends)",
+     "url": "https://now.solar/2026/12/14/solar-cells-on-cars-may-seem-like-a-failure-on-road-tests-with-a-new-approach-show-they-can-handle-half-the-daily-commute-for-evs-digital-trends/"
+    },
+    {
+     "name": "Nature (sommaire du 17 déc.)",
+     "url": "https://www.nature.com/nature/volumes/660/issues/8145"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "À combien s'élève la dette publique française fin septembre 2026, selon l'Insee ?",
+   "options": [
+    "117,4 % du PIB",
+    "119,6 % du PIB",
+    "121,7 % du PIB",
+    "115,8 % du PIB"
+   ],
+   "answer": 1,
+   "explain": "La dette atteint 119,6 % du PIB, soit 3 631,2 milliards d'euros. Le chiffre de 121,7 % est la prévision de Bercy pour 2027."
+  },
+  {
+   "q": "Quelle part détient NGE Génie Civil dans le groupement Nexen-EPR2 ?",
+   "options": [
+    "26,8 %",
+    "15,0 %",
+    "33,3 %",
+    "9,8 %"
+   ],
+   "answer": 3,
+   "explain": "NGE et Razel-Bec ont 9,8 % chacun. Eiffage, Bouygues et Vinci ont 26,8 % chacun."
+  },
+  {
+   "q": "À quel niveau la Banque du Japon a-t-elle porté son taux directeur vendredi ?",
+   "options": [
+    "1,25 %",
+    "1,75 %",
+    "1,50 %",
+    "2,00 %"
+   ],
+   "answer": 2,
+   "explain": "La Banque du Japon a relevé son taux de 0,25 point, à 1,5 %, son plus haut niveau depuis 31 ans."
+  }
+ ]
+}
