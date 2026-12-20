@@ -1,0 +1,240 @@
+{
+ "date": "2026-12-20",
+ "generatedAt": "2026-12-20T06:39:37+01:00",
+ "lede": "Au lendemain de l'adoption des budgets 2027, la Banque de France ne voit que 0,5 % de croissance l'an prochain et un chômage en hausse, tandis que la mobilisation contre la vie chère du 19 décembre a réuni 73 000 personnes selon l'Intérieur. Côté entreprises, la vente de SFR à Bouygues Telecom, Free et Orange est signée pour 20,35 milliards d'euros, et NGE boucle le refinancement d'un grand chemin de fer en Uruguay.",
+ "figures": [
+  {
+   "label": "Croissance de la France en 2027 (Banque de France, 18 déc. 2026)",
+   "value": "+0,5 %",
+   "note": "Après +0,2 % en 2026, puis +1,0 % attendu en 2028",
+   "source": "Banque de France, projections de décembre 2026"
+  },
+  {
+   "label": "Taux de chômage en 2027 (prévision Banque de France, 18 déc. 2026)",
+   "value": "8,4 %",
+   "note": "Pic attendu en 2027, puis 8,0 % en 2029",
+   "source": "Banque de France"
+  },
+  {
+   "label": "PIB de la France au 4e trimestre 2026 (estimation Banque de France, 18 déc.)",
+   "value": "+0,2 %",
+   "note": "Enquête auprès d'environ 8 500 entreprises, risques plutôt orientés à la hausse",
+   "source": "Banque de France, enquête de conjoncture"
+  },
+  {
+   "label": "Inflation en France (novembre 2026, chiffre définitif)",
+   "value": "+2,8 % sur un an",
+   "note": "Après 3,4 % en octobre. Le gaz grimpe de 31,4 % sur un an",
+   "source": "Insee, via Mediaterranee"
+  },
+  {
+   "label": "Taux de dépôt de la BCE (décision du 17 déc. 2026)",
+   "value": "2,75 %",
+   "note": "+0,25 point, troisième hausse en 2026. Inflation zone euro prévue à 3,1 % en 2027",
+   "source": "BCE, via Euronews"
+  },
+  {
+   "label": "Manifestants contre la vie chère (samedi 19 déc. 2026)",
+   "value": "73 000",
+   "note": "Chiffre du ministère de l'Intérieur, dont 5 500 à Paris. 662 interpellations",
+   "source": "Ministère de l'Intérieur, via Ouest-France"
+  }
+ ],
+ "items": [
+  {
+   "cat": "politique",
+   "title": "Présidentielle : Édouard Philippe dévoile ses mesures dans le Nord",
+   "summary": "Samedi, à Templeuve-en-Pévèle (Nord), le candidat d'Horizons a présenté son programme sous le slogan « ordre et progrès ». Il propose de sortir des 35 heures par des accords d'entreprise et de construire 4 millions de logements en dix ans. Il veut aussi supprimer le code de la commande publique une fois qu'un règlement européen sur le sujet sera adopté. Il met en garde contre l'envie de « tout casser » et défend l'école publique et la Sécurité sociale.",
+   "why": "Logement et marchés publics touchent directement le BTP. Philippe est distancé dans les sondages et cherche à relancer sa campagne avant son meeting d'Arras le 14 janvier.",
+   "sources": [
+    {
+     "name": "Sud Radio",
+     "url": "https://www.sudradio.fr/societe/presidentielle-dans-le-nord-edouard-philippe-deroule-sa-campagne-sans-renverser-la-table-2"
+    }
+   ]
+  },
+  {
+   "cat": "politique",
+   "title": "Vie chère : 73 000 manifestants et 662 interpellations",
+   "summary": "La journée de mobilisation du samedi 19 décembre a réuni 73 000 personnes en France selon le ministère de l'Intérieur, dont 5 500 à Paris. L'Union étudiante revendique plus de 100 000 participants. Le ministre Laurent Nuñez annonce 662 interpellations et parle d'une journée « extrêmement compliquée » mais sans « incident majeur ». Environ 70 000 policiers et gendarmes étaient déployés et les manifestations étaient interdites dans plusieurs centres-villes.",
+   "why": "La colère sur le pouvoir d'achat reste forte à quatre mois de la présidentielle. La participation est toutefois en baisse : 146 000 manifestants avaient été comptés le 7 novembre.",
+   "sources": [
+    {
+     "name": "Ouest-France",
+     "url": "https://www.ouest-france.fr/societe/manifestation/direct-manifestations-du-19-decembre-un-total-de-662-interpellations-en-france-annonce-laurent-nunez-90c87ac9-c15e-43d5-9335-ebc98875a123"
+    },
+    {
+     "name": "Madar",
+     "url": "https://fr.madar.mr/actualites/international/france-december-19-cost-of-living-protests-73000-interior-ministry-662-arrests-nunez-20261219"
+    }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "Banque de France : croissance faible et chômage en hausse en 2027",
+   "summary": "Dans ses projections publiées le 18 décembre, la Banque de France prévoit une croissance de 0,2 % en 2026, 0,5 % en 2027 et 1,0 % en 2028. L'inflation harmonisée monterait à 2,9 % en 2027 avant de revenir à 2,1 % en 2028. Le chômage atteindrait un pic de 8,4 % en 2027. Son enquête de conjoncture prévoit une activité à peu près stable dans le bâtiment en décembre, avec des carnets de commandes toujours minces.",
+   "why": "Ces chiffres servent de base aux prévisions budgétaires et aux plans des entreprises. Une croissance aussi faible pèse sur l'investissement et donc sur la commande de travaux.",
+   "sources": [
+    {
+     "name": "Banque de France (projections)",
+     "url": "https://www.banque-france.fr/system/files/2026-12/Projections-macroeconomiques_Decembre-2026.pdf"
+    },
+    {
+     "name": "Banque de France (enquête de conjoncture)",
+     "url": "https://www.banque-france.fr/system/files/2026-12/EMC_decembre_2026.pdf"
+    }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "Budget : de nouveaux gels de crédits possibles début 2027",
+   "summary": "Au lendemain de l'adoption définitive des budgets 2027, le ministre des Comptes publics David Amiel a déclaré au Parisien que de nouveaux crédits pourraient être gelés si l'économie se dégradait encore. Il affirme que les ministères dépenseront en 2026 environ un milliard d'euros de moins que prévu. Il pense que peu de mesures du budget seront remises en cause après la présidentielle.",
+   "why": "Un gel de crédits peut retarder des dépenses publiques, y compris des investissements et des chantiers financés par l'État.",
+   "sources": [
+    {
+     "name": "Ouest-France",
+     "url": "https://www.ouest-france.fr/economie/budget-collectivites-etat/le-gouvernement-pourrait-geler-de-nouveaux-credits-debut-2027-si-la-situation-economique-se-degrade-annonce-david-amiel-f284920a-fbe8-11f1-ac39-07ca3283b1bc"
+    }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "Mer Noire : trois navires frappés par des drones au large de la Roumanie",
+   "summary": "Vendredi, trois navires marchands ont été touchés par des drones près du port roumain de Sulina, proche de la frontière ukrainienne. Le pétrolier Oris Sofi a pris feu et son capitaine turc est porté disparu, les 13 autres marins ont été secourus. Les autorités roumaines n'ont pas dit d'où venaient les drones et ont envoyé des avions de chasse surveiller la zone. Emmanuel Macron a condamné ces attaques.",
+   "why": "Cette route relie le Danube à la mer Noire et sert aux exportations ukrainiennes. Les attaques près d'un pays de l'Otan font monter la tension en Europe.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing"
+    },
+    {
+     "name": "Marine Insight",
+     "url": "https://www.marineinsight.com/black-sea-drones-three-ships-romania-sulina/"
+    }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "Yémen : frappes sur Sanaa, les Houthis visent des centrales saoudiennes",
+   "summary": "Samedi, des frappes de la coalition menée par l'Arabie saoudite ont touché Sanaa. Selon l'agence des Houthis, elles ont fait 7 morts et 20 blessés, bilan provisoire. Les Houthis disent avoir frappé trois centrales électriques dans la province saoudienne de Jazan, ce que Riyad n'a pas confirmé. Dans le détroit d'Ormuz, l'Iran affirme que quatre pétroliers ont pris feu après des explosions, une information non vérifiée.",
+   "why": "L'escalade autour de la mer Rouge et du Golfe menace les routes du pétrole. Elle pèse sur le prix du baril et donc sur l'inflation en Europe.",
+   "sources": [
+    {
+     "name": "The New Arab",
+     "url": "https://www.newarab.com/news/coalition-strikes-sanaa-houthis-target-saudi-power-stations"
+    }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "ONU : pas de nouveau secrétaire général, une intérimaire pressentie",
+   "summary": "Le Conseil de sécurité a échoué 11 fois depuis juillet à choisir un successeur à António Guterres, dont le mandat se termine le 31 décembre. Aucun des sept candidats n'a obtenu l'accord des cinq membres permanents, qui ont chacun un droit de veto. Les diplomates proposent Catherine Pollard, haute responsable de l'ONU originaire du Guyana, pour assurer l'intérim. L'Assemblée générale doit trancher.",
+   "why": "C'est le premier échec de ce type depuis 1961. Il montre les divisions entre grandes puissances.",
+   "sources": [
+    {
+     "name": "The New Arab",
+     "url": "https://www.newarab.com/news/caretaker-lead-un-amid-deadlock-over-new-secretary-general"
+    }
+   ]
+  },
+  {
+   "cat": "entreprises",
+   "title": "SFR : la vente à Bouygues Telecom, Free et Orange est signée",
+   "summary": "Le contrat de vente de SFR a été signé le 19 décembre pour 20,35 milliards d'euros, au lendemain d'un accord social avec les syndicats. Altice, le groupe de Patrick Drahi, reçoit une avance de 750 millions d'euros. Selon Juristique, Bouygues Telecom prendrait environ 42 % de l'ensemble, Free 31 % et Orange 27 %. L'Autorité de la concurrence doit encore donner son feu vert, et la finalisation est attendue fin 2027.",
+   "why": "Le marché français passerait de quatre à trois opérateurs. Les clients ne voient aucun changement tant que la concurrence n'a pas tranché.",
+   "sources": [
+    {
+     "name": "Juristique",
+     "url": "https://www.juristique.org/actualite/rachat-sfr-accord-bouygues-free-orange"
+    }
+   ]
+  },
+  {
+   "cat": "btp",
+   "title": "Uruguay : NGE et ses partenaires refinancent le Ferrocarril Central",
+   "summary": "Le concessionnaire Grupo Vía Central, qui réunit NGE (via NGE Concessions et sa filiale uruguayenne Saceem), Sacyr et Berkes, a bouclé un refinancement de 1,159 milliard de dollars. Il repose surtout sur une émission obligataire de 1,054 milliard de dollars, en dollars et en pesos indexés sur l'inflation, souscrite par plus de 35 investisseurs. BID Invest et Goldman Sachs participent. La ligne de 273 km relie le port de Montevideo à Paso de los Toros et fonctionne depuis avril 2024.",
+   "why": "C'est un exemple concret de financement de projet en PPP, avec une dette alignée sur la durée du contrat (jusqu'en 2039). Il montre le poids de l'activité concessions et international chez NGE.",
+   "sources": [
+    {
+     "name": "Construction BTP",
+     "url": "https://www.constructionbtp.com/infrastructures/article/2026/12/18/157077/nge-ses-partenaires-bouclent-refinancement-ferrocarril-central-pour-16-milliard-dollars"
+    },
+    {
+     "name": "Batiactu",
+     "url": "https://www.batiactu.com/edito/uruguay-nge-boucle-operation-financiere-historique-84735.php"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "title": "États-Unis : l'IA pourrait guider des avions à la place des aiguilleurs",
+   "summary": "Selon le New York Times, cité par l'AFP, l'agence américaine de l'aviation (FAA) veut confier à l'IA certaines tâches des contrôleurs aériens. Un responsable a évoqué une IA qui dirigerait les avions à haute altitude, avec des humains prêts à intervenir en cas d'urgence. Le projet en est à ses débuts. L'outil SMART, déployé en novembre pour proposer des changements de route, suscite déjà des inquiétudes sur la sécurité.",
+   "why": "C'est un test grandeur nature de l'IA dans un domaine critique pour la sécurité. Les élus démocrates craignent des erreurs, les « hallucinations », sur des informations vitales.",
+   "sources": [
+    {
+     "name": "Bourse Direct (AFP)",
+     "url": "https://www.boursedirect.fr/fr/actualites/categorie/economie/les-etats-unis-veulent-un-role-pour-l-ia-dans-le-controle-aerien-media-afp-382b496c9b4d8c6c8bf11f71edd68321a289cb5a"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "title": "Puces d'IA : Washington prépare un traçage obligatoire",
+   "summary": "Le secrétaire américain au Commerce Howard Lutnick a annoncé une règle obligeant les fabricants à intégrer un logiciel de vérification de localisation dans leurs puces. Les produits arrivés en Chine devraient être désactivés. La règle doit sortir « dans les prochaines semaines ». Elle fait suite à des contrebandes massives de puces Nvidia vers la Chine.",
+   "why": "La bataille technologique entre les États-Unis et la Chine se joue sur ces puces. Le traçage pourrait devenir une nouvelle norme pour toute l'industrie.",
+   "sources": [
+    {
+     "name": "SRN News (Reuters)",
+     "url": "https://srnnews.com/lutnick-says-chip-tracking-requirement-in-the-works/"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "title": "Un signal radio inédit venu d'une étoile voisine",
+   "summary": "Le radiotélescope européen LOFAR a capté un signal radio à environ 45 MHz venant de GJ 725A, une petite étoile située à 11,5 années-lumière. C'est l'une des fréquences les plus basses jamais enregistrées hors du Système solaire. Le signal pourrait venir d'une interaction magnétique entre l'étoile et sa planète, ou d'une planète géante encore inconnue. L'étude, publiée le 16 décembre dans Astronomy & Astrophysics, implique le CNRS et l'Observatoire de Paris. L'origine reste à confirmer par de nouvelles observations.",
+   "why": "Ce type de signal pourrait permettre de détecter le champ magnétique d'exoplanètes, un élément clé pour savoir si elles peuvent protéger une atmosphère.",
+   "sources": [
+    {
+     "name": "CNRS",
+     "url": "https://www.cnrs.fr/fr/presse/un-signal-radio-inedit-detecte-par-le-radiotelescope-europeen-lofar"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Combien de manifestants le ministère de l'Intérieur a-t-il comptés le 19 décembre ?",
+   "options": [
+    "146 000",
+    "73 000",
+    "100 000",
+    "45 000"
+   ],
+   "answer": 1,
+   "explain": "L'Intérieur a compté 73 000 manifestants, dont 5 500 à Paris. 146 000 était le chiffre du 7 novembre."
+  },
+  {
+   "q": "Quelle croissance la Banque de France prévoit-elle pour 2027 ?",
+   "options": [
+    "+1,4 %",
+    "+1,0 %",
+    "+0,2 %",
+    "+0,5 %"
+   ],
+   "answer": 3,
+   "explain": "La Banque de France prévoit +0,5 % en 2027, après +0,2 % en 2026 et avant +1,0 % en 2028."
+  },
+  {
+   "q": "Quel projet NGE et ses partenaires viennent-ils de refinancer ?",
+   "options": [
+    "Le Ferrocarril Central en Uruguay",
+    "Le métro d'Abidjan en Côte d'Ivoire",
+    "Le tramway de Santiago au Chili",
+    "Le port de Sulina en Roumanie"
+   ],
+   "answer": 0,
+   "explain": "Le Ferrocarril Central relie Montevideo à Paso de los Toros sur 273 km. Le refinancement atteint 1,159 milliard de dollars."
+  }
+ ]
+}
