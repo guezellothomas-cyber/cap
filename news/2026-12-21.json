@@ -1,0 +1,268 @@
+{
+ "date": "2026-12-21",
+ "generatedAt": "2026-12-21T06:32:11+01:00",
+ "lede": "Le pétrole repasse au-dessus de 90 dollars après de nouvelles attaques contre des pétroliers près d'Ormuz et des frappes houthies en Arabie saoudite. En France, le débat sur les dates de la présidentielle se poursuit et la popularité de l'exécutif remonte légèrement.",
+ "figures": [
+  {
+   "label": "Brent (lundi 21 déc. 2026, début de séance en Asie)",
+   "value": "90,57 $ le baril",
+   "note": "+0,6 % sur la journée, après +6,2 % la semaine dernière. Environ +49 % depuis le début de l'année",
+   "source": "Nation Thailand (données de marché)"
+  },
+  {
+   "label": "CAC 40 (clôture du vendredi 18 déc. 2026)",
+   "value": "8 154 points",
+   "note": "+0,99 % sur la séance, -0,9 % sur la semaine",
+   "source": "Moneyvox"
+  },
+  {
+   "label": "Gazole, prix moyen en France (relevé du 18 déc. 2026)",
+   "value": "1,923 € le litre",
+   "note": "Le SP95-E10 est à 1,879 €. Un plein de 50 litres de gazole coûte environ 96 €",
+   "source": "prix-carburant.eu, via stephanelarue.com"
+  },
+  {
+   "label": "Déficit public prévu pour 2027 (budget adopté le 18 déc. 2026)",
+   "value": "5 % du PIB",
+   "note": "Contre 5,4 % en 2026. Dette publique autour de 120 % du PIB",
+   "source": "Euronews"
+  },
+  {
+   "label": "Popularité d'Emmanuel Macron (baromètre publié le 20 déc. 2026)",
+   "value": "18 % d'avis favorables",
+   "note": "+4 points. Sébastien Lecornu est à 24 % (+5 points)",
+   "source": "Ipsos BVA-Cesi pour La Tribune Dimanche, via Yahoo Actualités"
+  },
+  {
+   "label": "Ebola en RDC (bilan OMS cité le 21 déc. 2026)",
+   "value": "Plus de 6 700 morts",
+   "note": "Plus de 13 300 cas confirmés depuis la déclaration de l'épidémie en mai 2026",
+   "source": "OMS, via Actualite.cd"
+  }
+ ],
+ "items": [
+  {
+   "cat": "politique",
+   "title": "Présidentielle : le casse-tête des dates continue",
+   "summary": "Les dates prévues sont le 18 avril et le 2 mai 2027. Le second tour tombe le lendemain du 1er mai, jour de grandes manifestations, et certains craignent des débordements. Avancer d'une semaine ferait tomber le vote pendant les vacances scolaires de plusieurs zones. Sur RTL, le président de l'UDI Hervé Marseille a proposé de permettre le vote depuis le lieu de vacances, par exemple avec la double procuration comme pendant le Covid.",
+   "why": "Emmanuel Macron a demandé au ministre de l'Intérieur une nouvelle consultation des partis. Le choix des dates peut peser sur la participation.",
+   "sources": [
+    {
+     "name": "Ouest-France",
+     "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-la-proposition-originale-du-centriste-herve-marseille-pour-permettre-a-tous-de-voter-si-les-dates-sont-decalees-06fa956a-fc78-11f1-ac39-07ca3283b1bc"
+    }
+   ]
+  },
+  {
+   "cat": "politique",
+   "title": "Sondage : Macron et Lecornu regagnent un peu de terrain",
+   "summary": "Selon le baromètre Ipsos BVA-Cesi pour La Tribune Dimanche, Emmanuel Macron recueille 18 % d'avis favorables, soit 4 points de plus en un mois. Sébastien Lecornu monte à 24 %, en hausse de 5 points. Gérald Darmanin reste le ministre le plus cité parmi les meilleurs, avec 35 %, mais il perd 5 points.",
+   "why": "Ce léger mieux intervient juste après l'adoption définitive des budgets 2027. Les avis défavorables restent très majoritaires.",
+   "sources": [
+    {
+     "name": "Yahoo Actualités",
+     "url": "https://fr.news.yahoo.com/legere-hausse-jugements-favorables-emmanuel-094936407.html"
+    }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "Le Brent repasse au-dessus de 90 dollars",
+   "summary": "Lundi matin en Asie, le baril de Brent gagnait 0,6 % à 90,57 dollars. Il avait déjà pris 6,2 % la semaine dernière. Les marchés réagissent aux attaques iraniennes contre des pétroliers près d'Ormuz et aux frappes houthies sur le sud de l'Arabie saoudite. Le Brent a gagné environ 49 % depuis le début de l'année.",
+   "why": "Un pétrole cher pèse sur les carburants, les transports et les coûts des chantiers. Il fragilise aussi les prévisions d'excédent pétrolier pour 2027.",
+   "sources": [
+    {
+     "name": "Nation Thailand",
+     "url": "https://www.nationthailand.com/news/world/40074861"
+    },
+    {
+     "name": "Trading Economics",
+     "url": "https://fr.tradingeconomics.com/commodity/crude-oil"
+    }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "Carburants : le plein de gazole à 96 euros avant Noël",
+   "summary": "D'après le relevé du vendredi 18 décembre, le gazole coûte en moyenne 1,923 euro le litre en France. Le SP95-E10 est à 1,879 euro. Un plein de 50 litres de gazole revient donc à environ 96 euros, et plus cher sur autoroute.",
+   "why": "Les départs en vacances arrivent alors que le pétrole remonte. La hausse du Brent pourrait se répercuter à la pompe dans les prochains jours.",
+   "sources": [
+    {
+     "name": "stephanelarue.com (données prix-carburant.eu)",
+     "url": "https://stephanelarue.com/gazole-le-plein-de-50-litres-coute-96-e-avant-noel-105-e-a-paris/"
+    }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "Ormuz : l'Iran dit que quatre pétroliers ont sauté sur des mines",
+   "summary": "Les Gardiens de la révolution affirment que deux pétroliers de plus ont heurté des mines dans l'est du détroit d'Ormuz. Cela ferait quatre navires touchés depuis samedi, selon l'agence ISNA. Téhéran les accuse de transferts de pétrole « non autorisés » de navire à navire. Ces affirmations n'ont pas été confirmées de façon indépendante.",
+   "why": "Le trafic à Ormuz est déjà environ 80 % sous son niveau d'avant-guerre. Chaque attaque fait monter le risque d'un affrontement avec les États-Unis, qui bloquent les ports iraniens.",
+   "sources": [
+    {
+     "name": "Hellenic Shipping News (Investing.com)",
+     "url": "https://www.hellenicshippingnews.com/iran-says-two-more-tankers-hit-hormuz-mines-houthis-threaten-saudi-red-sea-ports/"
+    },
+    {
+     "name": "HNGN",
+     "url": "https://www.hngn.com/articles/274180/20261219/iran-targets-tanker-transfers-houthis-hit-saudi-power-grid.htm"
+    }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "Les Houthis menacent tous les ports saoudiens de la mer Rouge",
+   "summary": "Après une frappe de la coalition menée par l'Arabie saoudite sur le port yéménite de Ras Isa, les Houthis ont désigné Djeddah et tous les ports saoudiens de la mer Rouge comme cibles. Ils disent avoir frappé trois sites dans la région de Jazan, dont une centrale électrique. La coalition affirme avoir abattu un missile et un drone visant Riyad.",
+   "why": "La mer Rouge est une route clé pour le commerce entre l'Asie et l'Europe. Une extension des attaques toucherait l'approvisionnement en pétrole et le fret.",
+   "sources": [
+    {
+     "name": "Hellenic Shipping News (Investing.com)",
+     "url": "https://www.hellenicshippingnews.com/iran-says-two-more-tankers-hit-hormuz-mines-houthis-threaten-saudi-red-sea-ports/"
+    }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "Ebola en RDC : l'OMS réclame des trêves humanitaires",
+   "summary": "En visite à Mabalako, dans le Nord-Kivu, le directeur général de l'OMS Tedros Adhanom Ghebreyesus a demandé un accès humanitaire sans entrave. Selon lui, depuis des attaques armées en novembre, les cas ont doublé et les décès ont triplé dans cette zone. L'épidémie, déclarée en mai 2026, compte plus de 13 300 cas confirmés et plus de 6 700 morts.",
+   "why": "Les violences font fuir des malades et des contacts, ce qui casse le suivi de l'épidémie. Un essai de vaccins contre la souche Bundibugyo a démarré en Ituri.",
+   "sources": [
+    {
+     "name": "Actualite.cd",
+     "url": "https://actualite.cd/2026/12/21/nord-kivu-face-ebola-et-aux-violences-armees-loms-demande-un-acces-humanitaire-sans"
+    }
+   ]
+  },
+  {
+   "cat": "entreprises",
+   "title": "Alstom cède la place à Rheinmetall à Kassel",
+   "summary": "Alstom va quitter son usine de locomotives de Kassel, en Allemagne, qui emploie environ 750 personnes. Le groupe de défense Rheinmetall louera les locaux et proposera un poste à environ 450 salariés, d'ici le 1er février 2028. La production continue jusqu'à fin 2027. Alstom garde un bureau d'environ 250 personnes sur place.",
+   "why": "C'est un exemple concret du basculement de sites industriels civils vers la défense en Europe.",
+   "sources": [
+    {
+     "name": "Idéal Investisseur",
+     "url": "https://www.ideal-investisseur.fr/actions-b/alstom-va-quitter-son-usine-de-kassel-rheinmetall-prevoit-de-proposer-un-emploi-a-environ-450-salaries/32105.html"
+    },
+    {
+     "name": "Boursorama",
+     "url": "https://boursorama.com/bourse/actualites/les-valeurs-a-suivre-a-paris-et-en-europe-ce71b51f09024c0e4215da148ddb1b27"
+    }
+   ]
+  },
+  {
+   "cat": "entreprises",
+   "title": "Safran et Theon s'allient dans l'optronique pour drones",
+   "summary": "Safran et le grec Theon ont signé à Athènes un accord pour créer une coentreprise. Elle développera et produira des tourelles électro-optiques et infrarouges pour drones, véhicules terrestres et navires. Deux nouvelles tourelles aéroportées doivent arriver sur le marché en 2027. L'opération doit encore recevoir les feux verts réglementaires.",
+   "why": "Le marché des drones militaires explose. Safran renforce sa place face à la concurrence américaine et israélienne.",
+   "sources": [
+    {
+     "name": "Safran (communiqué)",
+     "url": "https://www.safran-group.com/pressroom/safran-and-theon-join-forces-electro-optical-gimbals-all-platforms-2026-12-18"
+    }
+   ]
+  },
+  {
+   "cat": "btp",
+   "title": "Architectes : baisse des commandes et colère contre l'Ordre",
+   "summary": "Le baromètre annuel de l'Ordre des architectes et de Batiactu fait état de difficultés financières et d'une baisse des commandes. Trois organisations d'architectes appellent à manifester le 5 janvier 2027 à Paris, en marge des Assises nationales de l'architecture. Elles demandent une baisse des cotisations à l'Ordre et plus de transparence.",
+   "why": "Les architectes sont en amont des chantiers. Moins de commandes chez eux annonce moins de travaux pour le BTP dans les mois qui viennent.",
+   "sources": [
+    {
+     "name": "Batiactu",
+     "url": "https://www.batiactu.com/edito/intersyndicale-architectes-monte-au-front-avec-manifestation-84718.php"
+    },
+    {
+     "name": "Batiactu",
+     "url": "https://www.batiactu.com/edito/activite-degradee-tensions-financieres-ce-que-revele-84729.php"
+    }
+   ]
+  },
+  {
+   "cat": "btp",
+   "title": "Le verrier Riou Glass placé en procédure de sauvegarde",
+   "summary": "Le tribunal de commerce de Rouen a accepté le 8 décembre la demande de procédure de sauvegarde de Riou Glass, fabricant de produits verriers. Cette procédure gèle les dettes pendant que l'entreprise prépare un plan pour se redresser. Les effectifs et les causes n'ont pas été précisés.",
+   "why": "Cela s'ajoute aux difficultés des fournisseurs du bâtiment. La FFB note une hausse de 21 % des défaillances chez les PME de 20 salariés et plus en 2026.",
+   "sources": [
+    {
+     "name": "Batiactu",
+     "url": "https://www.batiactu.com/edito/ouverture-procedure-sauvegarde-riou-glass-84734.php"
+    },
+    {
+     "name": "Batirama",
+     "url": "https://batirama.com/article/batiment-la-ffb-annonce-une-rechute-en-2027-et-un-retour-au-niveau-de-1995"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "title": "Microsoft accélère sa sortie de la cryptographie actuelle",
+   "summary": "Microsoft avance à fin 2027, au lieu de 2029, le passage de ses produits critiques à la cryptographie post-quantique. Le groupe réagit à des failles découvertes par des chercheurs d'Anthropic et d'OpenAI dans une partie du chiffrement qui protège Internet. Selon les deux laboratoires, les nouveaux standards post-quantiques du NIST ne sont pas touchés.",
+   "why": "Toutes les entreprises vont devoir mettre à jour leurs systèmes plus vite que prévu. C'est aussi la preuve que l'IA trouve désormais des failles de sécurité majeures.",
+   "sources": [
+    {
+     "name": "AI Weekly (d'après CNBC)",
+     "url": "https://aiweekly.co/alerts/microsoft-moves-post-quantum-crypto-deadline-up-to-end-of-2027"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "title": "Un chercheur de Google DeepMind part et alerte sur l'IA",
+   "summary": "Neel Nanda, qui dirigeait une équipe de recherche sur le fonctionnement interne des modèles chez Google DeepMind, quitte l'entreprise pour l'ONG METR, qui évalue les IA avancées. Il appelle à ralentir le développement de l'IA et met en garde contre un « Tchernobyl de l'IA ». Google n'a pas commenté.",
+   "why": "Les départs de chercheurs en sécurité alimentent le débat sur la vitesse de la course à l'IA et sur sa régulation.",
+   "sources": [
+    {
+     "name": "IBTimes",
+     "url": "https://www.ibtimes.com/google-deepmind-researcher-warns-ai-chernobyl-3811094"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "title": "Des tardigrades pourraient survivre plus de 1 000 ans sur Mars",
+   "summary": "Des chercheurs ont exposé près de 6 000 tardigrades déshydratés à des conditions martiennes simulées en laboratoire. Le rayonnement et le sol martien simulé réduisent fortement leur survie, mais l'atmosphère de CO2 n'a pas eu d'effet sur 28 jours. Le chiffre de 1 000 ans vient d'un modèle statistique, à condition d'être à l'abri des UV : c'est une extrapolation. L'étude est publiée dans la revue Astrobiology.",
+   "why": "Ces résultats aident à évaluer le risque de contaminer Mars avec des organismes terrestres lors des missions.",
+   "sources": [
+    {
+     "name": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "À combien s'échangeait le baril de Brent lundi matin en Asie ?",
+   "options": [
+    "80,57 dollars",
+    "85,57 dollars",
+    "90,57 dollars",
+    "95,57 dollars"
+   ],
+   "answer": 2,
+   "explain": "Le Brent gagnait 0,6 % à 90,57 dollars, après une hausse de 6,2 % la semaine précédente."
+  },
+  {
+   "q": "Quel groupe va reprendre une partie des salariés de l'usine Alstom de Kassel ?",
+   "options": [
+    "Rheinmetall",
+    "Siemens",
+    "Thales",
+    "KNDS"
+   ],
+   "answer": 0,
+   "explain": "Rheinmetall louera les locaux et proposera un emploi à environ 450 des 750 salariés."
+  },
+  {
+   "q": "Quel est le taux d'avis favorables d'Emmanuel Macron dans le baromètre Ipsos BVA du 20 décembre ?",
+   "options": [
+    "14 %",
+    "24 %",
+    "35 %",
+    "18 %"
+   ],
+   "answer": 3,
+   "explain": "Il gagne 4 points à 18 %. Sébastien Lecornu est à 24 % et Gérald Darmanin est cité par 35 % parmi les meilleurs ministres."
+  }
+ ]
+}
