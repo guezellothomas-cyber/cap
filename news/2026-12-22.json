@@ -1,0 +1,248 @@
+{
+ "date": "2026-12-22",
+ "generatedAt": "2026-12-22T06:45:00+01:00",
+ "lede": "Emmanuel Macron rencontre ce mardi à Beyrouth le président libanais Joseph Aoun, au lendemain d'un Noël avec les Casques bleus français. À Paris, la Bourse a fini lundi en hausse, mais Vinci et Eiffage ont chuté à cause des nouvelles taxes du budget 2027.",
+ "figures": [
+  {
+   "label": "CAC 40 (clôture du lundi 21 déc. 2026)",
+   "value": "8 221,56 points",
+   "note": "+0,82 % sur la séance. 29 valeurs en hausse, 11 en baisse",
+   "source": "BFM Bourse / Idéal Investisseur"
+  },
+  {
+   "label": "Brent (lundi 21 déc. 2026, 9h47 heure de Londres)",
+   "value": "89,76 $ le baril",
+   "note": "-0,29 % après avoir touché 90,84 $ dans la séance. WTI à 80,67 $",
+   "source": "Invezz"
+  },
+  {
+   "label": "Taux de dépôt de la BCE (en vigueur le 23 déc. 2026)",
+   "value": "2,75 %",
+   "note": "Hausse de 0,25 point décidée le 17 décembre. La BCE prévoit 3,1 % d'inflation en zone euro en 2027",
+   "source": "BCE, via XTB"
+  },
+  {
+   "label": "Inflation en France (novembre 2026, chiffre définitif)",
+   "value": "2,8 % sur un an",
+   "note": "Après un pic à 3,4 % en octobre. L'Insee attend environ 3 % jusqu'en février 2027",
+   "source": "Insee, via Économie Matin et CB News"
+  },
+  {
+   "label": "Croissance du PIB français (prévision Insee pour 2026, publiée le 16 déc.)",
+   "value": "+0,2 %",
+   "note": "Contre 0,4 % prévu en septembre. Puis +0,1 % par trimestre début 2027",
+   "source": "Insee, via CB News (AFP)"
+  },
+  {
+   "label": "Taux de chômage (prévision Insee pour juin 2027)",
+   "value": "8,5 %",
+   "note": "Le chômage monterait pendant le premier semestre 2027",
+   "source": "Insee, via CB News (AFP)"
+  }
+ ],
+ "items": [
+  {
+   "cat": "politique",
+   "title": "Projet d'attentat contre LFI : le parti veut voir le dossier",
+   "summary": "Deux jeunes de 17 et 18 ans ont été mis en examen pour association de malfaiteurs terroriste. Le siège parisien de La France insoumise figurait parmi les cibles envisagées, avec d'autres cibles encore floues. Le parquet national antiterroriste enquêtait depuis septembre et la DGSI les a interpellés en novembre. Lundi, Manon Aubry (LFI) a dit avoir appris l'affaire par la presse et demande l'accès au dossier. Le parti pourrait porter plainte.",
+   "why": "Une menace terroriste visant un parti politique, à quatre mois de la présidentielle, pose la question de la sécurité des candidats et des militants.",
+   "sources": [
+    {
+     "name": "Ouest-France (AFP)",
+     "url": "https://www.ouest-france.fr/societe/faits-divers/deux-jeunes-de-17-et-18-ans-mis-en-examen-pour-un-projet-terroriste-le-siege-de-la-france-insoumise-parmi-les-cibles-envisagees-f2b617dc-fc72-11f1-a606-fb5dc38b9a4b"
+    },
+    {
+     "name": "PolitiqueMatin",
+     "url": "https://www.politiquematin.fr/invites-politiques-21-decembre-2026"
+    }
+   ]
+  },
+  {
+   "cat": "politique",
+   "title": "Présidentielle : la décision sur les dates approche",
+   "summary": "Le ministre de l'Intérieur Laurent Nuñez a dit que le choix serait fait « dans les jours qui viennent ». Deux options restent : garder le 18 avril et le 2 mai 2027, ou voter les 11 et 25 avril. La CFDT juge un second tour le 2 mai, au lendemain du 1er-Mai, « le pire scénario possible ». LFI refuse tout changement car la campagne a commencé, alors que la plupart des autres partis y sont favorables.",
+   "why": "Le calendrier fixe la durée de la campagne et l'organisation du vote, notamment à l'étranger.",
+   "sources": [
+    {
+     "name": "La Minute",
+     "url": "https://laminute.info/2026/12/21/presidentielle-2027-pourquoi-les-dates-du-scrutin-pourraient-finalement-changer/"
+    },
+    {
+     "name": "PolitiqueMatin",
+     "url": "https://www.politiquematin.fr/invites-politiques-21-decembre-2026"
+    }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "Bourse : le CAC 40 repasse au-dessus de 8 200 points",
+   "summary": "Le CAC 40 a gagné 0,82 % lundi, à 8 221,56 points. L'automobile a mené la hausse avec Stellantis (+5,4 %) et Renault (+4,5 %). Airbus (+3,9 %) et Thales (+3,5 %) ont aussi progressé. Vinci (-3,75 %) et Eiffage (-2,2 %) ont fini en bas du classement.",
+   "why": "Le marché reprend des couleurs avant Noël, mais les valeurs exposées aux nouvelles taxes françaises décrochent.",
+   "sources": [
+    {
+     "name": "Idéal Investisseur",
+     "url": "https://www.ideal-investisseur.fr/bourse-cryptos/le-cac-40-cloture-en-legere-hausse-lautomobile-et-la-defense-tirent-la-cote-parisienne-34309.html"
+    },
+    {
+     "name": "BFM Bourse",
+     "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-dans-une-journee-peu-fournie-en-actualites-le-cac-40-repasse-au-dessus-des-8200-points-1176075.html"
+    }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "Pétrole : le Brent oscille autour de 90 dollars",
+   "summary": "Lundi matin, le Brent s'échangeait à 89,76 dollars, après un pic à 90,84 dollars. L'agence britannique UKMTO a signalé deux attaques contre un vraquier et un pétrolier dans le détroit d'Ormuz, et les deux navires ont pris feu. La coalition menée par l'Arabie saoudite accuse les Houthis d'avoir attaqué le port de Jazan, en mer Rouge. Les marchés pèsent ces risques face à un surplus de pétrole attendu en 2027.",
+   "why": "Le prix du baril se répercute sur les carburants, le transport et les coûts des chantiers.",
+   "sources": [
+    {
+     "name": "Invezz",
+     "url": "https://invezz.com/fr/actualites/2026/12/21/prix-du-petrole-aujourdhui-le-brent-repasse-sous-90-dollar-malgre-les-risques-maritimes/"
+    }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "Liban : Macron chez Joseph Aoun ce mardi",
+   "summary": "Emmanuel Macron a passé Noël avec les Casques bleus français de la Finul à Deir Kifa, dans le sud du Liban, lundi. Il doit rencontrer le président Joseph Aoun ce mardi vers 13h15 à Beyrouth. Le retrait progressif de la Finul doit commencer le 31 décembre. Macron propose une nouvelle mission multinationale pour soutenir l'armée libanaise, alors que le Hezbollah refuse de désarmer.",
+   "why": "La France veut éviter un « vide sécuritaire » au Liban après le départ des Casques bleus.",
+   "sources": [
+    {
+     "name": "Boursorama (AFP)",
+     "url": "https://www.boursorama.com/actualite-economique/actualites/macron-attendu-a-beyrouth-pour-soutenir-le-president-libanais-sous-pression-f01d5e86d25ccdd5924aea92555fb8fa"
+    }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "ONU : Catherine Pollard recommandée pour l'intérim",
+   "summary": "Le Conseil de sécurité a adopté lundi, par acclamation, une résolution qui recommande Catherine Pollard comme secrétaire générale par intérim. Elle dirigerait l'ONU du 1er janvier au 28 février 2027, faute d'accord sur le successeur d'António Guterres. Originaire du Guyana, elle travaille à l'ONU depuis 1989. L'Assemblée générale doit encore la nommer, et elle ne pourra pas briguer le poste ensuite.",
+   "why": "C'est une situation rare : l'ONU commence l'année sans chef choisi pour un mandat complet.",
+   "sources": [
+    {
+     "name": "ONU Info",
+     "url": "https://news.un.org/fr/story/2026/12/1160050"
+    }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "Israël : Eisenkot rencontre Trump à Mar-a-Lago",
+   "summary": "Le nouveau Premier ministre israélien Gadi Eisenkot voit Donald Trump ce mardi en Floride, pour leur premier face-à-face. La guerre avec l'Iran et la sécurité régionale sont au menu. Selon son bureau, Eisenkot doit défendre l'idée qu'un changement de régime à Téhéran ne peut pas venir des seules frappes aériennes. Il a promis « aucun compromis » sur le programme nucléaire iranien.",
+   "why": "Cette rencontre peut peser sur la suite de la guerre avec l'Iran, qui perturbe le détroit d'Ormuz et le prix du pétrole.",
+   "sources": [
+    {
+     "name": "Just the News",
+     "url": "https://justthenews.com/government/diplomacy/trump-eisenkot-discuss-iran-war-and-regional-security-first-meeting-mar-lago"
+    }
+   ]
+  },
+  {
+   "cat": "entreprises",
+   "title": "Kering déprécie Valentino de 1,2 milliard d'euros",
+   "summary": "Kering a annoncé lundi une dépréciation de 1,2 milliard d'euros sur sa participation de 30 % dans Valentino. Les options de vente sur les 70 % restants seront réexaminées à la clôture des comptes 2026. L'action a pourtant gagné environ 3 % dans la journée.",
+   "why": "Une dépréciation réduit la valeur d'un actif au bilan et pèse sur le résultat net, même sans sortie de trésorerie immédiate.",
+   "sources": [
+    {
+     "name": "Idéal Investisseur",
+     "url": "https://www.ideal-investisseur.fr/actions-b/laction-kering-rebondit-de-3-malgre-12-md-de-charge-sur-valentino/32191.html"
+    },
+    {
+     "name": "Moneyvox",
+     "url": "https://www.moneyvox.fr/bourse/actualites/111835/cac-40-en-hausse-vinci-plonge-le-journal-de-la-bourse-du-lundi-21-decembre-2026"
+    }
+   ]
+  },
+  {
+   "cat": "btp",
+   "title": "Vinci et Eiffage plombés par les taxes du budget 2027",
+   "summary": "Vinci prévoit désormais une baisse de ses résultats 2026, alors qu'il visait une hausse. La hausse de la taxe sur les infrastructures de transport longue distance lui coûte environ 460 millions d'euros, et la surtaxe sur les grandes entreprises environ 180 millions en 2027. Eiffage estime l'effet de la taxe à environ 210 millions sur son résultat opérationnel 2026. En Bourse, Vinci a perdu 3,75 % et Eiffage 2,2 % lundi.",
+   "why": "La fiscalité des autoroutes touche directement les grands groupes de BTP, qui tirent une grande partie de leurs profits des concessions.",
+   "sources": [
+    {
+     "name": "ABC Bourse",
+     "url": "https://www.abcbourse.com/marches/vinci-recule-en-bourse-apres-l-alerte-emise-sur-ses-resultats-2026-et-l-alourdis_707954"
+    },
+    {
+     "name": "Vermögenszentrum (AWP)",
+     "url": "https://www.vermoegenszentrum.ch/fr/bourses-et-marches/news/vinci-et-eiffage-revoient-leurs-previsions-la-baisse-et-pointent-la"
+    },
+    {
+     "name": "Moneyvox",
+     "url": "https://www.moneyvox.fr/bourse/actualites/111835/cac-40-en-hausse-vinci-plonge-le-journal-de-la-bourse-du-lundi-21-decembre-2026"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "title": "Puces d'IA : le Congrès vote des restrictions vers la Chine",
+   "summary": "La Chambre des représentants a adopté lundi l'Export Controls Modernization Act par 331 voix contre 0, après un vote unanime du Sénat dimanche. Une licence sera exigée pour vendre des puces d'IA avancées à la Chine, l'Iran, la Corée du Nord et la Russie. Les fabricants devront localiser leurs puces. Pékin demande aux États-Unis de cesser de politiser le commerce, et Donald Trump doit encore signer le texte.",
+   "why": "Ce texte peut relancer les tensions commerciales entre Washington et Pékin et peser sur les prix des composants.",
+   "sources": [
+    {
+     "name": "Stéphane Larue",
+     "url": "https://stephanelarue.com/puces-le-congres-americain-vote-le-durcissement-des-exportations-vers-la-chine/"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "title": "OpenAI réserve son IA la plus avancée à quelques partenaires",
+   "summary": "OpenAI a lancé lundi Voyager, un programme qui donne à des partenaires choisis l'accès à GPT-Ada, un modèle plus avancé que ceux vendus au grand public. AMD, Shopify et Epic Games en font déjà partie. Selon Axios, des engagements d'au moins 100 millions de dollars sont discutés.",
+   "why": "C'est une rupture avec le modèle habituel d'OpenAI, qui ouvrait ses modèles à tous ses clients.",
+   "sources": [
+    {
+     "name": "Bourse Direct (AFP)",
+     "url": "https://www.boursedirect.fr/fr/actualites/categorie/economie-et-finances/openai-propose-a-certains-partenaires-une-ia-plus-avancee-que-ses-modeles-grand-public-afp-1236d3ef3de700d5477b1442d4d7f43540e44e72"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "title": "Des nombres aléatoires repérés dans 500 études scientifiques",
+   "summary": "La start-up Blacklight Science a analysé plus d'un million d'articles. Elle en signale 500, publiés après relecture par des pairs, dont les mesures correspondent à des suites de nombres produites par des générateurs aléatoires. Une étude parue dans Nature en mai, cosignée par le prix Nobel David Baker, est concernée, et il s'est excusé. Ce sont des signalements préliminaires : chaque article doit être vérifié par des humains, et un nombre aléatoire ne prouve pas à lui seul une fraude.",
+   "why": "Ces outils automatiques pourraient changer la façon de contrôler la fiabilité des publications scientifiques.",
+   "sources": [
+    {
+     "name": "Journal du Geek",
+     "url": "https://www.journaldugeek.com/2026/12/20/une-ia-decouvre-des-donnees-inventees-dans-500-etudes-scientifiques-dont-une-dun-prix-nobel/"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Qui le Conseil de sécurité recommande-t-il pour diriger l'ONU par intérim ?",
+   "options": [
+    "Amina Mohammed",
+    "Catherine Pollard",
+    "Rebeca Grynspan",
+    "Michelle Bachelet"
+   ],
+   "answer": 1,
+   "explain": "Catherine Pollard, originaire du Guyana, dirigerait l'ONU du 1er janvier au 28 février 2027."
+  },
+  {
+   "q": "Combien coûte à Vinci la hausse de la taxe sur les infrastructures de transport ?",
+   "options": [
+    "Environ 160 millions d'euros",
+    "Environ 260 millions d'euros",
+    "Environ 360 millions d'euros",
+    "Environ 460 millions d'euros"
+   ],
+   "answer": 3,
+   "explain": "Vinci estime cette charge à environ 460 millions d'euros, à quoi s'ajoutent environ 180 millions liés à la surtaxe sur les grandes entreprises."
+  },
+  {
+   "q": "Par combien de voix la Chambre des représentants a-t-elle adopté le texte sur les puces d'IA ?",
+   "options": [
+    "331 voix contre 0",
+    "231 voix contre 100",
+    "301 voix contre 30",
+    "281 voix contre 50"
+   ],
+   "answer": 0,
+   "explain": "Le texte a été adopté 331 voix contre 0 lundi, après un vote unanime du Sénat dimanche."
+  }
+ ]
+}
