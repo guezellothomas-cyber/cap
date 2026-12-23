@@ -1,0 +1,154 @@
+{
+ "date": "2026-12-23",
+ "generatedAt": "2026-12-23T06:40:00+01:00",
+ "lede": "Le pétrole bondit de plus de 3 % après une série d'attaques contre des pétroliers et des sites saoudiens dans le Golfe, pendant que l'État confirme un emprunt record de 340 milliards d'euros pour 2027. En France, le budget 2027 passe devant le Conseil constitutionnel avec six recours, et Emmanuel Macron a fait ses adieux au Liban.",
+ "figures": [
+  { "label": "CAC 40 (clôture du mardi 22 déc. 2026)", "value": "8 267,09 points", "note": "+0,55 %, quatrième séance de hausse d'affilée", "source": "Option Finance" },
+  { "label": "Brent (clôture du mardi 22 déc. 2026)", "value": "93,90 $ le baril", "note": "+3,6 % sur la journée, plus haut depuis près de trois semaines", "source": "Zonebourse" },
+  { "label": "Euro face au dollar (22 déc. 2026, fin de séance)", "value": "1,0698 $", "note": "Quasi stable (-0,03 %)", "source": "Option Finance" },
+  { "label": "Taux de dépôt de la BCE (décision du 17 déc. 2026)", "value": "2,75 %", "note": "Troisième hausse de l'année", "source": "Banque de France / BCE" },
+  { "label": "Dette publique française (fin septembre 2026, Insee, publiée le 18 déc.)", "value": "119,6 % du PIB", "note": "Record en valeur, environ 3 631 milliards d'euros", "source": "Insee via Option Finance" },
+  { "label": "Émissions de dette de l'État prévues pour 2027 (AFT, 22 déc. 2026)", "value": "340 milliards d'euros", "note": "Montant net des rachats, nouveau record", "source": "Agence France Trésor" }
+ ],
+ "items": [
+  {
+   "cat": "politique",
+   "title": "Budget 2027 : six recours devant le Conseil constitutionnel",
+   "summary": "Le budget 2027, adopté le 18 décembre, fait l'objet de six saisines déposées le 21 décembre. Le Premier ministre conteste lui-même un article, sur le plafonnement de l'exonération des indemnités de rupture. Les députés et sénateurs visent aussi la hausse de la TVA sur la télévision, l'abattement sur les pensions plafonné à 1 000 euros et la baisse du FCTVA versé aux collectivités. La décision est attendue avant la fin décembre pour une entrée en vigueur au 1er janvier.",
+   "why": "Le Conseil peut censurer des mesures et changer l'équilibre du budget. La baisse du FCTVA touche directement l'investissement local, donc les travaux publics.",
+   "sources": [
+    { "name": "Légifiscal", "url": "https://www.legifiscal.fr/actualites-fiscales/4801-loi-finances-2027-6-saisines-conseil-constitutionnel-indemnites-rupture-premiere-ligne.html" }
+   ]
+  },
+  {
+   "cat": "politique",
+   "title": "Amine Kessaci quitte les Écologistes pour soutenir Glucksmann",
+   "summary": "L'élu marseillais Amine Kessaci, figure de la lutte contre le narcotrafic, quitte Les Écologistes. Il rejoint la campagne de Raphaël Glucksmann pour la présidentielle, qu'il juge porteur du « projet républicain ». Il dénonce l'accord passé entre Marine Tondelier et Jean-Luc Mélenchon. Samia Lakehal, membre de la direction des Verts, part aussi.",
+   "why": "Ce départ montre les tensions à gauche après l'alliance entre écologistes et LFI pour 2027.",
+   "sources": [
+    { "name": "Sud Radio (AFP)", "url": "https://www.sudradio.fr/societe/amine-kessaci-ex-les-ecologistes-annonce-son-soutien-a-raphael-glucksmann" }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "Pétrole : le Brent bondit à près de 94 dollars",
+   "summary": "Le Brent a clôturé mardi à 93,90 dollars, en hausse de 3,6 %. Les Houthis disent avoir attaqué le port saoudien de Jazan, une usine à gaz et des installations d'Aramco à Riyad. Les Gardiens de la révolution iraniens affirment que quatre pétroliers sont en feu dans le détroit d'Ormuz. Un pétrolier a aussi été touché dans le port irakien de Bassora.",
+   "why": "Un pétrole plus cher pèse sur les carburants, le gazole non routier des chantiers et l'inflation.",
+   "sources": [
+    { "name": "Zonebourse", "url": "https://www.zonebourse.com/actualite-bourse/les-cours-du-petrole-progressent-de-plus-de-3-sur-fond-da-escalade-des-attaques-au-moyen-orient-ce7959dad889f32c" }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "Dette : l'État confirme un emprunt record de 340 milliards en 2027",
+   "summary": "L'Agence France Trésor a publié mardi son programme de financement pour 2027 : 340 milliards d'euros d'émissions à moyen et long terme, nettes des rachats. C'est plus que les 310 milliards prévus pour 2026. Une grande partie sert à rembourser des emprunts qui arrivent à échéance. L'AFT ajoute une adjudication optionnelle le quatrième jeudi du mois, selon la demande.",
+   "why": "Plus la France emprunte, plus la charge de la dette pèse sur le budget, au détriment d'autres dépenses comme l'investissement.",
+   "sources": [
+    { "name": "Agence France Trésor", "url": "https://www.aft.gouv.fr/fr/publications/communiques-presse/22-decembre-2026-programme-indicatif-financement-letat-pour-2027" },
+    { "name": "Econostrum", "url": "https://econostrum.info/dette-france-emprunte-340-milliards-deuros-en-2027/" }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "Liban : Macron fait ses adieux « sans regret »",
+   "summary": "Pour sa quatrième visite officielle, Emmanuel Macron a rencontré le président Joseph Aoun à Baabda. Il dit avoir « donné le maximum ». Les Casques bleus de la Finul doivent commencer à se retirer le 31 décembre. Macron met en garde contre un « vide sécuritaire » et soutient une nouvelle mission multinationale pour aider l'armée libanaise, dont le financement reste flou.",
+   "why": "Le départ de la Finul ouvre une période incertaine au Sud-Liban, où Israël conditionne son retrait au désarmement du Hezbollah.",
+   "sources": [
+    { "name": "La Libre (AFP)", "url": "https://www.lalibre.be/dernieres-depeches/2026/12/22/macron-attendu-a-beyrouth-pour-soutenir-le-president-libanais-sous-pression-2LM375AKFNAR7IX744Q4XOVI2Q/" }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "Iran : Trump n'a « pas de plan immédiat » après sa rencontre avec Eisenkot",
+   "summary": "Donald Trump a reçu pendant deux heures à Mar-a-Lago le nouveau Premier ministre israélien Gadi Eisenkot. Il a déclaré ne chercher « rien d'immédiat » contre l'Iran. Il dit qu'il décidera en janvier de la suite, selon l'attitude de Téhéran. Eisenkot estime que l'Iran ne représente pas une menace imminente.",
+   "why": "La perspective de nouvelles frappes contre l'Iran pèse sur toute la région et sur les prix de l'énergie.",
+   "sources": [
+    { "name": "Axios", "url": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes" }
+   ]
+  },
+  {
+   "cat": "entreprises",
+   "title": "SAP veut racheter la start-up française Pigment",
+   "summary": "L'éditeur allemand SAP est entré en négociations exclusives pour racheter Pigment. Cette société parisienne, fondée en 2019, édite une plateforme de planification d'entreprise dopée à l'IA. Elle était valorisée 2,3 milliards de dollars en octobre. Le prix n'est pas connu et l'opération pourrait se conclure au premier semestre 2027.",
+   "why": "Pigment sert à faire budgets et prévisions : c'est un outil central du contrôle de gestion, qui va s'intégrer à l'écosystème SAP.",
+   "sources": [
+    { "name": "Bourse Direct (AFP)", "url": "https://www.boursedirect.fr/fr/actualites/categorie/economie-et-finances/sap-veut-racheter-la-pepite-francaise-de-l-ia-pigment-valorisee-2-3-milliards-de-dollars-afp-8d1ceca6fab94a1efa1a0bc56e8e0b0b31777e19" }
+   ]
+  },
+  {
+   "cat": "entreprises",
+   "title": "Safran signe le rachat de Triumph Geared Solutions",
+   "summary": "Safran a conclu un accord définitif pour acquérir Triumph Geared Solutions, pour une valeur d'entreprise de 570 millions de dollars. L'action a gagné 0,68 % mardi. Le même jour, Alstom a progressé de 1 % grâce au renouvellement de la flotte de NJ Transit aux États-Unis.",
+   "why": "Safran poursuit ses acquisitions pour renforcer ses équipements aéronautiques.",
+   "sources": [
+    { "name": "Option Finance", "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-22-le-cac-40-et-leurope-revent-dun-rallye-de-noel.html" }
+   ]
+  },
+  {
+   "cat": "btp",
+   "title": "Londres : Bouygues TP lance le chantier du tunnel sous la Tamise",
+   "summary": "Bouygues Travaux Publics et le britannique Murphy démarrent les travaux du Lower Thames Crossing, à l'est de Londres. Le tunnel routier bitube fera 4,25 km, avec trois voies par sens. Un tunnelier Herrenknecht de 16,38 m de diamètre, présenté comme le plus grand d'Europe, doit partir en 2028. Bouygues Construction a enregistré 576 millions d'euros de commandes.",
+   "why": "C'est un des plus gros chantiers d'infrastructure d'Europe, et une vitrine pour les majors françaises à l'international.",
+   "sources": [
+    { "name": "Construction BTP", "url": "https://www.constructionbtp.com/infrastructures/article/2026/12/22/157101/bouygues-tp-attaque-tamise-avec-tunnelier-geant-16-38-diametre" }
+   ]
+  },
+  {
+   "cat": "btp",
+   "title": "Le Fonds chaleur rouvre fin janvier, avec moins de crédits",
+   "summary": "Suspendu depuis le 3 novembre, le guichet du Fonds chaleur rouvrira d'ici fin janvier 2027, annonce le ministère de la Transition écologique. Les crédits passent de 800 millions d'euros en 2026 à 500 millions en 2027, complétés par des certificats d'économies d'énergie. Les dossiers seront traités en deux vagues et les critères seront plus stricts.",
+   "why": "Ce fonds finance les réseaux de chaleur, un marché important pour les entreprises de travaux publics et de génie climatique.",
+   "sources": [
+    { "name": "Europe 1", "url": "https://www.europe1.fr/environnement/chaleur-renouvelable-les-depots-de-nouvelles-demandes-pour-le-fonds-chaleur-reprendront-dici-fin-janvier-1262879" },
+    { "name": "Actu-Environnement", "url": "https://www.actu-environnement.com/ae/news/fonds-chaleur-reouverture-guichet-2027-ministere-transition-ecologique-ademe-48962.php4" }
+   ]
+  },
+  {
+   "cat": "tech",
+   "title": "OpenAI dévoile GPT-6.2 Cyber pour chasser les failles",
+   "summary": "OpenAI a présenté lundi GPT-6.2 Cyber, un modèle spécialisé en cybersécurité. Il repère des failles, propose des correctifs et vérifie qu'ils marchent, même sans le code source. OpenAI annonce 82,7 % de réussite sur le test ExploitBench Plus, un chiffre fourni par l'entreprise elle-même. L'accès est réservé à des organisations sélectionnées.",
+   "why": "Les cyberattaques se multiplient contre les entreprises françaises, et l'IA devient une arme pour la défense comme pour l'attaque.",
+   "sources": [
+    { "name": "S2P Mag", "url": "https://s2pmag.ch/actualite-high-tech-du-22-decembre-2026-openai-devoile-gpt-6-2-cyber-anthropic-lance-claude-5-6-et-linux-ameliore-son-potentiel-gaming/" }
+   ]
+  },
+  {
+   "cat": "tech",
+   "title": "Anthropic sort Claude Opus 5.6 et Sonnet 5.6",
+   "summary": "Anthropic a lancé lundi deux nouveaux modèles d'IA. Opus 5.6 vise les tâches complexes comme la programmation et l'analyse de documents. Sonnet 5.6 devient le modèle par défaut de l'offre gratuite. Les tarifs pour les développeurs restent inchangés.",
+   "why": "La course aux modèles d'IA s'accélère en fin d'année, avec des outils de plus en plus utilisés en entreprise.",
+   "sources": [
+    { "name": "S2P Mag", "url": "https://s2pmag.ch/actualite-high-tech-du-22-decembre-2026-openai-devoile-gpt-6-2-cyber-anthropic-lance-claude-5-6-et-linux-ameliore-son-potentiel-gaming/" }
+   ]
+  },
+  {
+   "cat": "science",
+   "title": "Un ver jette 61 % de son ADN pendant son développement",
+   "summary": "Des chercheurs de l'université de Warwick, du Wellcome Sanger Institute et de Stanford ont étudié le petit ver Auanema rhodense. Pendant l'embryon, la plupart de ses cellules suppriment environ 61 % de leur génome. Seules les cellules qui deviendront ovules et spermatozoïdes gardent l'ADN complet. L'étude est publiée dans PNAS, mais la raison de ce phénomène reste inconnue.",
+   "why": "Ce résultat remet en cause l'idée que toutes les cellules d'un animal portent le même ADN.",
+   "sources": [
+    { "name": "University of Warwick", "url": "https://warwick.ac.uk/news/pressreleases/scientists-discover-a" }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Quel groupe français creuse le tunnel du Lower Thames Crossing, près de Londres ?",
+   "options": ["Vinci Construction", "Eiffage Génie Civil", "Bouygues Travaux Publics", "NGE Infrastructures"],
+   "answer": 2,
+   "explain": "Bouygues Travaux Publics réalise le chantier avec le britannique Murphy, pour 576 millions d'euros de commandes."
+  },
+  {
+   "q": "Combien l'État prévoit-il d'emprunter à moyen et long terme en 2027 ?",
+   "options": ["290 milliards d'euros", "310 milliards d'euros", "325 milliards d'euros", "340 milliards d'euros"],
+   "answer": 3,
+   "explain": "L'Agence France Trésor a confirmé le 22 décembre 340 milliards d'euros d'émissions, un record."
+  },
+  {
+   "q": "Quel groupe allemand veut racheter la start-up française Pigment ?",
+   "options": ["Siemens", "SAP", "Allianz", "Bosch"],
+   "answer": 1,
+   "explain": "SAP est entré en négociations exclusives pour racheter Pigment, plateforme de planification dopée à l'IA."
+  }
+ ]
+}
