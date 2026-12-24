@@ -1,0 +1,276 @@
+{
+ "date": "2026-12-24",
+ "generatedAt": "2026-12-24T06:48:44+01:00",
+ "lede": "L'Élysée avance la présidentielle d'une semaine : premier tour le 11 avril 2027, second tour le 25 avril. Une trêve de Noël de 48 heures est entrée en vigueur entre la Russie et l'Ukraine après des frappes meurtrières sur Kiev, et la Bourse de Paris a signé une cinquième hausse d'affilée.",
+ "figures": [
+  {
+   "label": "CAC 40 (clôture du mercredi 23 déc. 2026)",
+   "value": "8 355,68 points",
+   "note": "+1,07 %, cinquième séance de hausse d'affilée",
+   "source": "AFP via Bourse Direct"
+  },
+  {
+   "label": "Brent (clôture du mercredi 23 déc. 2026)",
+   "value": "90,65 $ le baril",
+   "note": "-3,5 % sur la journée après des propos de Trump sur l'Iran",
+   "source": "Global Oil Shock (ICE, Reuters, CNBC)"
+  },
+  {
+   "label": "Taux d'emprunt de la France à 10 ans (23 déc. 2026)",
+   "value": "4,70 %",
+   "note": "Contre 4,66 % la veille ; Bund allemand à 3,26 %",
+   "source": "AFP via Bourse Direct"
+  },
+  {
+   "label": "Taux de dépôt de la BCE (décision du 17 déc. 2026)",
+   "value": "2,75 %",
+   "note": "Troisième hausse de l'année",
+   "source": "Banque de France / BCE"
+  },
+  {
+   "label": "Inflation américaine PCE (novembre 2026, publiée le 23 déc.)",
+   "value": "3,8 % sur un an",
+   "note": "Hors énergie et alimentation : 3,4 %, plus haut depuis trois ans",
+   "source": "AFP via Bourse Direct, Babypips"
+  },
+  {
+   "label": "Croissance américaine (3e trimestre 2026, estimation finale du 23 déc.)",
+   "value": "+4,3 % en rythme annualisé",
+   "note": "Chiffre confirmé, inchangé par rapport à l'estimation précédente",
+   "source": "AFP via Bourse Direct"
+  }
+ ],
+ "items": [
+  {
+   "cat": "politique",
+   "title": "Présidentielle : le vote avancé aux 11 et 25 avril",
+   "summary": "L'Élysée a fixé mercredi les dates de la présidentielle 2027 : premier tour le dimanche 11 avril, second tour le 25 avril. Le calendrier précédent prévoyait les 18 avril et 2 mai. Les Antilles, la Guyane, la Polynésie et Saint-Pierre-et-Miquelon voteront la veille. La collecte des parrainages commencera après le décret de convocation, attendu fin janvier.",
+   "why": "Le second tour n'aura plus lieu au lendemain du 1er-Mai. Jean-Luc Mélenchon dénonce une situation « insupportable », tandis que le camp de Raphaël Glucksmann, qui demandait ce changement, s'en félicite.",
+   "sources": [
+    {
+     "name": "Élysée",
+     "url": "https://www.elysee.fr/emmanuel-macron/2026/12/23/communique-de-presse-1"
+    },
+    {
+     "name": "LCP",
+     "url": "https://lcp.fr/actualites/presidentielle-2027-les-dates-de-l-election-avancees-aux-11-et-25-avril-annonce-l-elysee"
+    },
+    {
+     "name": "Entrevue",
+     "url": "https://entrevue.fr/en/presidentielle-2027/presidentielle-avancee-melenchon-denonce-une-situation-insupportable/"
+    }
+   ]
+  },
+  {
+   "cat": "politique",
+   "title": "Budget 2027 : 10,9 milliards de crédits gelés avant la présidentielle",
+   "summary": "Une circulaire de la direction du budget, rendue publique le 22 décembre, porte le taux de mise en réserve des crédits de 5,5 % à 6,5 %. Cela représente 10,9 milliards d'euros, contre environ 9 milliards en 2026. Les « engagements structurants » sont reportés après la présidentielle, sauf les programmes d'armement. Éric Coquerel (LFI) dénonce une « annonce en catimini ».",
+   "why": "Le gouvernement veut laisser des marges au prochain exécutif, qui pourra dégeler ces sommes. Pour les ministères, cela veut dire moins de dépenses possibles début 2027.",
+   "sources": [
+    {
+     "name": "LCP",
+     "url": "https://lcp.fr/actualites/budget-2027-le-gouvernement-renforce-le-gel-des-credits-des-ministeres-avant-l-election"
+    }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "Bourse : le CAC 40 gagne 1,07 % avant Noël",
+   "summary": "Le CAC 40 a fini mercredi à 8 355,68 points, sa cinquième hausse d'affilée et +2,47 % depuis lundi. Les banques ont mené la hausse : BNP Paribas +1,39 %, Société Générale +1,23 %. Aux États-Unis, l'inflation PCE reste à 3,8 % sur un an et la croissance du 3e trimestre est confirmée à 4,3 %. La Bourse de Paris ferme à 14h05 ce jeudi et reste fermée vendredi.",
+   "why": "Avec une inflation américaine haute, les marchés parient largement sur une hausse des taux de la Fed fin janvier. Cela pèse aussi sur les taux européens : l'OAT à 10 ans monte à 4,70 %.",
+   "sources": [
+    {
+     "name": "AFP via Bourse Direct",
+     "url": "https://www.boursedirect.fr/fr/actualites/categorie/economie/la-bourse-de-paris-termine-en-nette-hausse-afp-cbdbd93b21114f9d8b852c459d6a9d25828c305e"
+    },
+    {
+     "name": "Moneyvox",
+     "url": "https://www.moneyvox.fr/bourse/actualites/111883/belle-hausse-du-cac-40-le-luxe-inquiete-le-journal-de-la-bourse-du-mercredi-23-decembre-2026"
+    }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "Pétrole : le Brent retombe à 90,65 dollars malgré les attaques en Irak",
+   "summary": "Le Brent a perdu 3,5 % mercredi, à 90,65 dollars le baril. Donald Trump a dit n'avoir « pas de plan immédiat » contre l'Iran. Le même jour, des drones ont visé trois pétroliers près du port de Bassora, en Irak. Une source sécuritaire irakienne a dit que le pays ne pouvait plus exporter de pétrole, ce que d'autres sources contestent.",
+   "why": "Le pétrole représente environ 90 % des recettes de l'État irakien. Pour les entreprises françaises, ces à-coups se retrouvent vite dans le prix du gazole et des matériaux.",
+   "sources": [
+    {
+     "name": "Global Oil Shock",
+     "url": "https://globaloilshock.com/en/news/brent-crude-price-trump-iran-tankers-basra-23-december-2026/"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports"
+    }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "Chine et États-Unis prolongent leur trêve commerciale jusqu'au 10 juillet",
+   "summary": "Le secrétaire au Trésor Scott Bessent et le représentant au commerce Jamieson Greer ont annoncé mercredi une prolongation de six mois. La trêve devait expirer le 10 janvier 2027. Pékin l'a confirmée jeudi. Les surtaxes existantes ne disparaissent pas pour autant et les contrôles sur les puces restent en place.",
+   "why": "Cela évite une reprise de la guerre douanière en début d'année, au moment où le Congrès américain vient de durcir les exportations de puces vers la Chine.",
+   "sources": [
+    {
+     "name": "Libnanews",
+     "url": "https://libnanews.com/chine-etats-unis-une-treve-commerciale-prolongee-jusquau-10-juillet-2027/"
+    }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "Ukraine : trêve de Noël de 48 heures après des frappes sur Kiev",
+   "summary": "Une trêve négociée sous l'égide des États-Unis est entrée en vigueur mercredi à 23h, heure locale, jusqu'à vendredi même heure. Juste avant, des missiles russes ont tué au moins six personnes à Kiev et touché le siège local du CICR. Emmanuel Macron a dénoncé « le cynisme de la Russie ». Deux autres trêves sont prévues pour le Nouvel An et le Noël orthodoxe.",
+   "why": "Ces pauses sont un test : Paris espère qu'elles ouvriront la voie à un armistice et à des négociations au-delà du 8 janvier.",
+   "sources": [
+    {
+     "name": "Ouest-France",
+     "url": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-debut-de-la-treve-de-noel-macron-denonce-le-cynisme-russe-apres-des-bombardements-le-point-sur-la-nuit-95260408-ff18-11f1-941a-fad2d65d6924"
+    },
+    {
+     "name": "Ouest-France",
+     "url": "https://www.ouest-france.fr/europe/ukraine/debut-de-la-treve-de-noel-entre-la-russie-et-lukraine-pour-48-heures-cdb55db6-ff16-11f1-941a-fad2d65d6924"
+    }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "La Finlande abat un engin sans pilote venu de Russie",
+   "summary": "Des F/A-18 Hornet finlandais ont abattu mercredi un objet sans pilote entré par la frontière orientale. Il a été neutralisé dans le centre du pays, près de Pihtipudas, sans faire de victime. L'armée de l'air ne sait pas encore s'il s'agit d'un drone ou d'un missile. Le président Alexander Stubb a écrit que « la guerre fait rage à proximité de nos frontières ».",
+   "why": "La Finlande, membre de l'Otan, est voisine directe de la Russie. L'incident montre que la guerre en Ukraine déborde sur les pays proches.",
+   "sources": [
+    {
+     "name": "Ouest-France",
+     "url": "https://www.ouest-france.fr/europe/finlande/un-objet-sans-pilote-la-finlande-a-abattu-un-engin-volant-venant-de-russie-a917628c-feea-11f1-941a-fad2d65d6924"
+    }
+   ]
+  },
+  {
+   "cat": "entreprises",
+   "title": "Eurazeo chute de 11 % après un avertissement",
+   "summary": "L'action Eurazeo a perdu 11,05 % mercredi, à 47,32 euros, plus forte baisse du SBF 120. La société d'investissement prévoit une baisse de 7 % à 9 % de la valeur de ses participations directes en 2026. Elle cite la baisse des valorisations comparables et la hausse des taux, qui pèse sur l'immobilier. Sa collecte dépasse en revanche l'objectif, à plus de 4,6 milliards d'euros.",
+   "why": "C'est un exemple concret de l'effet des hausses de taux sur la valeur des actifs, un point clé en contrôle de gestion et en évaluation d'entreprise.",
+   "sources": [
+    {
+     "name": "Moneyvox",
+     "url": "https://www.moneyvox.fr/bourse/actualites/111883/belle-hausse-du-cac-40-le-luxe-inquiete-le-journal-de-la-bourse-du-mercredi-23-decembre-2026"
+    },
+    {
+     "name": "AFP via Bourse Direct",
+     "url": "https://www.boursedirect.fr/fr/actualites/categorie/economie/la-bourse-de-paris-termine-en-nette-hausse-afp-cbdbd93b21114f9d8b852c459d6a9d25828c305e"
+    }
+   ]
+  },
+  {
+   "cat": "entreprises",
+   "title": "Alstom bondit grâce à un contrat de métro au Brésil",
+   "summary": "Alstom a pris 6,28 % mercredi, à 9,17 euros, meilleure hausse du SBF 120. Le groupe a décroché un contrat de 107 millions d'euros pour dix rames de métro à Salvador, au Brésil.",
+   "why": "Les contrats à l'export pèsent lourd dans le carnet de commandes d'un constructeur ferroviaire. Le marché a salué celui-ci dans une séance pourtant calme.",
+   "sources": [
+    {
+     "name": "AFP via Bourse Direct",
+     "url": "https://www.boursedirect.fr/fr/actualites/categorie/economie/la-bourse-de-paris-termine-en-nette-hausse-afp-cbdbd93b21114f9d8b852c459d6a9d25828c305e"
+    }
+   ]
+  },
+  {
+   "cat": "btp",
+   "title": "NGE sécurise le tunnel fluvial de Chalifert",
+   "summary": "Pour Voies navigables de France, NGE sécurise ce tunnel de 300 m construit en 1834 sur le canal de Meaux à Chalifert (Seine-et-Marne). Il est fermé depuis novembre 2025 à cause de désordres sur la voûte. Le marché vaut 4,4 millions d'euros : béton projeté au robot, 165 tonnes de cintres, structure métallique provisoire sur 50 m. Plusieurs filiales travaillent ensemble, dont NGE Fondations, NGE TMF et Guintoli.",
+   "why": "La réouverture à la navigation est prévue au printemps 2027. Le chantier montre le savoir-faire du groupe sur les ouvrages anciens.",
+   "sources": [
+    {
+     "name": "Construction BTP",
+     "url": "https://www.constructionbtp.com/infrastructures/article/2026/12/22/157103/nge-securise-tunnel-fluvial-chalifert-seineetmarne"
+    }
+   ]
+  },
+  {
+   "cat": "btp",
+   "title": "Grand Paris Express : la ligne 18 n'ouvrira pas en 2026",
+   "summary": "Île-de-France Mobilités a confirmé le 22 décembre que le premier tronçon, entre Massy-Palaiseau et Christ de Saclay, n'ouvrira pas cette année. La mise en service est visée au premier trimestre 2027, sans date précise. Valérie Pécresse estime qu'« en termes d'exploitation et de sécurité, le compte n'y est pas ». Le tronçon compte quatre gares et un viaduc de 6,7 km.",
+   "why": "C'est le premier tronçon de ligne nouvelle du Grand Paris Express. Chaque retard décale les retombées attendues autour du plateau de Saclay.",
+   "sources": [
+    {
+     "name": "Sortiraparis",
+     "url": "https://www.sortiraparis.com/actualites/a-paris/articles/338697-grand-paris-express-l-ouverture-de-la-ligne-18-desormais-attendue-au-premier-trimestre-2027"
+    },
+    {
+     "name": "Économie Matin",
+     "url": "https://www.economiematin.fr/ligne-18-grand-paris-express-massy-saclay-report-premier-trimestre-2027"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "title": "S&P abaisse la note de crédit de Nvidia",
+   "summary": "S&P Global Ratings a dégradé Nvidia d'un cran, de AA à AA-, avec une perspective négative. L'agence cite des faiblesses du contrôle interne et des enquêtes en cours sur le respect des règles d'exportation, sans qu'aucune infraction ne soit établie. L'action a perdu environ 4 % dans la séance de mardi.",
+   "why": "Ce n'est pas la solidité financière de Nvidia qui est en cause mais sa gouvernance, ce qui est rare pour une note de crédit. Une nouvelle baisse reste possible.",
+   "sources": [
+    {
+     "name": "StockTitan",
+     "url": "https://www.stocktitan.net/articles/nvidia-credit-rating-cut-sp-aa-minus-december-2026"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "title": "Un cancer contagieux découvert chez un poisson d'eau douce",
+   "summary": "Des chercheurs de l'université du Vermont décrivent dans Nature un mélanome qui se transmet d'un poisson à l'autre chez la barbotte brune. Les cellules tumorales passent directement d'un individu à l'autre. C'est le premier cancer transmissible connu chez un poisson d'eau douce, et le quatrième chez un animal. Aucun danger connu pour l'humain.",
+   "why": "Les cancers transmissibles sont très rares. Les étudier aide à comprendre comment une tumeur échappe au système immunitaire d'un autre individu.",
+   "sources": [
+    {
+     "name": "ScienceDaily (université du Vermont)",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "title": "L'IA réduit de 60 % l'usure des électrolyseurs à hydrogène",
+   "summary": "Des ingénieurs du MIT ont mis au point une commande pilotée par IA pour les électrolyseurs qui produisent de l'hydrogène vert. Sur des essais de 200 heures, elle réduit d'environ 60 % la dégradation des cellules par rapport à une stratégie fondée sur le seul prix de l'électricité, à production comparable. Les travaux sont publiés dans Nature Chemical Engineering. Le contrôleur a été entraîné en simulation à partir de mesures en laboratoire.",
+   "why": "L'usure des électrolyseurs est l'un des freins au coût de l'hydrogène vert. Le résultat reste à confirmer à l'échelle industrielle.",
+   "sources": [
+    {
+     "name": "MIT News",
+     "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Quelle est la nouvelle date du premier tour de la présidentielle 2027 ?",
+   "options": [
+    "18 avril 2027",
+    "25 avril 2027",
+    "4 avril 2027",
+    "11 avril 2027"
+   ],
+   "answer": 3,
+   "explain": "L'Élysée a avancé le scrutin d'une semaine : premier tour le 11 avril, second tour le 25 avril 2027."
+  },
+  {
+   "q": "Quelle note de crédit S&P attribue-t-il désormais à Nvidia ?",
+   "options": [
+    "AA-",
+    "A+",
+    "AA+",
+    "A-"
+   ],
+   "answer": 0,
+   "explain": "S&P a abaissé Nvidia d'un cran, de AA à AA-, avec une perspective négative, pour des raisons de gouvernance."
+  },
+  {
+   "q": "Jusqu'à quand la trêve commerciale entre la Chine et les États-Unis est-elle prolongée ?",
+   "options": [
+    "10 janvier 2027",
+    "10 avril 2027",
+    "10 juillet 2027",
+    "10 octobre 2027"
+   ],
+   "answer": 2,
+   "explain": "Washington a annoncé une prolongation de six mois, du 10 janvier au 10 juillet 2027."
+  }
+ ]
+}
