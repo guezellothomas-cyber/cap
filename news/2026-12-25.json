@@ -1,0 +1,199 @@
+{
+ "date": "2026-12-25",
+ "generatedAt": "2026-12-25T06:38:02+01:00",
+ "lede": "Emmanuel Macron annonce un accès accéléré au Rasonque, un nouveau médicament contre le cancer du pancréas, espéré dès janvier. En Ukraine, la trêve de Noël tient dans l'ensemble malgré des violations dénoncées des deux côtés, et la Bourse de Paris a fini la semaine en hausse avant la pause de Noël.",
+ "figures": [
+  {
+   "label": "CAC 40 (clôture du jeudi 24 déc. 2026)",
+   "value": "8 382,20 points",
+   "note": "+0,32 % en demi-séance, +2,79 % sur la semaine. Reprise lundi 28 décembre",
+   "source": "AFP via Boursorama"
+  },
+  {
+   "label": "CAC 40 depuis le 1er janvier (au 24 déc. 2026)",
+   "value": "+2,86 %",
+   "note": "Loin de l'Euro Stoxx 50 (+8,04 %) et de Londres (+10,22 %)",
+   "source": "AFP via Boursorama"
+  },
+  {
+   "label": "Brent, contrat de février (24 déc. 2026, en début d'après-midi)",
+   "value": "88,25 $ le baril",
+   "note": "-0,2 % sur la journée, WTI à 81 $",
+   "source": "BFM Bourse"
+  },
+  {
+   "label": "Euro face au dollar (24 déc. 2026, en début d'après-midi)",
+   "value": "1,0693 $",
+   "note": "+0,15 % sur la journée",
+   "source": "BFM Bourse"
+  },
+  {
+   "label": "Taux de dépôt de la BCE (décision du 17 déc. 2026)",
+   "value": "2,75 %",
+   "note": "Troisième hausse de l'année",
+   "source": "Banque de France / BCE"
+  },
+  {
+   "label": "Smic mensuel brut, 35 h (depuis le 1er déc. 2026)",
+   "value": "1 897,35 €",
+   "note": "Hausse anticipée de 1,6 %, soit 1 501,94 € net",
+   "source": "Service-public.gouv.fr"
+  }
+ ],
+ "items": [
+  {
+   "cat": "politique",
+   "title": "Cancer du pancréas : Macron annonce un accès accéléré au Rasonque",
+   "summary": "Jeudi, Emmanuel Macron a annoncé sur X un « accès accéléré » au Rasonque en France, négocié avec le laboratoire américain Revolution Medicines. Il espère que le médicament sera disponible et remboursé dès janvier. Autorisé dans l'UE le 16 novembre, il est déjà vendu en Allemagne, en Autriche et en Italie. Il ne guérit pas la maladie mais allonge la survie médiane à 12,4 mois, contre 6,7 mois avec la chimiothérapie seule.",
+   "why": "L'annonce arrive deux jours après la plainte d'une patiente contre le Premier ministre et la ministre de la Santé. Elle illustre la lenteur de l'accès aux nouveaux médicaments en France, où l'avis de la HAS reste attendu.",
+   "sources": [
+    { "name": "L'Express via Orange Actu", "url": "https://actu.orange.fr/france/cancer-du-pancreas-emmanuel-macron-repond-a-valerie-paecht-et-annonce-un-acces-accelere-au-rasonque-dans-l-hexagone-l-express-via-6medias-CNT000002uiYjO.html" },
+    { "name": "Pourquoi Docteur", "url": "https://www.pourquoidocteur.fr/Articles/Question-d-actu/56643-Cancer-pancreas-patiente-attaque-gouvernement-justice" }
+   ]
+  },
+  {
+   "cat": "politique",
+   "title": "Lecornu veut faire voter quatre textes avant la campagne",
+   "summary": "Selon Europe 1, Sébastien Lecornu pourrait procéder à un dernier remaniement après un réveillon en Guyane. L'objectif : libérer des ministres pour la campagne présidentielle, surtout pour Édouard Philippe. Quatre projets de loi restent sur son bureau : logement, polices municipales, violences sexistes et sexuelles, et le texte « casseur-payeur ». L'Assemblée suspend ses travaux le 28 février 2027.",
+   "why": "Sans majorité, le gouvernement veut montrer que le pays reste gouvernable. Le texte logement intéresse directement le secteur du BTP.",
+   "sources": [
+    { "name": "Europe 1", "url": "https://europe1.fr/politique/avant-de-quitter-matignon-sebastien-lecornu-espere-faire-adopter-un-maximum-de-textes-1263233" }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "Bourse : le CAC 40 finit la semaine en hausse avant Noël",
+   "summary": "Le CAC 40 a gagné 0,32 % jeudi, à 8 382,20 points, lors d'une séance écourtée. Sur la semaine, l'indice prend 2,79 %, porté par la prolongation de la trêve commerciale entre Pékin et Washington. Renault a bondi de 2,06 % et Michelin de 0,61 % après le rachat d'Impreg, spécialiste de la réhabilitation de canalisations d'eau. Les volumes sont restés faibles, sous 700 millions d'euros.",
+   "why": "Depuis janvier, Paris ne gagne que 2,86 %, plombé par le luxe et l'automobile. Stellantis a perdu plus des deux tiers de sa valeur cette année.",
+   "sources": [
+    { "name": "AFP via Boursorama", "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-en-hausse-avant-de-prendre-conge-pour-noel-6ca0f8b90848085204289f673e94b0ec" },
+    { "name": "BFM Bourse", "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-avant-la-pause-de-noel-le-cac-40-termine-en-hausse-porte-par-l-extension-de-la-treve-commerciale-entre-pekin-et-washington-1176274.html" },
+    { "name": "Michelin (communiqué)", "url": "https://www.globenewswire.com/news-release/2026/12/23/3427013/0/en/michelin-to-acquire-impreg-group-continuing-its-growth-in-polymer-composite-solutions.html" }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "Terres rares : la Chine menace de riposter à une loi américaine",
+   "summary": "Selon Reuters, Pékin envisage d'élargir ses restrictions d'exportation de terres rares, voire de les interdire. Ce serait une riposte à une loi votée lundi par le Congrès américain. Elle pousserait les Pays-Bas et le Japon à limiter leurs ventes de machines à puces à la Chine. Donald Trump n'a pas dit s'il la signerait. Reuters n'a pas pu confirmer qu'une décision a été prise.",
+   "why": "Les terres rares sont indispensables aux moteurs électriques, à l'électronique et à la défense. La suspension des règles chinoises d'octobre 2025 expire le 10 janvier.",
+   "sources": [
+    { "name": "Reuters via Irish Examiner", "url": "https://www.irishexaminer.com/world/arid-41954029.html" }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "Ukraine : la trêve de Noël tient malgré des accusations croisées",
+   "summary": "La trêve de 48 heures négociée par Washington est entrée en vigueur mercredi soir et court jusqu'à la fin du 25 décembre. L'armée ukrainienne dit avoir relevé plus de 100 violations russes jeudi. Moscou accuse Kiev de 337 lancements de drones. Vladimir Poutine parle de violations « mineures », Volodymyr Zelensky d'une situation « calme sur la plupart du front ».",
+   "why": "La France, l'Allemagne, l'Italie, la Pologne et le Royaume-Uni demandent un cessez-le-feu sans interruption jusqu'au 8 janvier. Le Kremlin dit qu'aucune prolongation n'est discutée pour l'instant.",
+   "sources": [
+    { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes" },
+    { "name": "Anadolu", "url": "https://aa.com.tr/en/russia-ukraine-war/christmas-ceasefire-between-russia-ukraine-goes-into-effect/4169217" }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "ONU : Catherine Pollard dirigera l'organisation par intérim",
+   "summary": "L'Assemblée générale de l'ONU a nommé la diplomate guyanienne Catherine Pollard secrétaire générale par intérim pour deux mois, à partir du 1er janvier 2027. Le Conseil de sécurité n'a pas réussi à s'accorder sur un successeur à António Guterres, dont le mandat finit le 31 décembre. Elle sera la première femme à diriger l'ONU.",
+   "why": "Ce blocage montre les divisions entre grandes puissances au Conseil de sécurité. Le choix du prochain secrétaire général reste ouvert.",
+   "sources": [
+    { "name": "SNRT News", "url": "https://snrtnews.com/fr/article/lassemblee-generale-nomme-catherine-pollard-au-poste-de-secretaire-generale-par-interim-de" }
+   ]
+  },
+  {
+   "cat": "entreprises",
+   "title": "Renault écarté d'un possible rapprochement Nissan-Toyota",
+   "summary": "Selon la presse japonaise, Toyota veut fournir ses systèmes hybrides à Nissan et à d'autres constructeurs. Renault, premier actionnaire de Nissan, dit ne pas avoir été informé de ces discussions. Le groupe estime qu'il devrait y être associé si elles se confirment. Jeudi, l'action Renault a pris 2,06 % après un bond de 12,75 % de Nissan à Tokyo.",
+   "why": "L'alliance Renault-Nissan s'est beaucoup distendue. Un accord avec Toyota rapprocherait Nissan d'un concurrent direct de Renault.",
+   "sources": [
+    { "name": "Agerpres via Economica", "url": "https://www.economica.net/toyota-si-nissan-se-pregatesc-sa-incheie-un-parteneriat-anunta-presa-japoneza-renault-spune-ca-nu-este-implicat-si-ca-nu-a-fost-informat_1007821.html/amp" },
+    { "name": "AFP via Boursorama", "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-en-hausse-avant-de-prendre-conge-pour-noel-6ca0f8b90848085204289f673e94b0ec" }
+   ]
+  },
+  {
+   "cat": "entreprises",
+   "title": "Abivax demande l'autorisation de son médicament aux États-Unis",
+   "summary": "La biotech française Abivax a déposé auprès de la FDA une demande d'autorisation pour l'obefazimod, contre la rectocolite hémorragique modérée à sévère. Le dossier s'appuie sur des essais de phase 3 jugés positifs. L'entreprise prépare un lancement américain et prévoit d'autres demandes en 2027. Son action a gagné environ 3 % jeudi.",
+   "why": "C'est une étape clé pour l'une des rares biotechs françaises proches de la commercialisation d'un traitement aux États-Unis.",
+   "sources": [
+    { "name": "Abivax (communiqué)", "url": "https://www.webdisclosure.com/article/abivax-soumet-une-demande-dautorisation-de-mise-sur-le-marche-amm-a-la-fda-pour-lobefazimod-dans-le-traitement-de-la-colite-ulcereuse-90Teb1BRSjU" },
+    { "name": "BFM Bourse", "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-avant-la-pause-de-noel-le-cac-40-termine-en-hausse-porte-par-l-extension-de-la-treve-commerciale-entre-pekin-et-washington-1176274.html" }
+   ]
+  },
+  {
+   "cat": "btp",
+   "title": "Eiffage et Vinci construiront le nouveau QG de l'Otan à Mons",
+   "summary": "Un groupement Eiffage, Jan De Nul, Vinci et EEG a remporté le 22 décembre le chantier du nouveau quartier général du SHAPE, à Mons en Belgique. Le contrat dépasse 922 millions d'euros et inclut des infrastructures pour l'agence de communication de l'Otan. Eiffage en détient 40 %, soit environ 369 millions. Les travaux doivent durer 52 mois à partir de l'été 2027.",
+   "why": "La hausse des dépenses de défense en Europe ouvre de gros marchés aux majors du BTP. Le financement est partagé entre 32 pays de l'Otan et la Belgique.",
+   "sources": [
+    { "name": "Eiffage (communiqué)", "url": "https://www.webdisclosure.com/article/construction-du-nouveau-quartier-general-du-shape-confiee-a-eiffage-et-ses-partenaires-Tk4REIbcLHg" }
+   ]
+  },
+  {
+   "cat": "btp",
+   "title": "Nexity veut vendre ses résidences étudiantes Studéa",
+   "summary": "Nexity est entré en négociations exclusives pour céder sa filiale Studéa au groupe familial Valority. L'opération valorise Studéa à 112 millions d'euros. La filiale gère 138 résidences étudiantes. La vente pourrait être bouclée au premier semestre 2027, sous réserve de l'Autorité de la concurrence. L'action Nexity a gagné 3,9 % jeudi.",
+   "why": "Le promoteur se recentre sur son métier et réduit sa dette dans un marché du logement neuf toujours difficile.",
+   "sources": [
+    { "name": "Nexity (communiqué)", "url": "https://www.globenewswire.com/news-release/2026/12/23/3427038/0/en/nexity-enters-into-exclusive-negociations-for-the-sale-of-studéa.html" },
+    { "name": "BFM Bourse", "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-avant-la-pause-de-noel-le-cac-40-termine-en-hausse-porte-par-l-extension-de-la-treve-commerciale-entre-pekin-et-washington-1176274.html" }
+   ]
+  },
+  {
+   "cat": "tech",
+   "title": "Sam Altman réclame une agence fédérale pour encadrer l'IA",
+   "summary": "Le patron d'OpenAI a proposé sur X la création d'une agence fédérale américaine dédiée à la sécurité de l'IA. Elle viserait les modèles les plus puissants, capables de causer des dommages « catastrophiques ». Ces systèmes devraient respecter des limites de capacités et prouver leur sûreté avant d'aller plus loin. Il s'agit d'une proposition, pas d'un projet de loi.",
+   "why": "Il est rare qu'un dirigeant de l'IA demande à être davantage encadré. L'Europe dispose déjà d'un cadre avec l'AI Act.",
+   "sources": [
+    { "name": "SiliconANGLE", "url": "https://siliconangle.com/2026/12/23/sam-altman-wants-the-us-government-to-create-a-federal-agency-to-regulate-ai-systems/" }
+   ]
+  },
+  {
+   "cat": "tech",
+   "title": "Mistral lance une équipe dédiée à la recherche scientifique",
+   "summary": "La start-up française Mistral AI a lancé Mistral Discovery, une équipe d'une dizaine de chercheurs. Elle travaille avec le CNRS, l'Inria, le CERN, ASML et Samsung sur des outils ouverts pour les maths, la physique et la simulation. Avec le CERN, Mistral prévoit un modèle entraîné sur des milliards de collisions simulées. Les performances annoncées sont celles revendiquées par Mistral.",
+   "why": "Le champion français de l'IA se positionne sur l'IA pour la science, un terrain très disputé par les géants américains.",
+   "sources": [
+    { "name": "Mistral AI", "url": "https://mistral.ai/fr/news/mistral-discovery/" }
+   ]
+  },
+  {
+   "cat": "science",
+   "title": "Plus de 100 000 fausses références créées par l'IA dans la recherche",
+   "summary": "Une étude publiée dans Nature a analysé environ 5,5 millions d'articles déposés sur arXiv, bioRxiv, SSRN et PubMed Central. Elle estime à plus de 100 000 le nombre de citations d'articles inexistants en 2025. La hausse est forte depuis mi-2024, avec la diffusion des modèles de langage. Près de la moitié des fausses références repérées dans des prépublications sont restées dans la version publiée.",
+   "why": "Ces références inventées polluent la littérature scientifique. L'étude, menée par Cornell, appelle à mieux contrôler les bibliographies.",
+   "sources": [
+    { "name": "Unite.AI", "url": "https://www.unite.ai/nature-paper-estimates-over-100-000-hallucinated-citations/" },
+    { "name": "IFLScience", "url": "https://www.iflscience.com/ai-may-have-hallucinated-over-100000-citations-in-scientific-papers-in-2025-alone-and-the-problem-is-growing-85524" }
+   ]
+  },
+  {
+   "cat": "science",
+   "title": "Alzheimer : une protéine perturbe le fonctionnement des neurones",
+   "summary": "Des chercheurs de l'Institut Weizmann montrent dans Nature que la protéine TDP-43, quand elle s'accumule hors du noyau, piège d'autres protéines. Cela provoque des erreurs dans la lecture des gènes des neurones. Environ un cinquième de ces erreurs dans les cerveaux atteints d'Alzheimer pourrait venir de TDP-43. Le lien avec les plaques amyloïdes repose sur des cellules en labo et ne prouve pas de lien de cause à effet.",
+   "why": "Le mécanisme est aussi présent dans la maladie de Charcot et certaines démences. Il ouvre des pistes de traitement, sans thérapie à ce stade.",
+   "sources": [
+    { "name": "EurekAlert! (Institut Weizmann)", "url": "https://www.eurekalert.org/news-releases/1157165" }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Contre quel cancer le Rasonque est-il prescrit ?",
+   "options": ["Le cancer du poumon", "Le cancer du côlon", "Le cancer du pancréas", "Le cancer du sein"],
+   "answer": 2,
+   "explain": "Le Rasonque traite le cancer du pancréas métastatique. Emmanuel Macron a annoncé un accès accéléré en France, espéré dès janvier."
+  },
+  {
+   "q": "Pour combien de temps Catherine Pollard dirigera-t-elle l'ONU par intérim ?",
+   "options": ["Six mois", "Deux mois", "Un an", "Trois mois"],
+   "answer": 1,
+   "explain": "Elle prendra l'intérim pour deux mois à partir du 1er janvier 2027, faute d'accord au Conseil de sécurité sur un successeur à António Guterres."
+  },
+  {
+   "q": "Dans quelle ville belge sera construit le nouveau QG militaire de l'Otan ?",
+   "options": ["Liège", "Gand", "Namur", "Mons"],
+   "answer": 3,
+   "explain": "Le groupement mené par Eiffage avec Vinci construira le nouveau quartier général du SHAPE à Mons, pour plus de 922 millions d'euros."
+  }
+ ]
+}
