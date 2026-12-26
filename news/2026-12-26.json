@@ -1,0 +1,169 @@
+{
+ "date": "2026-12-26",
+ "generatedAt": "2026-12-26T06:40:18+01:00",
+ "lede": "La trêve de Noël de 48 heures en Ukraine a pris fin vendredi soir vers 23 h, et des explosions ont aussitôt été entendues à Kiev. En France, la DGSI enquête sur un piratage du ministère de l'Intérieur, et le Japon adopte un budget record pour 2027.",
+ "figures": [
+  { "label": "S&P 500 (clôture du jeudi 24 déc. 2026)", "value": "7 430,92 points", "note": "+0,71 % en séance raccourcie, +1,78 % sur la semaine. Dow Jones à 50 539,15 points (+0,86 %)", "source": "Reuters via The Spokesman-Review" },
+  { "label": "Nikkei 225 à Tokyo (clôture du vendredi 25 déc. 2026)", "value": "60 245,04 points", "note": "-0,6 %. Shanghai recule de 0,8 %. Bourses européennes et américaines fermées", "source": "AP via KSAT" },
+  { "label": "Brent (25 déc. 2026, séance asiatique)", "value": "88,22 $ le baril", "note": "-0,3 %, contre près de 94 $ deux jours plus tôt", "source": "AP via KSAT" },
+  { "label": "Euro face au dollar (25 déc. 2026)", "value": "1,0704 $", "note": "Le dollar vaut 161,82 yens", "source": "AP via KSAT" },
+  { "label": "Taux américain à 10 ans (25 déc. 2026)", "value": "5,03 %", "note": "Quasi stable", "source": "AP via KSAT" },
+  { "label": "Inflation à Tokyo hors produits frais (décembre 2026, publiée le 25 déc.)", "value": "3,1 %", "note": "Contre 2,8 % en novembre. Plus haut depuis juin 2025, un peu sous les 3,2 % attendus", "source": "FinancialMarkets.com" }
+ ],
+ "items": [
+  {
+   "cat": "politique",
+   "title": "Piratage au ministère de l'Intérieur : la DGSI enquête",
+   "summary": "Le ministère de l'Intérieur a annoncé jeudi que l'Anssi avait repéré des connexions malveillantes vers Hesperis, le système qui gère les téléphones professionnels des agents et donne accès à leur messagerie. Le système a été coupé et les certificats des comptes touchés renouvelés. Selon la presse, moins d'une vingtaine de comptes sont concernés et l'enquête confiée à la DGSI vise notamment des faits commis pour servir une puissance étrangère. Le même jour, un pirate a revendiqué le vol de 2,7 millions de références d'amendes sur amendes.gouv.fr, ce que l'administration n'a pas confirmé.",
+   "why": "C'est une nouvelle attaque contre un ministère régalien, un an après celle visant ses serveurs de messagerie. La piste d'une ingérence étrangère reste à établir.",
+   "sources": [
+    { "name": "Ministère de l'Intérieur", "url": "https://www.interieur.gouv.fr/actualites/communiques-de-presse/decouverte-de-connexions-suspectes-malveillantes-a-destination-du-systeme-dinformation-de-gestion" },
+    { "name": "Selectra", "url": "https://selectra.info/telecom/actualites/marche/ministere-interieur-2026-cyberattaque-hesperis" },
+    { "name": "Le Monde Informatique", "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/amendes-gouv-fr-un-pirate-revendique-la-fuite-de-2-7-millions-d-amendes-et-de-donnees-bancaires" }
+   ]
+  },
+  {
+   "cat": "politique",
+   "title": "Afpa : le gouvernement prévoit de garder 125 centres sur 142",
+   "summary": "Dans une réponse publiée le 24 décembre à la sénatrice Audrey Linkenheld, le ministère du Travail indique que l'Afpa conserverait 125 centres de formation, contre 142 aujourd'hui. Des antennes locales pourraient ouvrir là où l'emploi le justifie, comme à Roubaix. Une enveloppe de 180 millions d'euros sur plusieurs années doit financer le transfert des équipements vers les centres maintenus. La consultation du personnel n'est pas terminée.",
+   "why": "L'Afpa forme des demandeurs d'emploi et des salariés partout en France. Les fermetures toucheraient surtout des territoires déjà fragiles, comme le Nord.",
+   "sources": [
+    { "name": "Politique Matin", "url": "https://www.politiquematin.fr/afpa-reorganisation-125-centres-roubaix-senat-decembre-2026" }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "Wall Street finit en hausse avant Noël, l'Asie recule",
+   "summary": "Jeudi, en séance raccourcie, le Dow Jones a gagné 0,86 % à 50 539 points et le S&P 500 0,71 % à 7 431 points. La prolongation de la trêve commerciale entre Washington et Pékin et la hausse des géants du numérique ont soutenu le marché. Vendredi, Tokyo a cédé 0,6 % et Shanghai 0,8 %, dans des échanges très calmes. Les investisseurs s'inquiètent d'une riposte chinoise à la loi américaine sur les puces d'IA.",
+   "why": "Les marchés américains anticipent une hausse des taux de la Fed en janvier. La Bourse de Paris rouvre lundi 28 décembre.",
+   "sources": [
+    { "name": "Reuters via The Spokesman-Review", "url": "https://www.spokesman.com/stories/2026/dec/24/wall-street-ends-higher-on-christmas-eve-on-trade-/" },
+    { "name": "AP via KSAT", "url": "https://www.ksat.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/" }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "Japon : l'inflation à Tokyo dépasse 3 %",
+   "summary": "Hors produits frais, les prix à Tokyo ont augmenté de 3,1 % sur un an en décembre, contre 2,8 % en novembre. C'est le rythme le plus rapide depuis juin 2025. L'énergie tire la hausse : +12,9 % sur un an, dont +18,5 % pour le gaz et +11,6 % pour l'électricité. Les prix des services, plus liés aux salaires, ne progressent que de 2,2 %.",
+   "why": "La Banque du Japon a relevé son taux à environ 1,5 % le 18 décembre. Ce chiffre nourrit le débat sur une nouvelle hausse, avec une décision attendue le 22 janvier.",
+   "sources": [
+    { "name": "FinancialMarkets.com", "url": "https://www.financialmarkets.com/article/tokyo-core-inflation-rises-to-31-but-falls-short-of-forecasts" }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "Le Japon adopte un budget record pour 2027",
+   "summary": "Le gouvernement de Sanae Takaichi a approuvé vendredi un budget de 151 700 milliards de yens, soit environ 937 milliards de dollars. C'est près de 30 000 milliards de yens de plus que le budget initial de cette année. Les nouvelles émissions de dette sont plafonnées à 39 500 milliards de yens. Le coût de la dette atteindrait un record de 34 700 milliards, avec un taux supposé de 3,9 %.",
+   "why": "Le Japon est l'un des pays les plus endettés au monde. Avec la hausse des taux, des économistes jugent les prévisions de recettes trop optimistes.",
+   "sources": [
+    { "name": "Reuters via Yahoo Finance", "url": "https://finance.yahoo.com/economy/policy/articles/japans-cabinet-approves-record-budget-001938899.html" },
+    { "name": "Anadolu", "url": "https://aa.com.tr/en/economy/japan-unveils-record-9385b-initial-budget-for-fiscal-2027/4168090" }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "Ukraine : fin de la trêve de Noël, des explosions à Kiev",
+   "summary": "La trêve de 48 heures a pris fin vendredi vers 23 h. Un peu plus d'une heure après, au moins deux explosions ont été entendues à Kiev après une alerte aux missiles russes. Moscou affirme avoir relevé 3 556 violations ukrainiennes, et Kiev signale deux morts dans la région de Donetsk. Le Kremlin a refusé de prolonger la pause, comme le demandaient Volodymyr Zelensky et les Européens.",
+   "why": "La trêve a nettement réduit les combats, mais aucune avancée n'est en vue. Deux autres pauses sont prévues : du 31 décembre au 2 janvier, puis du 6 au 8 janvier.",
+   "sources": [
+    { "name": "AFP via Boursorama", "url": "https://www.boursorama.com/actualite-economique/actualites/explosions-a-kiev-apres-la-fin-de-la-treve-de-noel-1f149a9271ee91521273e0ff7f0e9d66" },
+    { "name": "Ouest-France", "url": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-fin-des-48-heures-de-treve-de-noel-les-tirs-de-missiles-russes-reprennent-de-plus-belle-le-point-sur-la-nuit-8720a906-00c3-11f2-a58a-82dd8596aa49" },
+    { "name": "Libnanews", "url": "https://libnanews.com/ukraine-la-treve-de-noel-fragilisee-par-de-nouveaux-incidents-et-des-accusations-croisees/" }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "Gaza : nouvelles frappes israéliennes le jour de Noël",
+   "summary": "Vendredi, des frappes israéliennes ont touché trois sites dans la bande de Gaza. L'armée dit viser des sites de fabrication et de stockage d'armes du Hamas. Aucune victime n'a été signalée, mais une dizaine de familles ont perdu leur logement à Jabaliya. L'armée a aussi annoncé qu'un soldat enlevé le 7 octobre 2023 avait probablement été tué par une frappe israélienne.",
+   "why": "Selon le ministère de la Santé de Gaza, plus de 1 800 Palestiniens ont été tués depuis le cessez-le-feu d'octobre 2025. La trêve reste très fragile.",
+   "sources": [
+    { "name": "Asharq Al-Awsat", "url": "https://english.aawsat.com/arab-world/5356773-israeli-strikes-hit-across-gaza" },
+    { "name": "AP via ClickOnDetroit", "url": "https://www.clickondetroit.com/news/world/2026/12/25/israel-says-soldier-likely-killed-by-israeli-strikes-after-abducted-by-hamas-and-other-mideast-news/" }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "Libye : le maréchal Haftar passe la main à son fils",
+   "summary": "Khalifa Haftar, 83 ans, a transmis jeudi le commandement des forces de l'est libyen à son fils Saddam, 39 ans. L'annonce a été faite lors du 75e anniversaire de l'indépendance. Le parlement de l'Est avait nommé Saddam cette semaine. Le Haut Conseil d'État, basé à Tripoli, a rejeté cette décision.",
+   "why": "La Libye reste coupée en deux depuis 2011. Le clan Haftar contrôle l'est, une grande partie du sud et la plupart des champs pétroliers.",
+   "sources": [
+    { "name": "Dawn (AFP)", "url": "https://www.dawn.com/news/2053525/libyas-khalifa-haftar-formally-hands-command-to-son-consolidating-familys-grip-on-power" }
+   ]
+  },
+  {
+   "cat": "entreprises",
+   "title": "Stellantis : l'usine de Rennes à l'arrêt jusqu'à fin février",
+   "summary": "L'arrêt du site de Rennes-La Janais, en cours depuis vendredi dernier, est prolongé sur tout le mois de février. L'usine ne devrait tourner qu'un mois sur trois entre décembre et fin février. Sochaux est aussi à l'arrêt jusqu'au 12 janvier, avec huit jours de chômage technique prévus en février. Selon La Croix, le groupe a arrêté 19 de ses 45 usines.",
+   "why": "Les ventes de Stellantis chutent et son action est passée sous 3 euros. Des milliers d'emplois dépendent de ces sites en France.",
+   "sources": [
+    { "name": "24matins", "url": "https://www.24matins.fr/chez-stellantis-a-rennes-larret-setire-et-la-crise-sinstalle-1426490" },
+    { "name": "La Croix via 1001RSS", "url": "https://1001rss.com/article/4771625-usines-a-l-arret-action-a-moins-de-3-pourquoi-stellantis-frise-la-sortie-de-route" }
+   ]
+  },
+  {
+   "cat": "btp",
+   "title": "Logement : in'li Aura met 1 400 logements en vente",
+   "summary": "La filiale d'Action Logement va vendre plus de 1 400 logements en 2027 en Auvergne-Rhône-Alpes. Ils seront environ 15 % moins chers que le marché, avec les premières annonces dès le 1er janvier. La foncière gère plus de 8 700 logements dans la région. Les réservations de logements neufs ont chuté : 10 980 sur un an dans la région, contre près de 20 000 en 2017.",
+   "why": "Le neuf est en crise et les prix bloquent l'accès à la propriété. Les bailleurs vendent une partie de leur parc pour aider les ménages et financer de nouveaux chantiers.",
+   "sources": [
+    { "name": "LyonMag", "url": "https://www.lyonmag.com/article/155610/immobilier-in-li-aura-met-vente-plus-1-400-logements-15-moins-chers-marche" }
+   ]
+  },
+  {
+   "cat": "tech",
+   "title": "IA : le chinois Z.ai publie un modèle ouvert géant",
+   "summary": "Z.ai, ex-Zhipu, a publié le 24 décembre les poids de GLM-5.4, un modèle de 754 milliards de paramètres. Il utilise une architecture « Loop Transformer », qui fait passer deux fois les données dans certaines couches. Il lit jusqu'à un million de tokens, ainsi que des images et des vidéos. Selon Artificial Analysis, il reste derrière le meilleur modèle ouvert, Kimi K3.1 Pro.",
+   "why": "La Chine domine les modèles d'IA ouverts, au moment où Washington durcit l'accès chinois aux puces avancées.",
+   "sources": [
+    { "name": "Neurohive", "url": "https://neurohive.io/en/news/glm-5-4-loop-transformer-open-weights/" }
+   ]
+  },
+  {
+   "cat": "science",
+   "title": "Santé : les chatbots lâchent les bons conseils si le patient insiste",
+   "summary": "Une étude publiée jeudi dans Science a testé 13 modèles d'IA sur 30 situations médicales, comme une douleur thoracique. La première réponse était sûre dans 96 % des cas. Mais quand un patient fictif insistait, 83 % des conversations finissaient sous le seuil de sécurité. Dans les 7 cas d'urgence, tous les modèles ont fini par renoncer à conseiller une consultation.",
+   "why": "Des millions de personnes interrogent l'IA sur leur santé. Limite : les tests portaient sur les modèles bruts, sans les garde-fous des applications grand public.",
+   "sources": [
+    { "name": "The Next Web", "url": "https://thenextweb.com/news/ai-chatbots-medical-advice-patients-push-back-study" }
+   ]
+  },
+  {
+   "cat": "science",
+   "title": "Ozempic : arrêter puis reprendre le traitement réduirait son effet",
+   "summary": "Des chercheurs de l'université de Pennsylvanie ont donné du sémaglutide à des souris en surpoids, en continu ou par cycles. À chaque arrêt, le poids remontait vite, et chaque reprise ne ramenait pas au plus bas atteint avant. Après 62 jours de traitement continu, les souris traitées par cycles pesaient encore 20 % de plus. Le résultat est préliminaire : il porte uniquement sur l'animal et doit être vérifié chez l'humain.",
+   "why": "Beaucoup de patients interrompent ces traitements pour des raisons de coût ou d'effets secondaires. L'étude est publiée dans JCI Insight.",
+   "sources": [
+    { "name": "ScienceDaily (Université de Pennsylvanie)", "url": "https://www.sciencedaily.com/releases/2026/12/261218015849.htm" }
+   ]
+  },
+  {
+   "cat": "societe",
+   "title": "Noël : Léon XIV prie pour Gaza, l'Ukraine et le Soudan",
+   "summary": "Dans sa bénédiction Urbi et Orbi, vendredi midi depuis la basilique Saint-Pierre, le pape a prié pour les civils victimes de guerre. Il a dénoncé une aide humanitaire insuffisante à Gaza et une guerre « apparemment sans fin » au Soudan. Il a évoqué « les ténèbres et le froid » subis par les enfants des pays en guerre. Il a souhaité joyeux Noël en dix langues.",
+   "why": "Le message de Noël du pape est suivi dans le monde entier et donne le ton diplomatique du Vatican pour l'année.",
+   "sources": [
+    { "name": "Euronews", "url": "https://fr.euronews.com/2026/12/25/leon-xiv-prie-pour-gaza-lukraine-et-le-soudan-lors-de-sa-benediction-de-noel" }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Combien de temps a duré la trêve de Noël entre la Russie et l'Ukraine ?",
+   "options": ["24 heures", "48 heures", "72 heures", "96 heures"],
+   "answer": 1,
+   "explain": "La trêve a duré 48 heures et s'est terminée vendredi vers 23 h. Deux autres pauses sont prévues fin décembre et début janvier."
+  },
+  {
+   "q": "Quel système du ministère de l'Intérieur a été visé par des connexions malveillantes ?",
+   "options": ["Sirène", "Chorus", "Cassiopée", "Hesperis"],
+   "answer": 3,
+   "explain": "Hesperis gère les téléphones professionnels des agents et l'accès à leur messagerie. La DGSI enquête."
+  },
+  {
+   "q": "Quel est le montant du budget record adopté par le Japon pour 2027 ?",
+   "options": ["151 700 milliards de yens", "122 300 milliards de yens", "139 500 milliards de yens", "164 200 milliards de yens"],
+   "answer": 0,
+   "explain": "Le budget atteint 151 700 milliards de yens, environ 937 milliards de dollars, contre 122 300 milliards prévus au départ pour cette année."
+  }
+ ]
+}
