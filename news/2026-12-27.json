@@ -1,0 +1,276 @@
+{
+ "date": "2026-12-27",
+ "generatedAt": "2026-12-27T06:45:00+01:00",
+ "lede": "Kiev accuse la Russie d'avoir tiré des missiles nord-coréens sur une centrale électrique, juste après la fin de la trêve de Noël. En France, un grand cabinet d'avocats d'affaires confirme une cyberattaque, et les pirates menacent de publier ses données vers le 29 décembre.",
+ "figures": [
+  {
+   "label": "Bénéfices industriels en Chine (novembre 2026, publiés le 27 déc.)",
+   "value": "+4,9 % sur un an",
+   "note": "Après +20,1 % en octobre. Sur janvier-novembre : +14,8 %.",
+   "source": "Bureau national des statistiques de Chine, via Reuters"
+  },
+  {
+   "label": "Brent, contrat de mars (clôture du jeudi 24 déc. 2026)",
+   "value": "87,99 $ le baril",
+   "note": "En baisse de 0,52 % sur la séance, +0,22 % sur la semaine de Noël.",
+   "source": "Prixdubaril.com"
+  },
+  {
+   "label": "Inflation en France (novembre 2026)",
+   "value": "2,8 % sur un an",
+   "note": "Après un pic à 3,4 % en octobre. L'Insee prévoit environ 3 % jusqu'en février 2027.",
+   "source": "Insee, Note de conjoncture de décembre 2026"
+  },
+  {
+   "label": "PIB de la France (3e trimestre 2026)",
+   "value": "-0,2 %",
+   "note": "L'Insee prévoit +0,3 % au 4e trimestre et +0,2 % sur l'année 2026.",
+   "source": "Insee, Note de conjoncture de décembre 2026"
+  },
+  {
+   "label": "Taux de chômage en France (été 2026)",
+   "value": "8,2 %",
+   "note": "L'Insee prévoit 8,5 % d'ici juin 2027.",
+   "source": "Insee, Note de conjoncture de décembre 2026"
+  },
+  {
+   "label": "Bilan de la guerre à Gaza (au 26 déc. 2026)",
+   "value": "74 982 morts",
+   "note": "Chiffre du ministère de la Santé de Gaza, dont au moins 1 833 depuis le cessez-le-feu d'octobre 2025.",
+   "source": "Ministère de la Santé de Gaza, via Al Jazeera"
+  }
+ ],
+ "items": [
+  {
+   "cat": "politique",
+   "title": "Présidentielle : Teddy Riner lance sa campagne en Guadeloupe",
+   "summary": "Le judoka, candidat à la présidentielle de 2027 depuis début novembre, a tenu samedi soir au Gosier son premier meeting public. Il est arrivé l'après-midi à l'aéroport de Pointe-à-Pitre pour un accueil populaire. Son séjour en Guadeloupe doit durer jusqu'au 31 décembre. Il met en avant dix engagements, dont la lutte contre les déserts médicaux et la baisse de la dette.",
+   "why": "Sa campagne est en difficulté : les sondages le placent sous 2 % des intentions de vote et son équipe a connu plusieurs départs. Ce meeting doit relancer sa candidature.",
+   "sources": [
+    {
+     "name": "RCI Guadeloupe",
+     "url": "https://rci.fm/guadeloupe/infos/Politique/Presidentielle-2027-Teddy-Riner-en-Guadeloupe-ses-propositions-et-le-deroule-de-sa"
+    },
+    {
+     "name": "Europe 1 (AFP)",
+     "url": "https://www.europe1.fr/politique/2027-teddy-riner-organise-son-premier-meeting-de-campagne-en-guadeloupe-samedi-1263479"
+    }
+   ]
+  },
+  {
+   "cat": "politique",
+   "title": "Cyberattaque : le cabinet d'avocats Darrois confirme être visé",
+   "summary": "Le cabinet parisien Darrois Villey Maillot Brochier, spécialisé en droit des affaires, a confirmé samedi à l'AFP un incident de cybersécurité. Des pirates affirment avoir volé 991 Go de documents judiciaires, financiers et commerciaux. Ils menacent de les publier vers le 29 décembre. Le cabinet a porté plainte et prévient ses clients, parmi lesquels Pavel Durov, Nicolas Sarkozy et le groupe Altrad.",
+   "why": "Après le piratage du ministère de l'Intérieur, c'est une nouvelle attaque visant des données sensibles en France. Les dossiers d'un cabinet d'avocats touchent des dirigeants et des responsables politiques.",
+   "sources": [
+    {
+     "name": "La Libre Belgique (AFP)",
+     "url": "https://www.lalibre.be/international/europe/2026/12/26/un-prestigieux-cabinet-davocats-francais-victime-dune-cyberattaque-les-pirates-menacent-de-devoiler-des-donnees-confidentielles-2MWEPX4VIZGIBAKQC27OKOKXDM/"
+    }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "Chine : les profits industriels ralentissent fortement en novembre",
+   "summary": "Les bénéfices des grandes entreprises industrielles chinoises ont progressé de 4,9 % sur un an en novembre, contre +20,1 % en octobre. Sur onze mois, la hausse atteint 14,8 %. L'électronique double ses profits grâce à l'IA (+103,1 %), mais l'automobile recule de 28,5 %.",
+   "why": "La reprise chinoise repose sur l'export et la haute technologie, pendant que la demande intérieure reste faible. C'est un signal pour les entreprises européennes qui vendent en Chine.",
+   "sources": [
+    {
+     "name": "MarketScreener (Reuters)",
+     "url": "https://www.marketscreener.com/news/china-s-industrial-profit-growth-slows-to-3-month-low-in-november-as-demand-stays-weak-ce7959dbdc89fe27"
+    },
+    {
+     "name": "WHBL (Reuters)",
+     "url": "https://whbl.com/2026/12/26/chinas-industrial-profits-rise-14-8-in-january-november/"
+    }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "Ormuz : nouveaux pétroliers touchés par des mines",
+   "summary": "La marine iranienne affirme que trois pétroliers sont en feu après avoir heurté des mines près du détroit d'Ormuz. Elle dit que l'un d'eux violait son « blocus ». Au large de Bassorah, en Irak, 13 navires ont été visés par des drones. Selon Kpler, les flux dans le détroit tournent autour de 58 % de leur niveau d'avant-guerre.",
+   "why": "Une grande partie du pétrole mondial passe par Ormuz. Ces attaques pèsent sur le prix du Brent, donc sur les carburants et les coûts des entreprises, y compris dans le BTP.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port"
+    },
+    {
+     "name": "The New Arab",
+     "url": "https://www.newarab.com/news/israel-kills-8-gaza-kataib-hezbollah-warns-us-embassy"
+    },
+    {
+     "name": "Prixdubaril.com",
+     "url": "https://prixdubaril.com/news-petrole/75347-petrole-semaine-de-noel-en-aller-retour-pour-le-brent.html"
+    }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "Ukraine : Kiev accuse Moscou de tirer des missiles nord-coréens",
+   "summary": "Volodymyr Zelensky affirme que la Russie a frappé une centrale électrique de Kiev avec des missiles balistiques nord-coréens, juste après la trêve de Noël. Le bilan est d'un mort et de 13 blessés, avec des coupures d'eau dans la capitale. Samedi, des bombes ont tué deux personnes à Sloviansk et un homme à Zaporijjia. Deux nouvelles trêves de 48 heures sont prévues pour le Nouvel An et le Noël orthodoxe.",
+   "why": "Kiev dit manquer d'intercepteurs contre ces missiles. Zelensky affirme aussi que Moscou prépare une frappe massive avant la fin de l'année.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant"
+    }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "Cuba : un navire de guerre américain filmé près des côtes",
+   "summary": "L'USS Hershel « Woody » Williams a été filmé le 24 décembre au large du nord-est de Cuba, avec des hélicoptères sur le pont. Donald Trump dit qu'il décidera dans les « prochaines semaines » si une action militaire est nécessaire. Le président cubain Miguel Díaz-Canel a relevé le niveau d'alerte de l'armée.",
+   "why": "Cuba subit déjà un blocus pétrolier américain. La Chine, la Russie, le Mexique et l'ONU ont appelé à la retenue.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far"
+    }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "Irak : une milice pro-iranienne menace l'ambassade américaine",
+   "summary": "Kataib Hezbollah a demandé aux habitants de rester à plus de 250 mètres de l'ambassade des États-Unis à Bagdad à partir de samedi 18 h. Le groupe réagit à l'arrestation de certains de ses membres et au projet du gouvernement de le désarmer. Le Premier ministre Ali al-Zaidi a ordonné le niveau d'alerte maximal et déployé des forces autour de la Zone verte.",
+   "why": "Le bras de fer entre Bagdad et cette milice s'ajoute aux tensions avec l'Iran dans le Golfe. Un dérapage pourrait toucher les intérêts américains dans la région.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know"
+    },
+    {
+     "name": "The New Arab",
+     "url": "https://www.newarab.com/news/israel-kills-8-gaza-kataib-hezbollah-warns-us-embassy"
+    }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "Soudan : Khartoum accuse l'Éthiopie, qui dément",
+   "summary": "L'armée soudanaise affirme que les paramilitaires des FSR l'ont attaquée vendredi depuis le territoire éthiopien, dans l'État de Gedaref. Une frappe de drone y a tué trois personnes, selon une source médicale citée par l'AFP. Samedi, l'Éthiopie a « catégoriquement » rejeté toute implication. Khartoum demande une réunion d'urgence de l'Union africaine.",
+   "why": "Une implication de l'Éthiopie élargirait la guerre au Soudan à toute la région. Les deux pays se disputent déjà une zone frontalière.",
+   "sources": [
+    {
+     "name": "Afreeque",
+     "url": "https://afreeque.com/fr/news/le-soudan-accuse-l-ethiopie-d-avoir-attaque-son-territoire"
+    },
+    {
+     "name": "Boursorama (AFP)",
+     "url": "https://www.boursorama.com/actualite-economique/actualites/l-ethiopie-rejette-a-nouveau-toute-implication-dans-le-conflit-au-soudan-voisin-013e8781181fb67b852bc6bc92bab082"
+    }
+   ]
+  },
+  {
+   "cat": "entreprises",
+   "title": "Suez et TotalEnergies touchés par des cyberattaques à Noël",
+   "summary": "Depuis le 24 décembre, des abonnés de Suez ne peuvent plus voir leurs factures d'eau en ligne. Le groupe reconnaît une cyberattaque sur son portail « Tout sur mon eau ». Calais, Dijon, Orléans ou Toulouse sont concernés. En Belgique, une filiale de TotalEnergies a coupé son espace client après un accès non autorisé.",
+   "why": "Aucune coupure d'eau ni fuite de données n'est confirmée chez Suez. Mais ces attaques montrent que les services essentiels sont des cibles, ce qui oblige les entreprises à renforcer leur cybersécurité.",
+   "sources": [
+    {
+     "name": "Le Monde Informatique",
+     "url": "https://lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-a-noel-de-la-place-beauvau-a-suez-et-totalenergies"
+    }
+   ]
+  },
+  {
+   "cat": "btp",
+   "title": "Logement : ce qui change au 1er janvier 2027",
+   "summary": "Pour les locataires qui touchent une aide au logement, un impayé sera constitué dès 450 euros de dette ou après trois mois de défaut de paiement. Jusqu'ici, il fallait une dette égale à deux mois de loyer. Côté DPE, le coefficient de l'électricité passe de 1,9 à 1,7, ce qui peut améliorer la note des logements chauffés à l'électricité. Les logements classés F ne pourront plus être loués à partir de 2028.",
+   "why": "Ces règles changent les calculs des bailleurs et des locataires. Le DPE pèse sur les travaux de rénovation, un marché clé pour le bâtiment.",
+   "sources": [
+    {
+     "name": "Service-public.fr",
+     "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18832"
+    },
+    {
+     "name": "Pulp Immobilier",
+     "url": "https://www.pulp-immobilier.fr/actualites-immobilieres/ce-qui-change-au-1er-janvier-2027-pour-les-proprietaires-et-les-locataires"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "title": "New York encadre fortement les data centers de l'IA",
+   "summary": "La gouverneure Kathy Hochul a signé une loi sur les data centers. Ceux d'au moins 20 MW devront tirer 70 % de leur énergie de sources renouvelables d'ici 2040 et perdent des avantages fiscaux. Les plus grands devront verser au moins 1 million de dollars par mégawatt à un fonds local. Le moratoire sur les sites géants est prolongé de six mois.",
+   "why": "La course à l'IA fait exploser la demande d'électricité. Les États commencent à faire payer ce coût aux géants de la tech.",
+   "sources": [
+    {
+     "name": "AI.info",
+     "url": "https://ai.info/news/new-york-data-center-rules-moratorium-community-funds"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "title": "ChatGPT sait maintenant créer des sons et de la musique",
+   "summary": "OpenAI permet aux abonnés payants de ChatGPT et de Codex de générer des effets sonores, des ambiances, de la musique instrumentale et de la voix. La fonction n'accepte pas d'audio en entrée et refuse le clonage de voix et les chansons avec paroles. Les sons portent un filigrane invisible.",
+   "why": "L'IA générative s'étend à l'audio grand public. Les limites posées visent à éviter les imitations d'artistes et de voix réelles.",
+   "sources": [
+    {
+     "name": "AI.info",
+     "url": "https://ai.info/news/openai-chatgpt-codex-sound-generation"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "title": "Dépression : une piste dans l'organisation des récepteurs du cerveau",
+   "summary": "Des chercheurs d'Oxford ont mis au point une méthode pour isoler des complexes de protéines dans de petits morceaux de cerveau humain. Chez des personnes déprimées, une paire mixte de récepteurs est plus fréquente dans une zone du cortex (73 % contre 58 %). Les résultats sont publiés dans la revue Cell le 24 décembre.",
+   "why": "Cela pourrait ouvrir des cibles pour de nouveaux antidépresseurs. Le résultat reste préliminaire : l'étude porte sur seulement 6 cerveaux de patients et 6 témoins.",
+   "sources": [
+    {
+     "name": "EurekAlert (Université d'Oxford)",
+     "url": "https://www.eurekalert.org/news-releases/1156530"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "title": "ISS : sortie dans l'espace ce dimanche pour réparer le refroidissement",
+   "summary": "L'une des deux boucles de refroidissement de la Station spatiale internationale s'est arrêtée le 21 décembre. Une première sortie, le 24 décembre, n'a pas permis de retirer la pompe en panne. Anil Menon (NASA) et Joshua Kutryk (Agence spatiale canadienne) doivent ressortir ce dimanche à 13 h 30, heure de Paris. L'équipage n'est pas en danger.",
+   "why": "Ce circuit régule la température de la station. Une seconde sortie pourrait être nécessaire pour terminer la réparation.",
+   "sources": [
+    {
+     "name": "NASA",
+     "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Combien de données les pirates disent-ils avoir volées au cabinet Darrois ?",
+   "options": [
+    "391 Go",
+    "591 Go",
+    "791 Go",
+    "991 Go"
+   ],
+   "answer": 3,
+   "explain": "Les pirates revendiquent 991 Go de documents. Ils menacent de les publier vers le 29 décembre."
+  },
+  {
+   "q": "Dès quel montant de dette un impayé de loyer sera-t-il constitué pour un locataire aidé en 2027 ?",
+   "options": [
+    "450 euros",
+    "650 euros",
+    "850 euros",
+    "250 euros"
+   ],
+   "answer": 0,
+   "explain": "À partir du 1er janvier 2027, l'impayé est constitué dès 450 euros de dette, ou après trois mois de défaut de paiement."
+  },
+  {
+   "q": "De combien les profits industriels chinois ont-ils progressé en novembre sur un an ?",
+   "options": [
+    "+2,9 %",
+    "+7,9 %",
+    "+4,9 %",
+    "+9,9 %"
+   ],
+   "answer": 2,
+   "explain": "Ils ont progressé de 4,9 %, contre +20,1 % en octobre. C'est un net ralentissement."
+  }
+ ]
+}
