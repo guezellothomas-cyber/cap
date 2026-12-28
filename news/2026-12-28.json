@@ -1,0 +1,244 @@
+{
+ "date": "2026-12-28",
+ "generatedAt": "2026-12-28T06:45:00+01:00",
+ "lede": "Donald Trump laisse entrer en vigueur au 1er janvier une loi qui durcit les exportations de puces vers la Chine, tout en refusant de la signer. En France, le BHV a fermé définitivement ses portes dimanche soir après 170 ans, et Kiev craint une attaque russe massive avant la trêve du Nouvel An.",
+ "figures": [
+  {
+   "label": "CAC 40 (clôture du jeudi 24 déc. 2026)",
+   "value": "8 382,20 points",
+   "note": "+0,32 % sur la séance, quatrième hausse de la semaine. La Bourse de Paris rouvre ce lundi 28 décembre.",
+   "source": "Tradingsat (BFM Bourse)"
+  },
+  {
+   "label": "Brent, contrat de février (jeudi 24 déc. 2026)",
+   "value": "90,80 $ le baril",
+   "note": "+0,17 % sur la séance. Le WTI est à 80,93 $.",
+   "source": "AFP, via Connaissance des énergies"
+  },
+  {
+   "label": "Taux de dépôt de la BCE (depuis le 23 déc. 2026)",
+   "value": "2,75 %",
+   "note": "Hausse de 0,25 point décidée le 17 décembre. Taux de refinancement à 2,90 %.",
+   "source": "BCE, via JeChange"
+  },
+  {
+   "label": "Smic horaire brut (depuis le 1er déc. 2026)",
+   "value": "12,51 €",
+   "note": "+1,6 %, soit 1 897,35 € brut par mois pour 35 heures.",
+   "source": "Service-public.gouv.fr"
+  },
+  {
+   "label": "Inflation en France (novembre 2026)",
+   "value": "2,8 % sur un an",
+   "note": "Après un pic à 3,4 % en octobre.",
+   "source": "Insee, Note de conjoncture de décembre 2026"
+  },
+  {
+   "label": "Euro face au dollar (jeudi 24 déc. 2026)",
+   "value": "1,0693 $",
+   "note": "+0,15 % sur la séance.",
+   "source": "Tradingsat (BFM Bourse)"
+  }
+ ],
+ "items": [
+  {
+   "cat": "politique",
+   "title": "Top 50 du JDD : Marine Le Pen 5e, Jordan Bardella recule",
+   "summary": "Le classement des personnalités préférées des Français, réalisé par CSA pour le Journal du dimanche, est paru dimanche. Marine Le Pen passe de la 7e à la 5e place et devient la première femme du classement. Jordan Bardella tombe de la 4e à la 10e place. Jean-Luc Mélenchon entre à la 43e place et reste le seul responsable de gauche du Top 50.",
+   "why": "À trois mois et demi du premier tour de la présidentielle, ce baromètre d'image montre un rééquilibrage au sein du RN. Il mesure la popularité, pas les intentions de vote.",
+   "sources": [
+    {
+     "name": "PolitiqueMatin",
+     "url": "https://www.politiquematin.fr/marine-le-pen-bardella-classement-personnalites-2026"
+    }
+   ]
+  },
+  {
+   "cat": "politique",
+   "title": "Présidentielle : le camp présidentiel attend des retraits en janvier",
+   "summary": "Invitée dimanche du Grand Rendez-vous (CNEWS, Europe 1, Les Échos), la ministre déléguée Éléonore Caroit estime que plusieurs candidats devront se retirer en janvier ou en février. Elle laisse Gabriel Attal fixer son propre calendrier. Sur LCI, le député Jérôme Guedj juge que François Hollande attendra le bon moment pour se prononcer.",
+   "why": "Avec 39 candidats déclarés et un premier tour avancé au 11 avril 2027, la question des désistements devient centrale, au centre comme à gauche.",
+   "sources": [
+    {
+     "name": "PolitiqueMatin",
+     "url": "https://www.politiquematin.fr/invites-politiques-27-decembre-2026"
+    },
+    {
+     "name": "Poligraph",
+     "url": "https://poligraph.fr/elections/presidentielle-2027/candidats"
+    }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "Puces : Trump laisse passer la loi sans la signer",
+   "summary": "Dimanche, Donald Trump a annoncé qu'il ne signerait pas l'Export Controls Modernization Act, voté à l'unanimité par le Congrès. Faute de veto, le texte deviendra loi le 1er janvier. Il impose un contrôle de la localisation des puces exportées, alourdit les sanctions et interdit la vente des puces Blackwell de Nvidia à la Chine. Trump juge la loi « pas nécessaire » et l'accuse d'avoir poussé Pékin à renoncer à des achats agricoles américains.",
+   "why": "La loi durcit l'accès de la Chine aux puces d'IA américaines, alors que Pékin menace de riposter. Elle tombe juste après la prolongation de la trêve commerciale sino-américaine.",
+   "sources": [
+    {
+     "name": "AP, via WKMG News 6",
+     "url": "https://www.clickorlando.com/news/politics/2026/12/27/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him/"
+    }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "1er janvier 2027 : retraites, gaz et timbres augmentent",
+   "summary": "Les retraites de base seront revalorisées de 1,8 % au 1er janvier, le gel partiel envisagé ayant été abandonné. Le prix repère du gaz passe de 206,26 € à 214,37 € le MWh, soit +3,9 %. Le timbre de la lettre verte simple passe de 1,52 € à 1,67 €. Le chèque énergie sera envoyé à partir du 14 janvier.",
+   "why": "Ces changements touchent directement le budget des ménages en début d'année, alors que l'inflation reste proche de 3 %.",
+   "sources": [
+    {
+     "name": "MoneyVox",
+     "url": "https://www.moneyvox.fr/votre-argent/actualites/111724/hausse-des-retraites-nouveau-cheque-energie-les-18-changements-en-janvier-2027-pour-votre-budget"
+    }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "Ukraine : Zelensky craint une attaque massive avant le Nouvel An",
+   "summary": "Samedi soir, Volodymyr Zelensky a dit avoir des renseignements clairs sur de nouvelles frappes russes préparées avant le Nouvel An. Selon lui, la Russie a tiré 11 missiles balistiques et des dizaines de drones entre vendredi et samedi matin, sur l'énergie, l'eau et la logistique. Kiev compte au moins un mort et 14 blessés. La deuxième trêve de 48 heures doit couvrir la période du 31 décembre au 2 janvier.",
+   "why": "Les trêves des fêtes, négociées sous pression américaine, ne freinent pas les frappes. Leur fragilité pèse sur les espoirs de négociation.",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/27/zelenskyy-warns-of-potential-massive-russian-attack-ahead-of-new-year"
+    }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "Pétroliers attaqués : l'Irak envoie une délégation à Téhéran",
+   "summary": "Une délégation irakienne menée par Hadi al-Ameri a rencontré à Téhéran Mohsen Rezaï, secrétaire du Conseil suprême de sécurité nationale iranien. Bagdad veut comprendre les attaques de drones contre plus de dix pétroliers au large de l'Irak. Selon une source sécuritaire irakienne, les Iraniens ont nié toute implication. Plusieurs membres des Kataeb Hezbollah ont été arrêtés le même jour.",
+   "why": "Ces attaques menacent les exportations de pétrole du Golfe et soutiennent les prix du baril, déjà autour de 90 dollars.",
+   "sources": [
+    {
+     "name": "AFP, via Connaissance des énergies",
+     "url": "https://www.connaissancedesenergies.org/afp/une-delegation-irakienne-de-retour-diran-dans-un-contexte-tendu-261226"
+    }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "Cuba : des élus américains des deux camps mettent Trump en garde",
+   "summary": "Démocrates et républicains, dont les sénateurs Rand Paul et Bill Cassidy, s'opposent à une opération militaire contre Cuba sans feu vert du Congrès. Selon des médias américains, au moins 22 avions ravitailleurs ont été déplacés vers des bases en Floride. Donald Trump dit qu'il décidera « dans les semaines à venir ». Le président cubain affirme que son pays « ne se rendra pas ».",
+   "why": "Une intervention à Cuba ouvrirait un nouveau front pour Washington. Le futur président démocrate de la commission des Affaires étrangères promet une loi pour bloquer son financement dès le 3 janvier.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/Politics/republican-senator-congress-authorize-military-action-cuba-amid/story?id=139148685"
+    }
+   ]
+  },
+  {
+   "cat": "entreprises",
+   "title": "Le BHV a fermé pour de bon après 170 ans",
+   "summary": "Le BHV du Marais, à Paris, et celui de Parly 2 ont fermé définitivement dimanche à 19 heures, plus tôt que prévu. Aucune offre de reprise n'a rempli les conditions du tribunal des activités économiques de Paris. Environ 660 salariés sont concernés. La liquidation judiciaire doit être prononcée le 11 janvier 2027.",
+   "why": "La chute de ce grand magasin né en 1856 illustre la crise du commerce physique. Elle s'est aggravée avec la polémique Shein et un conflit avec le propriétaire des murs, Brookfield.",
+   "sources": [
+    {
+     "name": "La Libre (AFP)",
+     "url": "https://lalibre.be/economie/entreprises-startup/2026/12/24/le-bhv-fermera-definitivement-ses-portes-le-27-decembre-au-soir-S2KOLJ424VB7BBJD6UQB5L65DU"
+    },
+    {
+     "name": "Le Tribunal du Net",
+     "url": "https://www.letribunaldunet.fr/argent/bhv-fermeture-definitive-dimanche-660-salaries.html"
+    }
+   ]
+  },
+  {
+   "cat": "btp",
+   "title": "BTP : dans la Vienne, les artisans font le dos rond",
+   "summary": "Dans la Vienne, la FFB et la Capeb décrivent une baisse de la demande, une nouvelle hausse des matières premières et des aides à la rénovation instables. Certains adhérents seraient proches du tribunal de commerce et les délais de paiement s'allongent. La France construirait 280 000 à 300 000 logements cette année, pour des besoins estimés à 500 000. La Capeb demande une TVA à 5,5 % pour tous les travaux de rénovation.",
+   "why": "Ce constat local rejoint les prévisions nationales : la FNTP anticipe une baisse de 7 % de l'activité des travaux publics en 2027, après environ -8 % en 2026.",
+   "sources": [
+    {
+     "name": "Angers Info (d'après La Nouvelle République)",
+     "url": "https://my-angers.info/12/27/dans-la-vienne-le-secteur-du-btp-fait-face-a-une-conjoncture-difficile/205914"
+    },
+    {
+     "name": "FNTP",
+     "url": "https://www.fntp.fr/previsions-2027-vers-un-nouveau-choc-dactivite-pour-les-travaux-publics/"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "title": "Mistral AI confirme un incident de sécurité",
+   "summary": "La pépite française de l'IA dit avoir subi en novembre un accès non autorisé, contenu en quelques heures. Un nombre limité d'environnements de travail pour agents d'IA, créés les 3 et 4 novembre, a été touché. Les identifiants volés ont été révoqués et les clients concernés prévenus. Mistral ne précise pas quelles données ont pu être dérobées.",
+   "why": "Après Darrois, Suez ou le ministère de l'Intérieur, la vague de cyberattaques touche aussi le champion français de l'IA, dont la sécurité est un argument face aux concurrents américains.",
+   "sources": [
+    {
+     "name": "Ouest-France (AFP)",
+     "url": "https://www.ouest-france.fr/high-tech/intelligence-artificielle/mistral-leader-francais-de-lia-a-annonce-avoir-fait-face-a-un-incident-de-securite-des-donnees-ont-potentiellement-ete-derobees-f093c080-0221-11f2-8655-5e6c9321deed"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "title": "Pays-Bas : la justice interdit les lunettes connectées de Meta",
+   "summary": "Le tribunal d'Amsterdam a ordonné le 24 décembre à Meta d'arrêter de vendre ses lunettes connectées aux Pays-Bas. Il estime qu'elles facilitent les enregistrements clandestins et relève des manquements au RGPD. Meta ne peut plus utiliser les enregistrements de résidents néerlandais pour entraîner son IA. Des astreintes de 100 000 € par jour s'appliqueront dès le 18 janvier. Meta va faire appel.",
+   "why": "C'est une des premières décisions de justice en Europe contre ces objets d'IA portables. Elle pourrait inspirer d'autres actions dans l'UE.",
+   "sources": [
+    {
+     "name": "Le Monde Informatique",
+     "url": "https://www.lemondeinformatique.fr/it-direction/la-justice-neerlandaise-ordonne-a-meta-de-suspendre-la-vente-de-ses-lunettes-connectees"
+    },
+    {
+     "name": "La Libre (AFP)",
+     "url": "https://lalibre.be/economie/entreprises-startup/2026/12/24/un-juge-interdit-la-vente-des-lunettes-meta-aux-pays-bas-ERJO5SR4VVAITCZ3NLHKIXBSRE"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "title": "Cerveau : un mécanisme d'apprentissage express repéré chez la souris",
+   "summary": "Des chercheurs du MIT décrivent dans Nature, le 23 décembre, une forme d'apprentissage rapide dans le cortex visuel de souris adultes. De longs signaux électriques dans les dendrites renforcent les connexions entre neurones en quelques répétitions seulement. Quand ces signaux sont bloqués, les souris apprennent moins vite un nouvel indice de récompense. Le résultat est limité à la souris et à une seule zone du cerveau, avec parfois peu de neurones enregistrés.",
+   "why": "On pensait le cortex adulte peu capable d'apprendre aussi vite. Ce mécanisme aide à comprendre comment le cerveau met à jour ses connaissances, mais reste à confirmer chez l'humain.",
+   "sources": [
+    {
+     "name": "Scientific Frontline",
+     "url": "https://www.sflorg.com/2026/12/ns12232601.html"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Quand la loi américaine sur l'exportation des puces entrera-t-elle en vigueur ?",
+   "options": [
+    "Le 1er janvier 2027",
+    "Le 3 janvier 2027",
+    "Le 11 janvier 2027",
+    "Le 18 janvier 2027"
+   ],
+   "answer": 0,
+   "explain": "Donald Trump ne la signe pas mais ne met pas de veto. Elle devient donc loi le 1er janvier 2027."
+  },
+  {
+   "q": "Combien de salariés sont concernés par la fermeture du BHV ?",
+   "options": [
+    "Environ 260",
+    "Environ 460",
+    "Environ 660",
+    "Environ 860"
+   ],
+   "answer": 2,
+   "explain": "Environ 660 salariés sont touchés. La liquidation doit être prononcée le 11 janvier 2027."
+  },
+  {
+   "q": "Dans le Top 50 du JDD, quelle place occupe Jordan Bardella ?",
+   "options": [
+    "5e place",
+    "10e place",
+    "25e place",
+    "43e place"
+   ],
+   "answer": 1,
+   "explain": "Jordan Bardella recule de la 4e à la 10e place. Marine Le Pen monte à la 5e place."
+  }
+ ]
+}
