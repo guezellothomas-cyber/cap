@@ -1,0 +1,284 @@
+{
+ "date": "2026-12-29",
+ "generatedAt": "2026-12-29T06:35:27+01:00",
+ "lede": "Les États-Unis ont frappé un site militaire du port de La Havane dans la nuit de dimanche à lundi, et toute la classe politique française a condamné. Les marchés ont à peine bougé : le CAC 40 signe une septième hausse de suite et le Brent recule sous 90 dollars.",
+ "figures": [
+  {
+   "label": "CAC 40 (clôture du lundi 28 déc. 2026)",
+   "value": "8 401,16 points",
+   "note": "+0,23 % sur la séance, septième hausse d'affilée, dans des volumes faibles.",
+   "source": "Reuters, via Boursorama"
+  },
+  {
+   "label": "Brent, mer du Nord (lundi 28 déc. 2026)",
+   "value": "89,74 $ le baril",
+   "note": "-1,17 % malgré la frappe sur Cuba. Le WTI est à 79,52 $.",
+   "source": "Reuters, via Boursorama"
+  },
+  {
+   "label": "Taux de l'OAT à 10 ans (lundi 28 déc. 2026)",
+   "value": "4,71 %",
+   "note": "+2 points de base. Le Bund allemand à 10 ans est à 3,25 %.",
+   "source": "Reuters, via Boursorama"
+  },
+  {
+   "label": "Euro face au dollar (lundi 28 déc. 2026)",
+   "value": "1,0674 $",
+   "note": "-0,21 %. Le dollar gagne 0,30 % face à un panier de devises.",
+   "source": "Reuters, via Boursorama"
+  },
+  {
+   "label": "Taux de dépôt de la BCE (depuis le 23 déc. 2026)",
+   "value": "2,75 %",
+   "note": "Troisième hausse de l'année, décidée le 17 décembre. Le marché voit environ une chance sur deux d'une nouvelle hausse en mars.",
+   "source": "Pretto ; Reuters via Boursorama"
+  },
+  {
+   "label": "Inflation en France (novembre 2026)",
+   "value": "2,8 % sur un an",
+   "note": "Prix à la consommation, chiffre définitif.",
+   "source": "Insee"
+  }
+ ],
+ "items": [
+  {
+   "cat": "international",
+   "title": "Les États-Unis frappent un chantier naval à La Havane",
+   "summary": "Dans la nuit du 27 au 28 décembre, Donald Trump a ordonné une frappe « de précision » contre une installation militaire et un chantier naval du port de La Havane. Washington affirme que le site servait à fabriquer et tester des drones. Le président cubain Miguel Díaz-Canel parle d'une attaque « limitée » et « injustifiée », avec un blessé et des dégâts matériels. Trump menace d'une attaque « beaucoup plus puissante » si Cuba riposte.",
+   "why": "Le risque d'escalade dans les Caraïbes est réel, Trump menaçant d'aller plus loin. La Russie, l'Iran et le Brésil dénoncent une agression, et le Vatican appelle au dialogue.",
+   "sources": [
+    {
+     "name": "Vatican News",
+     "url": "https://www.vaticannews.va/en/world/news/2026-12/us-military-attack-targets-shipyard-havana-cuba.html"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://fr.euronews.com/2026/12/28/wall-street-recule-et-le-dollar-monte-apres-des-frappes-americaines-sur-cuba"
+    }
+   ]
+  },
+  {
+   "cat": "politique",
+   "title": "Cuba : de Mélenchon à Le Pen, les candidats condamnent",
+   "summary": "Emmanuel Macron a appelé les États-Unis à la « retenue » et écrit que « jamais l'ingérence militaire ne produit le changement ». Édouard Philippe dénonce une « violation flagrante du droit international » et veut saisir le Conseil de sécurité de l'ONU, comme Jean-Luc Mélenchon. Marine Le Pen demande de condamner et de protéger les territoires français des Caraïbes. Raphaël Glucksmann, Dominique de Villepin et Fabien Roussel condamnent aussi.",
+   "why": "Rare moment d'unanimité à quatre mois de la présidentielle. La politique étrangère s'invite dans la campagne.",
+   "sources": [
+    {
+     "name": "LCP",
+     "url": "https://lcp.fr/actualites/frappe-unilaterale-folie-meurtriere-crime-la-classe-politique-francaise-condamne-l"
+    },
+    {
+     "name": "Ouest-France",
+     "url": "https://www.ouest-france.fr/elections/presidentielle/cuba-lattaque-americaine-unanimement-condamnee-par-les-candidats-a-la-presidentielle-francaise-2027-de-melenchon-a-le-pen-7643d9be-02b2-11f2-8655-5e6c9321deed"
+    },
+    {
+     "name": "Mediaterranee",
+     "url": "https://www.mediaterranee.com/2812026-frappe-sur-cuba-macron-deplore-villepin-et-melenchon-reclament-des-actes.html"
+    }
+   ]
+  },
+  {
+   "cat": "politique",
+   "title": "Présidentielle : 120 personnalités soutiennent Villepin",
+   "summary": "Un appel rendu public le 27 décembre réunit 120 signataires pour soutenir Dominique de Villepin : 63 élus ou responsables politiques et 57 membres de la société civile, dont 29 maires en exercice. Ils défendent un président « arbitre ». L'ancien Premier ministre est candidat depuis le 20 novembre sous l'étiquette La France humaniste.",
+   "why": "Ces signatures ne valent pas parrainages. Il lui faudra 500 présentations d'élus venant d'au moins 30 départements.",
+   "sources": [
+    {
+     "name": "Parlons Politique",
+     "url": "https://www.parlons-politique.fr/elections/cent-vingt-soutiens-veulent-installer-villepin-dans-la-course-mais-sa-candidature-devra-encore-convaincre-elus-et-electeurs_33717/"
+    }
+   ]
+  },
+  {
+   "cat": "politique",
+   "title": "Lecornu passera le réveillon en Guyane",
+   "summary": "Le 31 décembre, Sébastien Lecornu se rendra à Camopi, à la frontière brésilienne, auprès des militaires qui luttent contre l'orpaillage illégal. Il passera le réveillon à Maripasoula avec le 9e RIMa, puis rencontrera pompiers, soignants et élus à Cayenne. L'opération Harpie coûte 70 millions d'euros par an et mobilise environ 300 gendarmes et militaires chaque jour.",
+   "why": "Avec l'or passé de 35 à 120 euros le gramme depuis 2017, l'orpaillage illégal détruit chaque année 150 hectares de forêt et 100 km de rivières.",
+   "sources": [
+    {
+     "name": "L'Info Durable (AFP)",
+     "url": "https://www.linfodurable.fr/lecornu-en-guyane-le-31-decembre-aupres-des-militaires-qui-luttent-contre-lorpaillage-illegal-60153"
+    }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "Ukraine : 197 drones russes dans la nuit, Kiev privée de courant",
+   "summary": "Dans la nuit du 27 au 28 décembre, la Russie a lancé 197 drones, dont 165 ont été abattus selon Kiev. Quatre personnes ont été tuées dans la région de Zaporijjia et une à Jytomyr. À Kiev, l'électricité n'est disponible qu'une partie de la journée. L'Ukraine dit avoir frappé une usine de missiles à Smolensk.",
+   "why": "Selon l'ONU, les civils tués en Ukraine ont bondi de 76 % sur un an entre juin et novembre. Deux trêves sont prévues du 31 décembre au 2 janvier et du 6 au 8 janvier.",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://fr.euronews.com/2026/12/28/ukraine-au-moins-10-morts-et-plus-de-60-blesses-lors-des-recentes-frappes-russes"
+    }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "Bourse : septième hausse du CAC 40, le pétrole recule",
+   "summary": "Le CAC 40 a gagné 0,23 % lundi, à 8 401 points, sa septième séance de hausse d'affilée. Les marchés ont peu réagi à la frappe sur Cuba : le Brent a perdu 1,17 %, à 89,74 dollars. Le taux de l'OAT à 10 ans monte à 4,71 % et l'euro recule à 1,0674 dollar. Le compte rendu de la dernière réunion de la Fed, qui a relevé ses taux, sort mercredi.",
+   "why": "Les taux d'emprunt de l'État restent élevés. Cela renchérit la dette publique et les crédits aux entreprises et aux ménages.",
+   "sources": [
+    {
+     "name": "Boursorama (Reuters)",
+     "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-en-petite-hausse-laisse-de-cote-les-puces-et-cuba-2145c29005ff310961ae1dac3f557a36"
+    },
+    {
+     "name": "Moneyvox",
+     "url": "https://www.moneyvox.fr/bourse/actualites/111912/7e-seance-de-hausse-pour-le-cac-40-le-journal-de-la-bourse-du-lundi-28-decembre-2026"
+    }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "PER : un nouveau cas de déblocage anticipé",
+   "summary": "Depuis le 28 décembre, un parent peut débloquer son plan d'épargne retraite avant la retraite si son enfant à charge est touché par une affection grave, un handicap ou un accident très grave. Il faut que l'enfant ait une carte mobilité inclusion mention invalidité ou soit en affection de longue durée. Le décret n° 2026-1255 est paru au Journal officiel le 27 décembre.",
+   "why": "Le PER est un produit en forte croissance : plus de 150 milliards d'euros d'encours et 12,9 millions de titulaires fin 2025.",
+   "sources": [
+    {
+     "name": "Le Monde du droit",
+     "url": "https://www.lemondedudroit.fr/banque-finance/304-finance/107217-un-nouveau-cas-de-deblocage-anticipe-du-per.html"
+    },
+    {
+     "name": "L'Express via Orange Actu",
+     "url": "https://actu.orange.fr/france/plan-d-epargne-retraite-un-nouveau-motif-de-deblocage-anticipe-entre-en-vigueur-l-express-via-6medias-CNT000002ujlah.html"
+    }
+   ]
+  },
+  {
+   "cat": "entreprises",
+   "title": "Casino (Plesio) bondit de 43 %, FRH va prendre plus de 90 %",
+   "summary": "L'action Plesio, ex-Casino, a gagné 43 % lundi après la signature de l'accord de restructuration. La société FRH apporte 390 millions d'euros et deviendra actionnaire à plus de 90 %. Environ 749 millions de dette seront convertis en capital, pour une baisse de la dette nette d'environ 1,14 milliard. Les actionnaires actuels seront « massivement dilués » et une sortie de la Bourse est envisagée d'ici fin juin 2027.",
+   "why": "Le titre a perdu 49 % depuis janvier. C'est la deuxième grande restructuration du distributeur en trois ans.",
+   "sources": [
+    {
+     "name": "Plesio, communiqué (GlobeNewswire)",
+     "url": "https://www.globenewswire.com/news-release/2026/12/24/3427313/0/fr/plesio-signature-de-l-accord-d%C3%A9finitif-en-vue-du-renforcement-de-la-structure-financi%C3%A8re.html"
+    },
+    {
+     "name": "Boursorama (Reuters)",
+     "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-en-petite-hausse-laisse-de-cote-les-puces-et-cuba-2145c29005ff310961ae1dac3f557a36"
+    }
+   ]
+  },
+  {
+   "cat": "btp",
+   "title": "BTP en Auvergne-Rhône-Alpes : une année 2026 sous tension",
+   "summary": "Le bilan 2026 du secteur dans la région est rude : défaillances d'entreprises en hausse de 22,7 %, emploi salarié en baisse de 1,4 % et rénovation énergétique en recul. Le gazole non routier a pris environ 50 centimes par litre après le début du conflit en Iran, et le bitume 50 % depuis avril. La région construit environ 33 000 logements neufs par an, pour un besoin estimé à 49 900.",
+   "why": "La hausse du carburant et du bitume pèse directement sur les marges des entreprises de travaux publics comme NGE.",
+   "sources": [
+    {
+     "name": "Journal du Bâtiment et des TP (mesinfos)",
+     "url": "https://mesinfos.fr/auvergne-rhone-alpes/btp-12-actualites-qui-illustrent-une-annee-2026-sous-tension-entre-crise-et-incertitudes-346098.html"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "title": "Google empêche Gemini d'aider à casser le chiffrement",
+   "summary": "Google DeepMind déploie sur ses derniers modèles Gemini, Carbon et Neon, des garde-fous contre les demandes visant à casser des systèmes de chiffrement très utilisés. Google cite l'alerte du 2 décembre de la NSA et de la CISA, qui demandent d'accélérer le passage au chiffrement post-quantique. Les usages défensifs, l'enseignement et les preuves mathématiques restent autorisés. Google reconnaît des refus injustifiés possibles.",
+   "why": "Le chiffrement protège les paiements, les messageries et les données des entreprises. L'IA accélère le risque de le voir affaibli.",
+   "sources": [
+    {
+     "name": "Google DeepMind",
+     "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+    },
+    {
+     "name": "Futura",
+     "url": "https://www.futura-sciences.com/tech/actualites/cybersecurite-google-vient-brider-son-intelligence-artificielle-raison-inquieter-tous-ceux-utilisent-internet-140558/"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "title": "Hollywood s'ouvre peu à peu à l'IA",
+   "summary": "Val Kilmer, mort en 2025, apparaîtra en version IA dans le film As Deep as the Grave, avec l'accord de ses proches. Netflix a racheté InterPositive, l'entreprise d'IA pour le cinéma de Ben Affleck. Le syndicat des acteurs SAG-AFTRA a obtenu des garanties sur l'IA. Les Oscars exigent des scénarios écrits et des rôles joués par des humains.",
+   "why": "Le cinéma montre comment un secteur créatif encadre l'IA par des accords sociaux et des règles de récompense.",
+   "sources": [
+    {
+     "name": "Boursorama (AFP)",
+     "url": "https://www.boursorama.com/actualite-economique/actualites/apres-le-rejet-primaire-hollywood-s-ouvre-peu-a-peu-a-l-ia-6bf9aca5a5b38f5e7d430861c25492f3"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "title": "ISS : la pompe de refroidissement défaillante remplacée",
+   "summary": "Le 27 décembre, Anil Menon (NASA) et Joshua Kutryk (agence spatiale canadienne) ont passé 6 h 09 dehors. Ils ont retiré la pompe en panne d'une boucle de refroidissement externe et installé la pompe de secours. Un test du moteur a réussi depuis le sol. Il reste à brancher quatre conduites de fluide lors d'une troisième sortie, prévue au plus tôt ce mardi 29 décembre.",
+   "why": "Depuis le 21 décembre, la station ne tournait plus qu'avec une seule boucle de refroidissement, ce qui limite ses systèmes.",
+   "sources": [
+    {
+     "name": "NASA",
+     "url": "https://nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module"
+    },
+    {
+     "name": "TLDR Daily News",
+     "url": "https://tldrdailynews.com/news/top-news/space/iss-astronauts-swap-failed-cooling-pump-third-spacewalk-planned-rqc3t3mvlc"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "title": "Vitamine D et cancer : utile seulement en cas de carence",
+   "summary": "Une équipe du Centre allemand de recherche sur le cancer (DKFZ) a réanalysé deux grands essais, VITAL et D-Health, et les données de la UK Biobank. La plupart des participants avaient déjà assez de vitamine D. Selon leur modélisation, corriger une carence pourrait réduire la mortalité par cancer d'environ 13 %. Aucun effet n'apparaît sur le nombre de nouveaux cancers. Étude publiée dans le European Journal of Cancer.",
+   "why": "Le chiffre de 13 % vient d'un modèle, pas d'un essai direct. Prendre des compléments sans carence ne semble pas protéger.",
+   "sources": [
+    {
+     "name": "ScienceDaily (DKFZ)",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261220235612.htm"
+    }
+   ]
+  },
+  {
+   "cat": "societe",
+   "title": "Grippe : toute la France en épidémie, les urgences sous pression",
+   "summary": "Selon Santé publique France, les 13 régions de l'Hexagone sont en épidémie de grippe, avec une nette hausse des consultations et des passages à l'hôpital. Le virus H1N1 domine et une nouvelle hausse est attendue dans les deux semaines. Samu-Urgences de France juge la situation « très tendue » et dit « attendre toujours » des mesures du gouvernement. Le manque de lits d'hospitalisation reste le problème principal.",
+   "why": "Au 30 novembre, seuls 46,5 % des 65 ans et plus étaient vaccinés contre la grippe.",
+   "sources": [
+    {
+     "name": "Santé publique France, bulletin du 23 décembre",
+     "url": "https://www.santepubliquefrance.fr/sites/default/files/2026-12/bullnat_ira_20261223.pdf"
+    },
+    {
+     "name": "L'Express via Orange Actu",
+     "url": "https://actu.orange.fr/france/epidemie-hivernale-samu-urgences-de-france-tire-la-sonnette-d-alarme-l-express-via-6medias-CNT000002ujr4i.html"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Quel site les États-Unis ont-ils frappé à Cuba dans la nuit du 27 au 28 décembre ?",
+   "options": [
+    "Une base aérienne près de Santiago",
+    "Une centrale électrique à Matanzas",
+    "Un chantier naval du port de La Havane",
+    "Un dépôt de carburant à Cienfuegos"
+   ],
+   "answer": 2,
+   "explain": "Washington a visé une installation militaire et un chantier naval du port de La Havane, présentés comme un site de fabrication de drones."
+  },
+  {
+   "q": "Combien de personnalités ont signé l'appel de soutien à Dominique de Villepin ?",
+   "options": [
+    "80",
+    "120",
+    "150",
+    "200"
+   ],
+   "answer": 1,
+   "explain": "L'appel réunit 120 signataires, dont 63 élus ou responsables politiques et 29 maires en exercice."
+  },
+  {
+   "q": "Combien de temps a duré la sortie dans l'espace du 27 décembre pour réparer l'ISS ?",
+   "options": [
+    "4 h 32",
+    "7 h 45",
+    "5 h 18",
+    "6 h 09"
+   ],
+   "answer": 3,
+   "explain": "Anil Menon et Joshua Kutryk sont restés 6 h 09 dehors pour remplacer la pompe de refroidissement."
+  }
+ ]
+}
