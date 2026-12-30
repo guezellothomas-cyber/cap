@@ -1,0 +1,262 @@
+{
+ "date": "2026-12-30",
+ "generatedAt": "2026-12-30T06:33:07+01:00",
+ "lede": "À l'ONU, les États-Unis ont défendu leurs frappes sur Cuba, mais la France et le Royaume-Uni ont refusé de les soutenir. Les marchés restent calmes : le CAC 40 finit stable, tandis que le taux américain à 10 ans dépasse 5,1 %.",
+ "figures": [
+  {
+   "label": "CAC 40 (clôture du mardi 29 déc. 2026)",
+   "value": "8 396,09 points",
+   "note": "-0,06 %. Fin d'une série de sept hausses, dans des volumes très faibles. +3 % depuis janvier hors dividendes.",
+   "source": "BFM Bourse ; Moneyvox"
+  },
+  {
+   "label": "Brent, mer du Nord (mardi 29 déc. 2026)",
+   "value": "89,18 $ le baril",
+   "note": "-1,08 %. Le WTI américain est à 78,83 $.",
+   "source": "Invezz"
+  },
+  {
+   "label": "Taux américain à 10 ans (mardi 29 déc. 2026)",
+   "value": "5,105 %",
+   "note": "Plus haut depuis le 4 décembre. Doutes sur la rentabilité de l'IA et adjudications peu demandées.",
+   "source": "Seoul Economic Daily"
+  },
+  {
+   "label": "Taux de l'OAT à 10 ans (mardi 29 déc. 2026, en matinée)",
+   "value": "4,75 %",
+   "note": "Contre 4,71 % la veille. Le Bund allemand à 10 ans monte à 3,30 %.",
+   "source": "AFP, via Boursorama"
+  },
+  {
+   "label": "Euro face au dollar (mardi 29 déc. 2026)",
+   "value": "1,0640 $",
+   "note": "-0,3 % sur la journée.",
+   "source": "BFM Bourse"
+  },
+  {
+   "label": "Taux de dépôt de la BCE (depuis le 23 déc. 2026)",
+   "value": "2,75 %",
+   "note": "Troisième hausse de l'année, décidée le 17 décembre.",
+   "source": "Pretto ; Reuters via Boursorama"
+  },
+  {
+   "label": "Taux d'usure, crédit immobilier de 20 ans ou plus (au 1er janv. 2027)",
+   "value": "5,53 %",
+   "note": "Contre 5,40 % jusqu'ici. Avis publié au Journal officiel du 27 décembre.",
+   "source": "Économie Matin"
+  }
+ ],
+ "items": [
+  {
+   "cat": "international",
+   "title": "Cuba à l'ONU : Paris et Londres refusent de soutenir Washington",
+   "summary": "Le Conseil de sécurité s'est réuni en urgence mardi après les frappes américaines sur La Havane. L'ambassadeur américain Mike Waltz a défendu une riposte à une « menace militaire offensive croissante ». La France a jugé l'action contraire au droit international. Le Royaume-Uni dit ne pas avoir vu de preuves qui la justifient. Aucun vote n'a été rapporté.",
+   "why": "Il est rare que Paris et Londres se désolidarisent publiquement des États-Unis à l'ONU. Les États-Unis ont un droit de veto, ce qui limite ce que le Conseil peut faire.",
+   "sources": [
+    {
+     "name": "Reuters, via Boursorama",
+     "url": "https://www.boursorama.com/actualite-economique/actualites/la-france-et-le-royaume-uni-rompent-rarement-avec-leur-allie-de-l-otan-les-etats-unis-sur-les-frappes-contre-cuba-a-l-onu-048928434154e5ff4b7217e7f9706e76"
+    },
+    {
+     "name": "Ouest-France",
+     "url": "https://www.ouest-france.fr/monde/cuba/direct-frappes-americaines-sur-cuba-le-conseil-de-securite-de-l-onu-va-se-reunir-en-urgence-ce-mardi-apres-midi-8ce227cc-19b1-40c8-8b80-849a82ac200e"
+    }
+   ]
+  },
+  {
+   "cat": "politique",
+   "title": "Cuba : Trump s'en prend à Macron, l'Élysée assume",
+   "summary": "Sur son réseau Truth Social, Donald Trump a qualifié Emmanuel Macron de « bientôt ancien président » et estimé que la France n'avait « rien à voir avec Cuba ». Macron avait jugé les frappes contraires au droit international. L'entourage du président répond que cette réaction prouve que la position française « n'est pas si anodine ».",
+   "why": "Le différend s'ajoute aux tensions entre Paris et Washington, à quatre mois de la présidentielle française.",
+   "sources": [
+    {
+     "name": "The National",
+     "url": "https://www.thenationalnews.com/news/uk/2026/12/29/macron-defiant-on-cuba-despite-trumps-fury-over-criticism-of-us-attacks/"
+    }
+   ]
+  },
+  {
+   "cat": "politique",
+   "title": "Vigipirate : le niveau actuel maintenu jusqu'à la présidentielle",
+   "summary": "Matignon a annoncé mardi le maintien du plan Vigipirate au niveau « vigilance renforcée » pour l'hiver et le printemps 2027. Il n'y a pas de renforcement immédiat. L'objectif est de sécuriser les fêtes religieuses et les élections du printemps. Une attention particulière est portée aux ingérences étrangères et aux infrastructures critiques.",
+   "why": "La présidentielle et les législatives seront des cibles possibles d'ingérences, notamment numériques.",
+   "sources": [
+    {
+     "name": "Europe 1",
+     "url": "https://www.europe1.fr/politique/plan-vigipirate-sebastien-lecornu-maintient-les-niveaux-dalerte-jusqua-la-presidentielle-1265182"
+    }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "Ukraine : Zelensky craint 70 missiles avant la trêve du Nouvel An",
+   "summary": "Volodymyr Zelensky affirme que la Russie prépare une frappe massive d'environ 70 missiles juste avant la trêve. Celle-ci, négociée par les États-Unis, doit durer 48 heures à partir de ce mercredi 22 h 01, heure de Paris. C'est la deuxième de trois trêves prévues. Pendant celle de Noël, des centaines de violations ont été signalées des deux côtés.",
+   "why": "Le respect de ces courtes trêves sert de test pour d'éventuelles négociations plus larges.",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://fr.euronews.com/2026/12/29/zelensky-met-en-garde-contre-une-frappe-massive-russe-avant-la-treve-du-nouvel-an"
+    }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "Bourse : le CAC 40 s'arrête après sept hausses",
+   "summary": "Le CAC 40 a fini mardi à 8 396,09 points, en baisse de 0,06 %, dans des volumes très faibles. TotalEnergies a gagné environ 1 %, Danone a perdu 1,4 %. Les frappes sur Cuba ont peu pesé, le pays ayant un poids économique faible. Sur l'année, l'indice gagne 3 % hors dividendes.",
+   "why": "Sauf surprise, 2026 se termine sur une hausse modeste pour la Bourse de Paris.",
+   "sources": [
+    {
+     "name": "BFM Bourse",
+     "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-a-court-d-elan-le-cac-40-termine-en-tres-legere-baisse-et-met-fin-a-une-serie-de-sept-hausses-consecutives-1176356.html"
+    },
+    {
+     "name": "Zonebourse",
+     "url": "https://www.zonebourse.com/actualite-bourse/cac-40-la-bourse-de-paris-a-fini-pratiquement-inchange-et-au-ralenti-ce7959d8dd89f424"
+    }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "États-Unis : le taux à 10 ans dépasse 5,1 %",
+   "summary": "Le rendement de la dette américaine à 10 ans est monté à 5,105 % mardi, son plus haut depuis le 4 décembre. Les causes citées : des doutes sur la rentabilité des investissements dans l'IA, une faible demande aux adjudications et une inflation tenace. Le Nasdaq a perdu 0,62 % et le S&P 500 0,34 %. Le compte rendu de la dernière réunion de la Fed est publié ce mercredi.",
+   "why": "Un taux américain élevé renchérit le crédit partout, y compris pour les États et les entreprises européennes.",
+   "sources": [
+    {
+     "name": "Seoul Economic Daily",
+     "url": "https://en.sedaily.com/world/2026/12/30/us-treasury-yield-tops-5-percent-on-ai-investment-worries"
+    },
+    {
+     "name": "Moneyvox",
+     "url": "https://www.moneyvox.fr/bourse/actualites/111927/societe-generale-poursuit-son-ascension-le-journal-de-la-bourse-du-mardi-29-decembre-2026"
+    }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "Crédit immobilier : le taux d'usure passe à 5,53 % au 1er janvier",
+   "summary": "Le taux maximal autorisé pour un prêt immobilier à taux fixe de 20 ans ou plus passe de 5,40 % à 5,53 % au 1er janvier. Pour 10 à 20 ans, il passe de 4,68 % à 4,73 %. Ce plafond s'applique au TAEG, qui inclut les intérêts et les frais obligatoires. Les nouveaux seuils sont parus au Journal officiel du 27 décembre.",
+   "why": "Un plafond plus haut peut débloquer des dossiers refusés parce que le coût total du crédit dépassait la limite.",
+   "sources": [
+    {
+     "name": "Économie Matin",
+     "url": "https://www.economiematin.fr/taux-usure-credit-immobilier-consommation-janvier-2027"
+    }
+   ]
+  },
+  {
+   "cat": "entreprises",
+   "title": "Airbus et Société Générale rachètent leurs actions",
+   "summary": "Airbus a terminé la première tranche de son programme de rachat d'actions, jusqu'à 5 milliards d'euros d'ici 2029. Il a acheté environ 3 millions de titres pour près de 600 millions d'euros, qu'il va annuler. Société Générale a réalisé 43 % de son rachat de 1,25 milliard d'euros annoncé début décembre.",
+   "why": "Racheter puis annuler des actions augmente le bénéfice par action. C'est une façon de redistribuer de l'argent aux actionnaires.",
+   "sources": [
+    {
+     "name": "Zonebourse, via Boursorama",
+     "url": "https://boursorama.com/bourse/actualites/airbus-acheve-la-1ere-tranche-de-son-programme-de-rachat-d-actions-5df26e012537dee846abc5706f7fb2d5"
+    },
+    {
+     "name": "Moneyvox",
+     "url": "https://www.moneyvox.fr/bourse/actualites/111927/societe-generale-poursuit-son-ascension-le-journal-de-la-bourse-du-mardi-29-decembre-2026"
+    }
+   ]
+  },
+  {
+   "cat": "btp",
+   "title": "Logement : Lecornu veut en faire un thème de la présidentielle",
+   "summary": "Dans une tribune à Ouest-France, Sébastien Lecornu regrette que le logement n'ait pas été au cœur du compromis sur le budget 2027. Il demande que la loi logement soit votée et promulguée avant la fin de l'hiver. Il rappelle l'objectif de 400 000 logements par an, encore loin. Les grands choix du programme de rénovation urbaine ANRU 3 doivent être arrêtés début janvier.",
+   "why": "La construction de logements reste en crise, ce qui pèse sur l'activité des entreprises du bâtiment.",
+   "sources": [
+    {
+     "name": "Ouest-France",
+     "url": "https://ouest-france.fr/politique/sebastien-lecornu/le-logement-aurait-du-etre-au-cur-du-compromis-budgetaire-et-politique-affirme-sebastien-lecornu-dans-une-tribune-a-ouest-france-0c2301a4-038e-11f2-a857-f1736a6d7287"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "title": "Google se fait voler le code de deux modèles Gemini",
+   "summary": "Google annonce qu'un pirate a volé du code des modèles Gemini 4 Hydrogen et Gemini 4 Carbon, les 24 et 25 décembre. Il est passé par les identifiants d'un employé pour entrer dans un environnement de test. Carbon, doté de capacités avancées en cybersécurité, n'avait pas été rendu public. Google dit n'avoir vu aucune modification des modèles ni accès aux données des clients.",
+   "why": "Ce serait le premier vol divulgué de technologie d'IA dans un grand groupe de la Silicon Valley. L'action Alphabet a perdu autour de 1,5 %.",
+   "sources": [
+    {
+     "name": "Reuters, via Boursorama",
+     "url": "https://www.boursorama.com/bourse/actualites/google-affirme-qu-un-pirate-informatique-a-derobe-le-code-de-deux-modeles-d-ia-gemini-lors-d-une-violation-de-donnees-15c700980c3592bca0150d30b88168ef"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "title": "IA : cinq grands patrons convoqués au Congrès le 9 février",
+   "summary": "Elon Musk, Sam Altman, Mark Zuckerberg, Dario Amodei et Sundar Pichai doivent témoigner devant une commission de la Chambre des représentants. L'audition est annoncée par le démocrate Frank Pallone. Elle portera sur les risques de l'IA, la sécurité, l'emploi et la cybersécurité.",
+   "why": "Avec le Congrès qui passe aux démocrates en janvier, un encadrement fédéral de l'IA devient plus probable.",
+   "sources": [
+    {
+     "name": "World Is Small",
+     "url": "https://worldissmall.fr/2026/12/29/elon-musk-mark-zuckerberg-et-sam-altman-temoigneront-devant-le-congres-americain-sur-la-securite-de-lia/"
+    },
+    {
+     "name": "Invezz",
+     "url": "https://invezz.com/fr/actualites/2026/12/29/le-soir-lia-devant-le-congres-le-piratage-de-gemini-pese-sur-alphabet/"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "title": "Premier os d'avant-bras de Dénisovien découvert en Chine",
+   "summary": "Des chercheurs de l'Académie chinoise des sciences ont identifié cinq fossiles de Dénisoviens dans une grotte du Yunnan, dont le premier radius connu. Ils ont entre 134 000 et 167 000 ans environ. L'identification repose sur l'analyse des protéines, pas sur l'ADN. L'étude est publiée dans Nature, mais l'échantillon reste petit et fragmentaire.",
+   "why": "On connaît très peu de restes de cette espèce humaine disparue. Chaque os aide à comprendre son corps et son mode de vie.",
+   "sources": [
+    {
+     "name": "ScienceDaily (communiqué de la CAS)",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "title": "Chimpanzés : la plus grande communauté connue s'est scindée en deux",
+   "summary": "Le groupe de Ngogo, en Ouganda, suivi depuis environ 30 ans, s'est divisé en deux clans rivaux en 2018. Entre 2018 et 2024, les chercheurs ont compté 7 attaques mortelles contre des mâles adultes et 17 contre des petits. C'est la première scission permanente observée chez des chimpanzés sauvages. L'étude est publiée dans Science.",
+   "why": "Ce cas rare aide à comprendre comment naissent les conflits entre groupes, y compris chez nos ancêtres.",
+   "sources": [
+    {
+     "name": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261219225159.htm"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Quels modèles d'IA Google dit-il s'être fait voler ?",
+   "options": [
+    "Gemini 4 Helium et Oxygen",
+    "Gemini 4 Lithium et Argon",
+    "Gemini 4 Hydrogen et Carbon",
+    "Gemini 4 Nitrogen et Neon"
+   ],
+   "answer": 2,
+   "explain": "Google a annoncé le vol de code de Gemini 4 Hydrogen et Gemini 4 Carbon, les 24 et 25 décembre."
+  },
+  {
+   "q": "Quel sera le taux d'usure d'un prêt immobilier de 20 ans ou plus au 1er janvier 2027 ?",
+   "options": [
+    "5,40 %",
+    "5,76 %",
+    "4,73 %",
+    "5,53 %"
+   ],
+   "answer": 3,
+   "explain": "Il passe de 5,40 % à 5,53 %. 4,73 % concerne les prêts de 10 à 20 ans."
+  },
+  {
+   "q": "Quel os de Dénisovien a été identifié pour la première fois en Chine ?",
+   "options": [
+    "Un fémur (cuisse)",
+    "Un radius (avant-bras)",
+    "Un tibia (jambe)",
+    "Une clavicule (épaule)"
+   ],
+   "answer": 1,
+   "explain": "L'étude publiée dans Nature décrit le premier radius connu de Dénisovien, trouvé dans une grotte du Yunnan."
+  }
+ ]
+}
