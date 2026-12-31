@@ -1,0 +1,202 @@
+{
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T06:36:00+01:00",
+  "lede": "Une trêve de 48 heures pour le Nouvel An est entrée en vigueur mercredi soir entre l'Ukraine et la Russie, après des frappes meurtrières des deux côtés. En France, Emmanuel Macron prononce ce soir ses derniers vœux de président, au lendemain de la démission surprise de la ministre Sabrina Roubache.",
+  "figures": [
+    {
+      "label": "CAC 40 (clôture du mercredi 30 déc. 2026)",
+      "value": "8 405,01 points",
+      "note": "+0,11 %, dans des volumes très faibles. +3,1 % depuis janvier hors dividendes, à une demi-séance de la fin de l'année.",
+      "source": "AFP, via Boursorama ; Moneyvox"
+    },
+    {
+      "label": "Brent, mer du Nord (mercredi 30 déc. 2026)",
+      "value": "87,32 $ le baril",
+      "note": "+0,28 % sur la journée.",
+      "source": "Boursorama"
+    },
+    {
+      "label": "Euro face au dollar (mercredi 30 déc. 2026)",
+      "value": "1,0592 $",
+      "note": "-0,07 % sur la journée.",
+      "source": "Boursorama"
+    },
+    {
+      "label": "Taux directeur de la Fed (depuis la réunion des 8-9 déc. 2026)",
+      "value": "4 % à 4,25 %",
+      "note": "Le compte rendu publié mercredi montre que presque tous les responsables jugent d'autres hausses probables.",
+      "source": "Réserve fédérale ; Quartz"
+    },
+    {
+      "label": "Taux de dépôt de la BCE (depuis le 23 déc. 2026)",
+      "value": "2,75 %",
+      "note": "Troisième hausse de l'année, décidée le 17 décembre.",
+      "source": "Pretto ; Reuters via Boursorama"
+    },
+    {
+      "label": "PMI manufacturier officiel de la Chine (décembre 2026)",
+      "value": "49,5",
+      "note": "Contre 49,4 en novembre. Troisième mois de suite sous 50, le seuil entre contraction et expansion.",
+      "source": "Reuters, via Boursorama"
+    },
+    {
+      "label": "Plafond annuel de la Sécurité sociale (au 1er janv. 2027)",
+      "value": "48 900 €",
+      "note": "+1,74 % par rapport à 2026 (48 060 €). Il sert à calculer de nombreuses cotisations.",
+      "source": "Préfecture de l'Isère"
+    }
+  ],
+  "items": [
+    {
+      "cat": "politique",
+      "title": "La ministre Sabrina Roubache démissionne par surprise",
+      "summary": "Sabrina Roubache, ministre déléguée à l'Enseignement professionnel, a remis mercredi sa lettre de démission à Emmanuel Macron. Son départ doit être effectif jeudi, selon l'AFP. Elle dit vouloir revenir à « la vraie vie », à son métier de cheffe d'entreprise et à sa vie de famille. Selon Le Parisien, la crise lycéenne des derniers mois a aussi pesé. Aucun successeur n'a été annoncé.",
+      "why": "C'est un départ de plus dans un gouvernement en fin de mandat, à un peu plus de trois mois de la présidentielle. Le portefeuille concerne directement l'apprentissage et la voie professionnelle.",
+      "sources": [
+        { "name": "Ouest-France", "url": "https://www.ouest-france.fr/politique/gouvernement/sabrina-roubache-ministre-deleguee-a-lenseignement-professionnel-a-remis-sa-lettre-de-demission-a-emmanuel-macron-a782a2b4-0490-11f2-9efb-48a3d252f214" }
+      ]
+    },
+    {
+      "cat": "politique",
+      "title": "Macron présente ce soir ses derniers vœux de président",
+      "summary": "Emmanuel Macron s'adresse aux Français ce jeudi à 20 heures depuis l'Élysée. Selon un proche cité par l'AFP, il doit parler des grands défis à venir et dresser un bilan de la décennie. Il devrait citer des chantiers à finir, comme l'interdiction des réseaux sociaux aux moins de 15 ans prévue au 1er avril. Il ne peut pas se représenter : le premier tour de la présidentielle est fixé au 11 avril 2027.",
+      "why": "Ces vœux ouvrent l'année électorale. Le président sortant est très impopulaire et une partie de son camp prend ses distances.",
+      "sources": [
+        { "name": "AFP, via Boursorama", "url": "https://www.boursorama.com/actualite-economique/actualites/entre-bilan-et-defis-a-venir-macron-prononce-des-derniers-voeux-du-nouvel-an-ac286644d5238c4c07595fbdaceb3268" }
+      ]
+    },
+    {
+      "cat": "international",
+      "title": "Ukraine : une trêve de 48 heures après une nuit de frappes",
+      "summary": "Une trêve négociée par les États-Unis a débuté mercredi à 22h01 (heure de Paris) et doit durer jusqu'au 1er janvier au soir. Juste avant, la Russie a tiré plus de 50 missiles et environ 350 drones sur l'Ukraine, selon Volodymyr Zelensky. Plus de 400 000 familles ont été privées d'électricité. Côté russe, le gouverneur de la région de Koursk annonce 18 morts à Lgov. Kiev et Moscou ont aussi échangé 350 prisonniers chacun au Bélarus.",
+      "why": "C'est la deuxième de trois trêves prévues pour les fêtes. Le Kremlin annonce de nouveaux pourparlers à Abou Dhabi en janvier, mais Washington dit que rien n'est confirmé.",
+      "sources": [
+        { "name": "AFP, via Boursorama", "url": "https://www.boursorama.com/actualite-economique/actualites/debut-de-la-treve-entre-l-ukraine-et-la-russie-apres-des-frappes-meurtrieres-eb35da87ea9be8d1754a972451ed3479" },
+        { "name": "Ouest-France", "url": "https://www.ouest-france.fr/europe/ukraine/direct-guerre-en-ukraine-donald-trump-dit-avoir-fortement-limpression-que-vladimir-poutine-veut-la-paix-f454e78c-1e4c-4582-af57-8014bc48fe5f" }
+      ]
+    },
+    {
+      "cat": "international",
+      "title": "Cuba : des experts de l'ONU parlent d'« acte d'agression »",
+      "summary": "Des experts de l'ONU ont qualifié mercredi les frappes américaines du 28 décembre sur La Havane d'« acte d'agression » contraire à la Charte des Nations unies. Le gouvernement allemand juge qu'elles n'ont aucune base juridique. Le président cubain Miguel Díaz-Canel affirme que Cuba « ne se rendra pas ». Washington demande à ses ressortissants à Cuba de rester à l'abri et d'envisager de partir par des vols commerciaux.",
+      "why": "Les critiques des alliés européens des États-Unis s'ajoutent. La crise perturbe aussi le trafic aérien : l'agence européenne de sécurité aérienne recommande d'éviter l'espace aérien cubain jusqu'au 4 janvier.",
+      "sources": [
+        { "name": "Minute Actu (direct, d'après France 24 et Reuters)", "url": "https://minuteactu.fr/direct/etats-unis-et-cuba-direct-mercredi-30-decembre/" },
+        { "name": "CiberCuba", "url": "https://fr.cibercuba.com/noticias/2026-12-30-u1-e199894-s27061-nid349614-eeuu-pide-sus-ciudadanos-cuba-permanecer-bajo" }
+      ]
+    },
+    {
+      "cat": "economie",
+      "title": "Fed : presque tous les responsables prévoient d'autres hausses",
+      "summary": "La Réserve fédérale américaine a publié mercredi le compte rendu de sa réunion des 8 et 9 décembre. Elle avait alors relevé ses taux à 4 %-4,25 %. Presque tous les responsables jugent que de nouvelles hausses seront « probablement appropriées ». Quelques-uns auraient même préféré une hausse d'un demi-point.",
+      "why": "Des taux américains plus élevés pèsent sur les marchés mondiaux et sur le coût du crédit. Le taux à 10 ans américain dépasse déjà 5 %.",
+      "sources": [
+        { "name": "Réserve fédérale", "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm" },
+        { "name": "Quartz", "url": "https://qz.com/fed-minutes-december-quarter-point-hike-half-point-123026" }
+      ]
+    },
+    {
+      "cat": "economie",
+      "title": "Bourse : le CAC 40 finit 2026 en petite hausse",
+      "summary": "Le CAC 40 a gagné 0,11 % mercredi, à 8 405 points, avant la dernière demi-séance de l'année jeudi (clôture à 14 heures). Sur 2026, il prend environ 3,1 % hors dividendes. STMicroelectronics (+88 %) et TotalEnergies (+45 %) font partie des gagnants. Stellantis (-70 %), Alstom (-63 %) et le luxe (Kering, Hermès, LVMH) sont parmi les perdants.",
+      "why": "Une année quasi stable pour l'indice cache de très grands écarts entre secteurs. Le luxe et l'automobile ont beaucoup souffert.",
+      "sources": [
+        { "name": "AFP, via Boursorama", "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-a-plat-pour-son-avant-derniere-seance-1138c20f317e76fb7edbb13688002341" },
+        { "name": "Moneyvox", "url": "https://www.moneyvox.fr/bourse/actualites/111938/le-cac-40-en-legere-hausse-kering-et-stellantis-souffrent-le-journal-de-la-bourse-du-mercredi-30-decembre-2026" }
+      ]
+    },
+    {
+      "cat": "economie",
+      "title": "Ce qui change au 1er janvier : gaz, timbres, DPE",
+      "summary": "Le prix repère du gaz augmente de 3,9 % TTC, soit environ 12 € de plus en moyenne pour les contrats indexés. La lettre verte passe de 1,52 € à 1,67 €. Pour le DPE des logements, le coefficient de l'électricité baisse de 1,9 à 1,7, ce qui améliore la note des logements chauffés à l'électricité. Les soldes d'hiver dureront exceptionnellement cinq semaines, du 6 janvier au 9 février.",
+      "why": "Ces mesures touchent directement le budget des ménages et le marché du logement.",
+      "sources": [
+        { "name": "Préfecture de l'Isère", "url": "https://www.isere.gouv.fr/Actualites/Actualites2/Ce-qui-change-en-janvier-2027" }
+      ]
+    },
+    {
+      "cat": "entreprises",
+      "title": "Kering : le patron s'excuse, les Pinault le soutiennent",
+      "summary": "Des extraits d'une réunion interne chez Gucci ont été diffusés. On y entend Luca de Meo, directeur général de Kering, qualifier de « fous » les très gros clients et dire qu'on les « traite comme des vaches ». Il a reconnu mercredi sur LinkedIn être « allé trop loin ». La famille Pinault, qui contrôle le groupe, lui a renouvelé sa confiance. L'action a fini en baisse de 2,08 %, à 147,06 €.",
+      "why": "Kering a perdu plus de la moitié de sa valeur en Bourse en 2026. Le groupe ne peut pas se permettre de froisser ses meilleurs clients.",
+      "sources": [
+        { "name": "AFP, via Boursorama", "url": "https://www.boursorama.com/bourse/actualites/kering-la-famille-pinault-renouvelle-sa-confiance-au-directeur-general-malgre-des-propos-polemiques-1e48112b7ad49cfda1b5270e10e1a716" }
+      ]
+    },
+    {
+      "cat": "entreprises",
+      "title": "Stellantis vend sa part d'une usine de batteries à Samsung SDI",
+      "summary": "Stellantis cède à Samsung SDI sa part de 49 % dans leur coentreprise StarPlus Energy, pour 812 millions de dollars. Le groupe veut retrouver de la souplesse financière. Il réoriente ses investissements vers l'hybride et le thermique, car l'électrique progresse moins vite que prévu. L'action a perdu 0,46 % mercredi, à 2,89 €.",
+      "why": "Stellantis est la plus forte baisse du CAC 40 en 2026 (-70 %). Ce recul sur l'électrique montre les difficultés de toute la filière automobile.",
+      "sources": [
+        { "name": "Moneyvox", "url": "https://www.moneyvox.fr/bourse/actualites/111938/le-cac-40-en-legere-hausse-kering-et-stellantis-souffrent-le-journal-de-la-bourse-du-mercredi-30-decembre-2026" }
+      ]
+    },
+    {
+      "cat": "btp",
+      "title": "Logement : les mises en chantier progressent un peu en novembre",
+      "summary": "Selon le service statistique du ministère du Logement (SDES), 27 064 logements ont été mis en chantier en novembre, soit +1,5 % sur un mois. Les maisons individuelles progressent de 8,5 %, les logements collectifs reculent de 2,4 %. Sur douze mois, on compte 314 632 mises en chantier, 5,3 % de moins que la moyenne des cinq années précédentes. Les permis de construire restent 9,5 % sous cette moyenne. Ces chiffres sont provisoires.",
+      "why": "La reprise reste lente pour le bâtiment. Des permis faibles aujourd'hui annoncent moins de chantiers dans un ou deux ans.",
+      "sources": [
+        { "name": "AFP, via Sud Ouest (relayé par 1001RSS)", "url": "https://1001rss.com/article/4904644-logement-la-construction-neuve-a-progresse-mollement-en-novembre" }
+      ]
+    },
+    {
+      "cat": "tech",
+      "title": "SpaceX aurait utilisé Claude pour entraîner Grok",
+      "summary": "Selon le New York Times, des ingénieurs de SpaceX ont utilisé pendant plus d'un an Claude, l'IA d'Anthropic, pour entraîner Grok, l'IA d'Elon Musk. Anthropic s'en serait plaint le mois dernier, et l'accès a été coupé. Elon Musk dit avoir coupé lui-même l'accès et parle d'une utilisation « microscopique ». Les faits ne sont pas vérifiés de façon indépendante.",
+      "why": "Entraîner une IA sur les réponses d'une autre est souvent interdit par les conditions d'utilisation. C'est un sujet sensible dans la concurrence entre laboratoires d'IA.",
+      "sources": [
+        { "name": "The Next Web", "url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation" }
+      ]
+    },
+    {
+      "cat": "tech",
+      "title": "Oracle emprunte jusqu'à 15,7 milliards à Broadcom pour des puces d'OpenAI",
+      "summary": "Oracle a obtenu un prêt pouvant aller jusqu'à 15,7 milliards de dollars auprès de Broadcom, selon The Information et un document d'Oracle. L'argent doit financer les puces sur mesure « Jalapeño » d'OpenAI. Le taux est fixe, à 5,50 %. Oracle pourrait acheter les puces puis les louer à OpenAI.",
+      "why": "Le fournisseur de puces finance lui-même son client. Ce type de montage alimente les doutes sur la solidité financière de la course à l'IA.",
+      "sources": [
+        { "name": "Quartz", "url": "https://qz.com/oracle-broadcom-openai-chips-loan-financing-123026" }
+      ]
+    },
+    {
+      "cat": "science",
+      "title": "Alzheimer : un test sanguin corrige trois erreurs de diagnostic sur quatre",
+      "summary": "Une étude publiée le 28 décembre dans JAMA Neurology a porté sur plus de 3 300 patients aux États-Unis, en Suède, à Taïwan et en Corée du Sud. Sans test, les médecins se trompaient dans environ 26 % des cas sur l'origine des troubles de mémoire. Le test sanguin PrecivityAD2 a corrigé environ 75 % de ces erreurs. Il est réservé aux personnes qui ont déjà des symptômes, et les participants étaient peu diversifiés.",
+      "why": "Un simple test sanguin pourrait remplacer une partie des examens lourds comme la ponction lombaire ou le PET-scan. Les auteurs demandent toutefois des études sur des populations plus variées.",
+      "sources": [
+        { "name": "ScienceDaily (Université Washington de Saint-Louis)", "url": "https://www.sciencedaily.com/releases/2026/12/261229020635.htm" }
+      ]
+    },
+    {
+      "cat": "societe",
+      "title": "Tempête Eric : trains supprimés le 1er janvier dans l'Ouest",
+      "summary": "La tempête Eric est attendue vendredi 1er janvier, avec des rafales de 100 à 120 km/h sur les côtes, localement 130 km/h. La circulation des trains sera interrompue vendredi en Normandie et en Bretagne. Des lignes sont aussi suspendues en Nouvelle-Aquitaine, et les TER des Pays de la Loire risquent d'être arrêtés. Plusieurs bains du Nouvel An sont annulés. Météo-France parle d'une tempête « classique ».",
+      "why": "Le retour des fêtes risque d'être compliqué. Vérifiez votre train avant de partir.",
+      "sources": [
+        { "name": "AFP, via Sud Radio", "url": "https://www.sudradio.fr/societe/la-tempete-eric-attendue-vendredi-des-trains-deja-supprimes" },
+        { "name": "Ouest-France", "url": "https://www.ouest-france.fr/meteo/tempete/tempete-eric-aucun-ter-ne-circulera-en-pays-de-la-loire-vendredi-1er-janvier-des-rafales-de-vent-atteignant-les-120-km-h-annoncees-006c3032-044d-11f2-9efb-48a3d252f214" }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Combien de temps dure la trêve du Nouvel An entre l'Ukraine et la Russie ?",
+      "options": ["24 heures", "72 heures", "36 heures", "48 heures"],
+      "answer": 3,
+      "explain": "La trêve dure 48 heures, du 30 décembre à 22h01 au 1er janvier à 22h01 (heure de Paris)."
+    },
+    {
+      "q": "Quel poste occupait Sabrina Roubache avant sa démission ?",
+      "options": ["Ministre déléguée au Numérique", "Ministre déléguée à l'Enseignement professionnel", "Ministre déléguée au Commerce extérieur", "Ministre déléguée aux Outre-mer"],
+      "answer": 1,
+      "explain": "Sabrina Roubache était ministre déléguée à l'Enseignement professionnel. Elle a remis sa démission le 30 décembre."
+    },
+    {
+      "q": "Quelle part de StarPlus Energy Stellantis vend-il à Samsung SDI ?",
+      "options": ["49 %", "51 %", "35 %", "25 %"],
+      "answer": 0,
+      "explain": "Stellantis cède sa part de 49 % dans la coentreprise StarPlus Energy pour 812 millions de dollars."
+    }
+  ]
+}
