@@ -1,0 +1,294 @@
+{
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T06:50:00+01:00",
+  "lede": "Emmanuel Macron a présenté ses derniers vœux de président en reconnaissant n'avoir « pas tout réussi ». Sur les marchés, le pétrole a bondi de plus de 5 % le dernier jour de 2026, car Donald Trump envisage de nouvelles frappes contre l'Iran.",
+  "figures": [
+    {
+      "label": "CAC 40 (clôture du jeudi 31 déc. 2026)",
+      "value": "8 377,92 points",
+      "note": "-0,32 % sur la séance. +2,80 % sur l'année 2026 hors dividendes, +6,15 % dividendes réinvestis. Prochaine séance lundi 4 janvier.",
+      "source": "Euronext via Le Conseil Patrimoine ; Moneyvox"
+    },
+    {
+      "label": "Brent, mer du Nord (jeudi 31 déc. 2026)",
+      "value": "90,33 $ le baril",
+      "note": "+7,1 % sur la journée. Environ +48 % sur l'année, la plus forte hausse annuelle depuis 2021.",
+      "source": "Reuters, via Boursorama"
+    },
+    {
+      "label": "S&P 500, Wall Street (clôture du jeudi 31 déc. 2026)",
+      "value": "7 265,61 points",
+      "note": "-0,9 % sur la séance. +6,1 % sur l'année, la plus faible hausse depuis 2022.",
+      "source": "AP, via Yahoo Finance"
+    },
+    {
+      "label": "Taux à 10 ans des États-Unis (jeudi 31 déc. 2026)",
+      "value": "5,06 %",
+      "note": "En léger repli sur la journée, mais toujours au-dessus de 5 %.",
+      "source": "The Motley Fool"
+    },
+    {
+      "label": "Taux de dépôt de la BCE (depuis le 23 déc. 2026)",
+      "value": "2,75 %",
+      "note": "Troisième hausse de l'année, décidée le 17 décembre.",
+      "source": "Pretto ; Reuters via Boursorama"
+    },
+    {
+      "label": "Smic horaire brut (au 1er janv. 2027)",
+      "value": "12,51 €",
+      "note": "Inchangé au 1er janvier, car la hausse a été avancée au 1er décembre. Environ 1 502 € net par mois à temps plein.",
+      "source": "JeChange"
+    },
+    {
+      "label": "Revalorisation des retraites de base (au 1er janv. 2027)",
+      "value": "+1,8 %",
+      "note": "Visible sur le virement du 9 février pour le régime général. L'Agirc-Arrco a déjà augmenté de 1,4 % le 1er novembre.",
+      "source": "JeChange"
+    }
+  ],
+  "items": [
+    {
+      "cat": "politique",
+      "title": "Derniers vœux de Macron : « nous n'avons pas tout réussi »",
+      "summary": "Emmanuel Macron a présenté jeudi soir, en 11 minutes, ses dixièmes et derniers vœux de président. Il a souhaité pour la France « l'unité », « la paix » et « la résistance ». Il dit avoir « rendu la France plus forte » et doublé le budget des armées, mais reconnaît des faiblesses, dont l'échec sur les retraites. Il n'a fait aucune annonce et a appelé à voter en 2027.",
+      "why": "C'est son dernier discours de fin d'année avant son départ, le 13 mai 2027. Il a promis de protéger la présidentielle contre les ingérences étrangères.",
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://fr.euronews.com/2026/12/31/le-temps-passera-lhistoire-jugera-emmanuel-macron-a-presente-ses-derniers-voeux"
+        },
+        {
+          "name": "Boursorama (AFP)",
+          "url": "https://www.boursorama.com/actualite-economique/actualites/entre-bilan-et-defis-a-venir-macron-prononce-des-derniers-voeux-du-nouvel-an-ac286644d5238c4c07595fbdaceb3268"
+        }
+      ]
+    },
+    {
+      "cat": "politique",
+      "title": "Budget 2027 : le Conseil constitutionnel valide l'essentiel",
+      "summary": "Le Conseil constitutionnel a validé mercredi l'essentiel du budget de l'État et de celui de la Sécurité sociale pour 2027. Il a censuré la « taxe lapin », une pénalité pour les patients qui ne viennent pas à leurs rendez-vous médicaux, jugée trop imprécise. Il valide le gel des APL et de la prime d'activité, ainsi que la taxation plus forte des indemnités de rupture. Les deux textes peuvent maintenant être promulgués.",
+      "why": "La France commence 2027 avec un budget adopté. Le gouvernement dit que l'objectif d'un déficit public à 5 % reste tenu.",
+      "sources": [
+        {
+          "name": "LCP",
+          "url": "https://lcp.fr/actualites/budgets-de-l-etat-et-de-la-secu-le-conseil-constitutionnel-valide-l-essentiel-des-deux"
+        },
+        {
+          "name": "Conseil constitutionnel",
+          "url": "https://www.conseil-constitutionnel.fr/actualites/la-decision-en-bref-decision-n-2026-919-dc-du-30-decembre-2026"
+        }
+      ]
+    },
+    {
+      "cat": "economie",
+      "title": "Le pétrole bondit de 7 %, Trump envisage de frapper l'Iran",
+      "summary": "Le Brent a gagné 7,1 % jeudi, à 90,33 dollars le baril, et le WTI 5,9 %, à 80,87 dollars. Selon Reuters, des responsables américains ont discuté mercredi à Mar-a-Lago d'options, dont une reprise des frappes contre l'Iran. Sur l'année 2026, le Brent prend environ 48 %, sa plus forte hausse depuis 2021.",
+      "why": "Un pétrole cher pèse sur les carburants, le transport et les coûts des entreprises, dont celles du BTP. Il nourrit aussi l'inflation que la BCE combat.",
+      "sources": [
+        {
+          "name": "Boursorama (Reuters)",
+          "url": "https://www.boursorama.com/bourse/actualites/le-petrole-bondit-de-7-alors-que-trump-envisage-de-reprendre-les-frappes-contre-l-iran-1b7b4ddcc958d8ddfd8647c634ca3fe1"
+        },
+        {
+          "name": "La Libre",
+          "url": "https://lalibre.be/economie/conjoncture/2026/12/31/le-petrole-senvole-de-plus-de-5-alors-que-donald-trump-envisage-de-lancer-une-nouvelle-serie-de-frappes-contre-liran-2YV5PDXDKNCRRJPUQ2ZCWWKJXQ"
+        }
+      ]
+    },
+    {
+      "cat": "economie",
+      "title": "Bourse : le CAC 40 termine 2026 à +2,8 % seulement",
+      "summary": "Le CAC 40 a fini l'année à 8 377,92 points, en baisse de 0,32 % jeudi. Sur 2026, il gagne 2,80 %, ou 6,15 % dividendes réinvestis. C'est bien moins que les actions européennes, en hausse d'environ 12 %, ou que Milan (+15 %). La Bourse de Paris rouvre lundi 4 janvier.",
+      "why": "Paris a été freinée par le luxe et l'automobile. Un indice qui monte peu reflète aussi des attentes faibles sur les profits des grands groupes français.",
+      "sources": [
+        {
+          "name": "Moneyvox",
+          "url": "https://www.moneyvox.fr/bourse/actualites/111948/cac-40-en-baisse-ce-qui-est-attendu-en-2027-le-journal-de-la-bourse-du-jeudi-31-decembre-2026"
+        },
+        {
+          "name": "Le Conseil Patrimoine",
+          "url": "https://www.leconseilpatrimoine.fr/actualites/cac-40-bilan-2026-classement-40-valeurs/"
+        }
+      ]
+    },
+    {
+      "cat": "economie",
+      "title": "Wall Street finit 2026 en baisse, pire année depuis 2022",
+      "summary": "Les trois grands indices américains ont perdu environ 1 % jeudi. Sur l'année, le S&P 500 gagne 6,1 %, le Nasdaq 5,4 % et le Dow Jones 3 %. La hausse du pétrole a fait chuter les compagnies aériennes. Selon The Motley Fool, Donald Trump a aussi annoncé une taxe de 15 % sur le cuivre raffiné importé à partir du 1er janvier.",
+      "why": "Les taux américains au-dessus de 5 % et la hausse attendue des taux de la Fed pèsent sur les actions. Ce climat touche aussi les marchés européens.",
+      "sources": [
+        {
+          "name": "Yahoo Finance (AP)",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html"
+        },
+        {
+          "name": "The Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/"
+        }
+      ]
+    },
+    {
+      "cat": "international",
+      "title": "Ukraine : trêve fragile et échange de 350 prisonniers",
+      "summary": "La trêve de 48 heures du Nouvel An, entrée en vigueur mercredi soir, doit durer jusqu'à vendredi soir. Kiev accuse Moscou de plus de 3 000 attaques de drones, qui ont fait 3 morts civils, et Moscou accuse Kiev de 420 violations. Les deux pays ont échangé 350 prisonniers chacun jeudi. Une autre trêve est prévue du 6 au 8 janvier pour le Noël orthodoxe.",
+      "why": "Ces pauses courtes ne règlent rien sur le fond, mais elles permettent des échanges de prisonniers. Kiev évoque un nouvel échange de 500 contre 500 vers le 7 janvier.",
+      "sources": [
+        {
+          "name": "Boursorama (AFP)",
+          "url": "https://www.boursorama.com/actualite-economique/actualites/fragile-treve-de-nouvel-an-entre-l-ukraine-et-la-russie-18552bb10dbdc3733ed6c892f05eacde"
+        },
+        {
+          "name": "Watson",
+          "url": "https://www.watson.ch/fr/international/russie/866473192-la-treve-de-nouvel-an-en-vigueur-entre-l-ukraine-et-la-russie"
+        }
+      ]
+    },
+    {
+      "cat": "international",
+      "title": "Golfe : les Houthis visent l'Arabie saoudite",
+      "summary": "Selon Reuters, les Houthis du Yémen, alliés de l'Iran, ont visé jeudi une tour à Riyad et des installations énergétiques saoudiennes, dont une station de pompage d'Aramco. La coalition menée par Riyad dit avoir intercepté un missile. Le détroit d'Ormuz reste perturbé et l'Iran se dit prêt à une guerre totale.",
+      "why": "La guerre avec l'Iran, commencée fin février, menace toujours les routes du pétrole. C'est le principal risque pour les prix de l'énergie en 2027.",
+      "sources": [
+        {
+          "name": "Boursorama (Reuters)",
+          "url": "https://www.boursorama.com/bourse/actualites/le-petrole-bondit-de-7-alors-que-trump-envisage-de-reprendre-les-frappes-contre-l-iran-1b7b4ddcc958d8ddfd8647c634ca3fe1"
+        }
+      ]
+    },
+    {
+      "cat": "international",
+      "title": "La Lituanie prend la présidence du Conseil de l'UE",
+      "summary": "La Lituanie succède à l'Irlande à la tête du Conseil de l'Union européenne, de janvier à fin juin 2027. Ses priorités : la défense, le soutien à l'Ukraine, l'élargissement et la compétitivité. Elle devra aussi faire avancer le prochain budget européen sur sept ans, un dossier que son président juge très difficile.",
+      "why": "La présidence fixe l'ordre du jour des réunions des ministres européens pendant six mois. Le budget européen 2028-2034 concerne directement les aides et les fonds pour les régions.",
+      "sources": [
+        {
+          "name": "LRT",
+          "url": "https://www.lrt.lt/en/news-in-english/19/3140295/eu-security-and-ukraine-s-accession-to-top-lithuania-s-2027-presidency-agenda"
+        }
+      ]
+    },
+    {
+      "cat": "entreprises",
+      "title": "2026 en Bourse : STMicro +86 %, Stellantis -69 %",
+      "summary": "Sur le CAC 40, 26 valeurs ont monté en 2026 et 14 ont baissé. STMicroelectronics a gagné 86 %, devant Eurofins (+52 %), ArcelorMittal (+47 %) et TotalEnergies (+45 %). Stellantis a perdu 69 %. Le luxe a souffert : Kering -52 %, Hermès -44 %, LVMH -43 %.",
+      "why": "Ces écarts montrent où va l'argent : semi-conducteurs, énergie et acier en hausse, automobile et luxe en crise. Ce sont des secteurs qui emploient beaucoup en France.",
+      "sources": [
+        {
+          "name": "Le Conseil Patrimoine",
+          "url": "https://www.leconseilpatrimoine.fr/actualites/cac-40-bilan-2026-classement-40-valeurs/"
+        },
+        {
+          "name": "Idéal Investisseur",
+          "url": "https://www.ideal-investisseur.fr/bourse-cryptos/bourse-280-pour-le-cac-40-375-pour-soitec-69-pour-stellantis-les-grands-ecarts-de-2026-34380.html"
+        }
+      ]
+    },
+    {
+      "cat": "btp",
+      "title": "Logement : ce que le budget 2027 validé change",
+      "summary": "Avec le feu vert du Conseil constitutionnel, les mesures logement du budget 2027 vont s'appliquer. Le prêt à taux zéro est prolongé jusqu'à fin 2030 et s'ouvre aux moins de 35 ans dans l'ancien en zone tendue à partir du 1er avril. La TVA passe à 10 % pour les logements neufs collectifs achetés en 2027 et 2028 pour être loués. MaPrimeRénov' baisse de 3,2 à 2,1 milliards d'euros.",
+      "why": "Le bâtiment compte sur ces aides pour relancer les ventes de neuf. La Capeb juge le budget insuffisant face à la crise et regrette la baisse de MaPrimeRénov'.",
+      "sources": [
+        {
+          "name": "Journal de l'Agence",
+          "url": "https://www.journaldelagence.com/1415464-budget-2027-adopte-ce-qui-change-pour-limmobilier"
+        },
+        {
+          "name": "Capeb",
+          "url": "https://www.capeb.fr/actualites/budget-2027-des-avancees-mais-toujours-pas-de-reponse-a-la-hauteur-de-la-crise-de-l-artisanat-du-batiment"
+        }
+      ]
+    },
+    {
+      "cat": "btp",
+      "title": "2027, année des premières lignes du Grand Paris Express",
+      "summary": "Le premier tronçon de la ligne 18, entre Massy-Palaiseau et Christ de Saclay, doit ouvrir au premier trimestre 2027, après plusieurs reports. Il passe sur le plus long viaduc ferroviaire de France, long de 6,7 km. La ligne 15 Sud, de Pont de Sèvres à Noisy-Champs, est aussi attendue en 2027. Le projet complet compte environ 200 km de métro et 68 gares.",
+      "why": "Ce métro automatique fait travailler de nombreuses entreprises de travaux publics. L'ouverture de la ligne 18 montrera si le nouveau calendrier, déjà repoussé, est tenu.",
+      "sources": [
+        {
+          "name": "Citoyens.com",
+          "url": "https://citoyens.com/2026/transports-en-ile-de-france-2027-annee-du-grand-paris-express,23-12-2026.html"
+        }
+      ]
+    },
+    {
+      "cat": "tech",
+      "title": "IA : la loi RAISE de New York entre en vigueur",
+      "summary": "Depuis ce 1er janvier, la loi RAISE de l'État de New York s'applique aux développeurs des modèles d'IA les plus puissants. Ils doivent publier leurs règles de sécurité et un rapport avant chaque nouveau modèle. Un incident de sécurité grave doit être signalé sous 72 heures. Les amendes vont jusqu'à 1 million de dollars, puis 3 millions en cas de récidive.",
+      "why": "New York rejoint la Californie pour encadrer les grands modèles d'IA. D'autres lois sur l'IA entrent aussi en vigueur aujourd'hui dans plusieurs États américains.",
+      "sources": [
+        {
+          "name": "Wiley Law",
+          "url": "https://www.wiley.law/alert-New-York-Finalizes-RAISE-Act-for-Frontier-AI-Models-Law-Takes-Effect-January-1-2027"
+        },
+        {
+          "name": "Moring AI",
+          "url": "https://www.moring.ai/learn/ai-laws-january-2027/"
+        }
+      ]
+    },
+    {
+      "cat": "tech",
+      "title": "Snapchat paiera jusqu'à 500 millions pour protéger les ados",
+      "summary": "Snap a conclu un accord avec les procureurs généraux de 39 États et territoires américains. Il versera environ 350 millions de dollars, et jusqu'à 500 millions si d'autres rejoignent l'accord. Snapchat devra limiter par défaut le temps d'usage des 13-17 ans et leur usage la nuit. Snap ne reconnaît aucune faute, et l'accord doit être validé par la justice.",
+      "why": "Les réseaux sociaux sont de plus en plus tenus responsables de leurs effets sur les jeunes. Ces règles pourraient inspirer d'autres pays, dont la France.",
+      "sources": [
+        {
+          "name": "Stock Analysis",
+          "url": "https://stockanalysis.com/news/snap-teen-safety-settlement-attorneys-general/"
+        },
+        {
+          "name": "ABC7",
+          "url": "https://abc7.com/story/snap-settles-states-child-safety-claims/20208301/"
+        }
+      ]
+    },
+    {
+      "cat": "science",
+      "title": "Cancer du sein : une faille dans les tumeurs résistantes",
+      "summary": "Des chercheurs du MD Anderson Cancer Center (Texas) ont étudié des cancers du sein devenus résistants à un traitement courant, les inhibiteurs de CDK4/6. Dans ces tumeurs, une protéine appelée FRA1 augmente et aide les cellules à continuer de se diviser. Chez la souris, des médicaments qui bloquent la voie ERK ont ralenti les tumeurs et allongé la survie. L'étude, parue dans Cancer Research, reste préclinique.",
+      "why": "La résistance aux traitements est un gros problème dans le cancer du sein métastatique. Les résultats doivent encore être confirmés chez des patientes.",
+      "sources": [
+        {
+          "name": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261229020631.htm"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "De combien le CAC 40 a-t-il progressé sur l'année 2026, hors dividendes ?",
+      "options": [
+        "+6,15 %",
+        "+2,80 %",
+        "+12,00 %",
+        "+8,55 %"
+      ],
+      "answer": 1,
+      "explain": "Le CAC 40 a fini 2026 à 8 377,92 points, soit +2,80 % hors dividendes. Avec les dividendes réinvestis, la hausse atteint 6,15 %."
+    },
+    {
+      "q": "Quelle mesure du budget de la Sécu 2027 le Conseil constitutionnel a-t-il censurée ?",
+      "options": [
+        "La taxe sur les indemnités de rupture",
+        "La fin des contrats solaires garantis",
+        "La pénalité pour rendez-vous manqués",
+        "La baisse de MaPrimeRénov'"
+      ],
+      "answer": 2,
+      "explain": "La « taxe lapin », une pénalité pour les patients qui ne viennent pas à leurs rendez-vous médicaux, a été censurée car jugée trop imprécise."
+    },
+    {
+      "q": "Quel pays prend la présidence du Conseil de l'UE au 1er janvier 2027 ?",
+      "options": [
+        "La Grèce",
+        "L'Irlande",
+        "La Lettonie",
+        "La Lituanie"
+      ],
+      "answer": 3,
+      "explain": "La Lituanie succède à l'Irlande pour six mois, jusqu'à fin juin 2027."
+    }
+  ]
+}
