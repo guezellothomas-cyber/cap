@@ -1,0 +1,280 @@
+{
+ "date": "2027-01-02",
+ "generatedAt": "2027-01-02T06:50:00+01:00",
+ "lede": "Les États-Unis et Israël ont repris dans la nuit de vendredi à samedi leurs frappes contre l'Iran, qui riposte avec des missiles vers Israël. En France, Sébastien Lecornu repousse son remaniement à fin février et de nouvelles règles entrent en vigueur, dont la fin du gaz dans les logements neufs.",
+ "figures": [
+  {
+   "label": "Brent, mer du Nord (clôture du jeudi 31 déc. 2026)",
+   "value": "90,33 $ le baril",
+   "note": "+7,1 % sur la séance. Environ +48 % sur 2026. Marchés fermés jusqu'à lundi 4 janvier, une forte hausse est attendue à la réouverture.",
+   "source": "Reuters, via WHBL ; The National"
+  },
+  {
+   "label": "WTI, pétrole américain (clôture du jeudi 31 déc. 2026)",
+   "value": "80,87 $ le baril",
+   "note": "+5,9 % sur la séance. Environ +8 % lors des échanges du week-end après les frappes sur l'Iran, selon Reuters.",
+   "source": "Reuters, via WHBL"
+  },
+  {
+   "label": "CAC 40 (clôture du jeudi 31 déc. 2026)",
+   "value": "8 377,92 points",
+   "note": "-0,32 % sur la séance, +2,80 % sur l'année 2026. Prochaine séance lundi 4 janvier.",
+   "source": "Idéal Investisseur"
+  },
+  {
+   "label": "Taux de dépôt de la BCE (depuis le 23 déc. 2026)",
+   "value": "2,75 %",
+   "note": "Hausse de 0,25 point décidée le 17 décembre, la troisième de 2026. Taux de refinancement à 2,90 %.",
+   "source": "Banque de France"
+  },
+  {
+   "label": "Inflation en France (novembre 2026, sur un an)",
+   "value": "2,8 %",
+   "note": "Chiffre définitif publié le 11 décembre, après 3,4 % en octobre. Prochaine estimation (décembre) attendue début janvier.",
+   "source": "Insee, via Médiaterranée"
+  },
+  {
+   "label": "Plafond mensuel de la Sécurité sociale (au 1er janv. 2027)",
+   "value": "4 075 €",
+   "note": "+1,74 %. Plafond annuel : 48 900 €. Il sert au calcul de nombreuses cotisations.",
+   "source": "Moneyvox"
+  }
+ ],
+ "items": [
+  {
+   "cat": "international",
+   "title": "Iran : les États-Unis et Israël reprennent leurs frappes",
+   "summary": "Donald Trump a confirmé vendredi une attaque américaine « par missiles, aérienne et par drones » contre l'Iran. L'armée israélienne annonce viser des commandants, des sites de lancement de missiles et des défenses aériennes, dans une opération baptisée « True Alliance ». Des explosions ont été signalées à Téhéran, Machhad et Ispahan. Selon des médias américains et israéliens, le guide suprême Mojtaba Khamenei aurait été visé à Machhad, mais son sort reste inconnu et aucun bilan officiel n'est disponible.",
+   "why": "La guerre, interrompue par un cessez-le-feu en avril, repart après plus de trois mois de pause. Elle pèse directement sur le prix du pétrole et sur la sécurité du Golfe.",
+   "sources": [
+    {
+     "name": "Middle East Forum (synthèse du 1er janv.)",
+     "url": "https://www.meforum.org/mef-reports/flash-brief-u-s-and-israeli-strikes-on-iran-january-1-2027"
+    },
+    {
+     "name": "i24NEWS",
+     "url": "https://www.i24news.tv/fr/actu/israel-en-guerre/artc-israel-et-les-etats-unis-reprennent-leurs-frappes-contre-l-iran-mojtaba-khamenei-aurait-ete-vise"
+    }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "Iran : Téhéran riposte, le ciel fermé dans la région",
+   "summary": "Selon la télévision d'État iranienne, les forces armées ont commencé à tirer sur des cibles après les explosions. Israël a signalé des tirs de missiles balistiques venus d'Iran et dit travailler à les intercepter. Israël, l'Iran et l'Irak ont fermé leur espace aérien. En Israël, rassemblements, école et travail non essentiel sont interdits jusqu'à dimanche soir.",
+   "why": "L'ampleur de la riposte iranienne décidera si le conflit reste limité ou s'étend aux bases américaines et au trafic pétrolier.",
+   "sources": [
+    {
+     "name": "IntelliNews",
+     "url": "https://www.intellinews.com/iran-opens-fire-at-targets-after-blasts-hit-tehran-mashhad/"
+    },
+    {
+     "name": "i24NEWS",
+     "url": "https://www.i24news.tv/fr/actu/israel-en-guerre/artc-israel-et-les-etats-unis-reprennent-leurs-frappes-contre-l-iran-mojtaba-khamenei-aurait-ete-vise"
+    }
+   ]
+  },
+  {
+   "cat": "international",
+   "title": "Ukraine : six civils tués pendant la trêve du Nouvel An",
+   "summary": "La trêve de deux jours du Nouvel An s'est achevée vendredi soir sur des accusations croisées. L'état-major ukrainien fait état de six civils tués, dont un enfant dans la région de Kharkiv, et de 15 blessés. Kiev accuse Moscou de plus de 5 000 violations, Moscou accuse Kiev de 4 007. Une troisième pause est prévue à partir du 5 janvier, avant le Noël orthodoxe.",
+   "why": "Ces trêves courtes servent de test avant d'éventuels pourparlers, que le Kremlin évoque pour janvier.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia"
+    }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "Pétrole : les marchés attendent lundi avec inquiétude",
+   "summary": "Le Brent a fini 2026 à 90,33 $, après un bond de 7,1 % le dernier jour. Lors des échanges du week-end, le WTI a pris environ 8 % après les frappes, selon Reuters. Un analyste de l'université George Mason voit le Brent approcher 95 $ dans les prochains jours. Le trafic dans le détroit d'Ormuz reste à environ deux tiers de son niveau d'avant-guerre, selon Kpler.",
+   "why": "Un pétrole plus cher se répercute vite sur le carburant, le transport et les coûts de chantier. C'est aussi un risque pour l'inflation, que la BCE combat déjà.",
+   "sources": [
+    {
+     "name": "Reuters, via WHBL",
+     "url": "https://whbl.com/2027/01/01/renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices/"
+    },
+    {
+     "name": "The National",
+     "url": "https://www.thenationalnews.com/business/energy/2027/01/02/oil-prices-expected-to-surge-further-after-latest-strikes-on-iran/"
+    }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "Fiche de paie : le nouveau format devient obligatoire",
+   "summary": "Depuis le 1er janvier, le bulletin de paie suit une nouvelle présentation fixée par un arrêté du 11 août 2025. Les cotisations sont séparées en deux blocs, obligatoires et facultatives, avec un sous-total et une ligne pour les exonérations. Certaines lignes disparaissent, comme celle sur le gain de pouvoir d'achat de 2018. Le plafond de la Sécurité sociale augmente de 1,74 %, à 4 075 € par mois.",
+   "why": "C'est un changement concret pour les services paie et le contrôle de gestion, qui lisent et analysent ces lignes chaque mois.",
+   "sources": [
+    {
+     "name": "Neozone",
+     "url": "https://www.neozone.org/societe/nouveau-bulletin-de-paie-2027-les-6-changements-a-reperer-des-janvier/"
+    },
+    {
+     "name": "Moneyvox",
+     "url": "https://www.moneyvox.fr/votre-argent/actualites/111724/hausse-des-retraites-nouveau-cheque-energie-les-18-changements-en-janvier-2027-pour-votre-budget"
+    }
+   ]
+  },
+  {
+   "cat": "economie",
+   "title": "Tabac, malus auto, taxe attentat : ce qui coûte plus cher",
+   "summary": "Le prix du tabac augmente jusqu'à 1,40 € le paquet de 20, par exemple de 13,50 € à 14 € pour le Marlboro Gold. Le malus écologique se déclenche désormais dès 103 g de CO2 par km, contre 108 g en 2026. La taxe attentat, payée avec les contrats d'assurance habitation et auto, passe de 6,50 € à 8,50 € par an.",
+   "why": "Ces hausses touchent directement le budget des ménages et le coût des flottes de véhicules d'entreprise.",
+   "sources": [
+    {
+     "name": "Moneyvox",
+     "url": "https://www.moneyvox.fr/votre-argent/actualites/111724/hausse-des-retraites-nouveau-cheque-energie-les-18-changements-en-janvier-2027-pour-votre-budget"
+    }
+   ]
+  },
+  {
+   "cat": "politique",
+   "title": "Remaniement : Lecornu le repousse à fin février",
+   "summary": "Le remaniement, d'abord attendu début janvier, aura lieu fin février, après la fin des travaux parlementaires, selon BFMTV. Il doit permettre à des ministres de partir faire campagne ou de préparer les prochaines législatives. Le gouvernement se réunit lundi 4 janvier pour le premier Conseil des ministres de l'année. La ministre déléguée à l'Apprentissage, Sabrina Roubache, a démissionné le 30 décembre.",
+   "why": "Avant la présidentielle, la forme du gouvernement dira qui reste dans l'équipe et qui part en campagne.",
+   "sources": [
+    {
+     "name": "BFMTV, via 1News",
+     "url": "https://1news.me/article/3a1fb447-c2a3-4887-a505-1b444422fe4e"
+    },
+    {
+     "name": "Dosya Haber",
+     "url": "https://dosyahaber.com/post/sebastien-lecornu-repousse-le-remaniement-a-fin-fevrier-17537384635209"
+    }
+   ]
+  },
+  {
+   "cat": "politique",
+   "title": "Présidentielle : les vœux des candidats en campagne",
+   "summary": "Plusieurs prétendants à l'Élysée ont présenté leurs vœux le 31 décembre. Jordan Bardella (RN) met en avant le pouvoir d'achat, la sécurité et la maîtrise de l'immigration. Édouard Philippe (Horizons) résume son projet par « l'ordre et le progrès ». Fabien Roussel (PCF) appelle à voter pour les salaires et les services publics, et Jean-Luc Mélenchon (LFI) a lancé « Hâte de 2027 ? ».",
+   "why": "Ces messages donnent le ton de la campagne présidentielle de 2027 et montrent les thèmes que chaque camp veut imposer.",
+   "sources": [
+    {
+     "name": "Sud Radio",
+     "url": "https://www.sudradio.fr/sud-radio/hate-de-2027-avec-melenchon-hollande-dans-la-place-les-voeux-des-candidats-en-vue-de-la-presidentielle"
+    }
+   ]
+  },
+  {
+   "cat": "societe",
+   "title": "Nouvel An : 821 voitures brûlées, 50 policiers blessés",
+   "summary": "Le ministère de l'Intérieur a recensé 821 véhicules incendiés la nuit de la Saint-Sylvestre, contre 1 173 l'an dernier. Il y a eu 552 interpellations et 408 gardes à vue, des chiffres en hausse. 50 membres des forces de l'ordre ont été blessés, contre 26 un an plus tôt. Les tirs de mortiers d'artifice ont fortement augmenté, avec plus de 1 100 tirs.",
+   "why": "Moins de voitures brûlées, mais des violences plus dures contre les forces de l'ordre : le bilan relance le débat sur les mortiers d'artifice.",
+   "sources": [
+    {
+     "name": "Europe 1",
+     "url": "https://www.europe1.fr/societe/vehicules-incendies-tirs-de-mortiers-interpellations-le-bilan-de-la-nuit-du-nouvel-an-1267378"
+    },
+    {
+     "name": "CNews",
+     "url": "https://www.cnews.fr/france/2027-01-01/552-personnes-interpellees-821-vehicules-incendies-le-bilan-des-incidents-du"
+    }
+   ]
+  },
+  {
+   "cat": "btp",
+   "title": "Logement neuf : le gaz interdit depuis le 1er janvier",
+   "summary": "Pour les logements dont le permis est déposé depuis le 1er janvier, le chauffage, le refroidissement et l'eau chaude ne peuvent pas dépasser 79 g de CO2 par kWh. Cela exclut les chaudières à gaz, même en appoint, au profit des pompes à chaleur, de la géothermie ou des réseaux de chaleur. La règle s'étendra aux bâtiments publics en 2028 et aux autres bâtiments neufs en 2030. Dans l'existant, les solutions hybrides au fioul ne sont plus permises.",
+   "why": "Les promoteurs et entreprises du bâtiment doivent revoir leurs choix techniques et leurs coûts.",
+   "sources": [
+    {
+     "name": "Infobtp",
+     "url": "https://www.infobtp.fr/actu/batiment-ce-qui-change-1er-janvier-2027/"
+    },
+    {
+     "name": "info.gouv.fr",
+     "url": "https://www.info.gouv.fr/actualite/ce-qui-change-en-janvier-2027"
+    }
+   ]
+  },
+  {
+   "cat": "entreprises",
+   "title": "BYD : ventes stables en 2026, l'export explose",
+   "summary": "Le constructeur chinois a vendu 4 605 774 véhicules électriques et hybrides rechargeables en 2026, quasiment autant qu'en 2025 (+0,07 %). En décembre, ses ventes ont atteint 483 860 véhicules, en hausse de 15 % sur un an. Ses exportations ont bondi de 76,5 % sur l'année, à 1,85 million de voitures.",
+   "why": "BYD compense un marché chinois plus difficile en se tournant vers l'étranger, dont l'Europe. La pression va monter sur les constructeurs européens.",
+   "sources": [
+    {
+     "name": "CnEVPost",
+     "url": "https://cnevpost.com/2027/01/01/byd-sales-dec-2026/"
+    }
+   ]
+  },
+  {
+   "cat": "tech",
+   "title": "IA : SpaceX lance Grok 5 en bêta",
+   "summary": "SpaceX Super Intelligence, l'ancienne xAI d'Elon Musk, a lancé le 31 décembre la bêta de Grok 5. Le modèle vise le code, l'ingénierie et le travail de bureau, comme les rapports financiers. Il obtient 60 points à l'indice d'Artificial Analysis, contre 65 pour Claude Opus 5.6 d'Anthropic. L'API coûte 2 $ par million de tokens en entrée, à moitié prix pendant la bêta.",
+   "why": "La course entre SpaceX, Anthropic, OpenAI et Google se joue aussi sur les prix. Les chiffres de performance sur l'ingénierie viennent surtout de SpaceX et restent à confirmer.",
+   "sources": [
+    {
+     "name": "9to5Mac",
+     "url": "https://9to5mac.com/2026/12/31/grok-5-beta-access/"
+    },
+    {
+     "name": "MLQ.ai",
+     "url": "https://mlq.ai/news/spacex-super-intelligence-launches-grok-5-beta-with-50-api-discount/"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "title": "Horloges atomiques : une mesure à 17 décimales",
+   "summary": "Une équipe de l'Institut Weizmann (Israël) a comparé deux horloges à plusieurs ions, l'une au calcium, l'autre au strontium. Elle a mesuré le rapport de leurs fréquences avec 17 décimales, au terme d'environ 170 heures de mesures. Les résultats sont publiés dans Physical Review Letters. Les chercheurs en déduisent la fréquence du calcium trois fois plus précisément qu'avant.",
+   "why": "Ces horloges pourraient aider à redéfinir la seconde, aujourd'hui basée sur le césium.",
+   "sources": [
+    {
+     "name": "BrightSurf (Institut Weizmann)",
+     "url": "https://www.brightsurf.com/news/1EOM6YQL/just-a-second.html"
+    }
+   ]
+  },
+  {
+   "cat": "science",
+   "title": "Sucré : le secret d'une protéine de fruit africain",
+   "summary": "Des chercheurs de l'Université Columbia ont observé au cryo-microscope électronique la thaumatine, une protéine de fruit d'Afrique de l'Ouest bien plus sucrée que le sucre. Trop grosse pour entrer dans le récepteur du goût sucré, elle s'y accroche de l'extérieur et le force à se refermer. L'étude est publiée le 31 décembre dans Cell. C'est un résultat de structure, pas encore un produit.",
+   "why": "Cela pourrait aider à concevoir de nouveaux édulcorants à base de protéines, avec moins de sucre dans l'alimentation.",
+   "sources": [
+    {
+     "name": "BrightSurf (Université Columbia, Cell)",
+     "url": "https://www.brightsurf.com/news/1GRY2KX8/much-sweeter-than-sugar-fruit-protein-gives-up-secrets.html"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Quel plafond carbone s'applique au chauffage des logements neufs depuis le 1er janvier ?",
+   "options": [
+    "150 g de CO2 par kWh",
+    "79 g de CO2 par kWh",
+    "300 g de CO2 par kWh",
+    "35 g de CO2 par kWh"
+   ],
+   "answer": 1,
+   "explain": "Le plafond est de 79 g de CO2 par kWh, ce qui exclut les chaudières à gaz. Les 300 g concernent les travaux dans l'existant."
+  },
+  {
+   "q": "Combien de véhicules BYD a-t-il vendus en 2026 ?",
+   "options": [
+    "Environ 3,2 millions",
+    "Environ 5,8 millions",
+    "Environ 6,9 millions",
+    "Environ 4,6 millions"
+   ],
+   "answer": 3,
+   "explain": "BYD a vendu 4 605 774 véhicules en 2026, presque autant qu'en 2025. Ses exportations ont bondi de 76,5 %."
+  },
+  {
+   "q": "À quand Sébastien Lecornu a-t-il repoussé le remaniement ?",
+   "options": [
+    "À la mi-janvier",
+    "Au début d'avril",
+    "À la fin février",
+    "À la fin mars"
+   ],
+   "answer": 2,
+   "explain": "Selon BFMTV, le remaniement aura lieu fin février, après la fin des travaux parlementaires."
+  }
+ ]
+}
